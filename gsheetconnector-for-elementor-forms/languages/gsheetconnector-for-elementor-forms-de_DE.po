@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 18:58+0530\n"
-"PO-Revision-Date: 2026-11-13 19:18+0530\n"
+"POT-Creation-Date: 2026-11-24 19:45+0530\n"
+"PO-Revision-Date: 2026-11-24 19:54+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: de_DE <noreply@poforge.com>\n"
 "Language: de_DE\n"
@@ -14,111 +14,11 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 
 msgid ""
-"Google Sheet Connector: your saved Google credentials are currently stored "
-"without encryption because the PHP OpenSSL extension is not enabled on this "
-"server. The plugin will keep working, but please ask your hosting provider to "
-"enable OpenSSL so these credentials can be encrypted at rest."
+"The Google sign-in response could not be verified. Please click Sign in with "
+"Google again."
 msgstr ""
-"Google Sheet Connector: Ihre gespeicherten Google-Anmeldeinformationen werden "
-"derzeit unverschlüsselt gespeichert, da die PHP OpenSSL-Erweiterung auf diesem "
-"Server nicht aktiviert ist. Das Plugin funktioniert weiterhin, aber bitte bitten "
-"Sie Ihren Hosting-Anbieter, OpenSSL zu aktivieren, damit diese "
-"Anmeldeinformationen im Ruhezustand verschlüsselt werden können."
-
-msgid ""
-"Track how your Elementor Forms submissions are coming in and which ones still "
-"need attention."
-msgstr ""
-"Verfolgen Sie, wie Ihre Elementor-Formularübermittlungen eingehen und welche noch "
-"Aufmerksamkeit benötigen."
-
-msgid ""
-"No Elementor form submissions found yet. Entries are read from Elementor Pro’s "
-"Submissions list, so keep “Collect Submissions” enabled on your forms."
-msgstr ""
-"Es wurden noch keine Elementor-Formularübermittlungen gefunden. Einträge werden "
-"aus der Übermittlungsliste von Elementor Pro gelesen, daher lassen Sie die Option "
-"„Übermittlungen sammeln“ auf Ihren Formularen aktiviert."
-
-msgid "Entries Over Time (Last 30 Days)"
-msgstr "Einträge über die Zeit (Letzte 30 Tage)"
-
-msgid "Form preview"
-msgstr "Formularvorschau"
-
-msgid "Unable to load form preview."
-msgstr "Vorschau des Formulars kann nicht geladen werden."
-
-msgid ""
-"Click here to Setup form feeds settings to easily configure multiple feeds "
-"simultaneously"
-msgstr ""
-"Klicken Sie hier, um die Einstellungen für Formularfeeds einzurichten, um mehrere "
-"Feeds gleichzeitig einfach zu konfigurieren."
-
-msgid ""
-"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> "
-"is missing or expired. Please authenticate to continue syncing data without "
-"interruptions."
-msgstr ""
-"Ihre Google-Verbindung für <strong>GSheetConnector für Elementor Forms</strong> "
-"fehlt oder ist abgelaufen. Bitte authentifizieren Sie sich, um das "
-"Synchronisieren von Daten ohne Unterbrechungen fortzusetzen."
-
-msgid ""
-"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
-"consider leaving a 5-star review. Your support helps us improve and grow."
-msgstr ""
-"Wenn Ihnen <strong>GSheetConnector für Elementor Forms</strong> gefällt, ziehen "
-"Sie bitte in Betracht, eine 5-Sterne-Bewertung abzugeben. Ihre Unterstützung "
-"hilft uns, uns zu verbessern und zu wachsen."
-
-msgid ""
-"Connect JetFormBuilder to Google Sheets and send every form submission straight "
-"to your spreadsheet automatically. Map form fields to columns, capture leads and "
-"customer inquiries in real time, and skip manual exports. Keep your team working "
-"from a single, always up-to-date sheet for faster reporting and analysis."
-msgstr ""
-"Verbinden Sie JetFormBuilder mit Google Sheets und senden Sie jede "
-"Formularübermittlung automatisch direkt an Ihr Spreadsheet. Ordnen Sie "
-"Formularfelder Spalten zu, erfassen Sie Leads und Kundenanfragen in Echtzeit und "
-"überspringen Sie manuelle Exporte. Halten Sie Ihr Team dazu, mit einem einzigen, "
-"immer aktuellen Sheet für schnellere Berichterstattung und Analyse zu arbeiten."
-
-msgid "You do not have permission to install plugin."
-msgstr "Sie haben keine Berechtigung, das Plugin zu installieren."
-
-msgid "You do not have permission to activate plugin."
-msgstr "Sie haben keine Berechtigung, das Plugin zu aktivieren."
-
-msgid "Plugin is already activated."
-msgstr "Plugin ist bereits aktiviert."
-
-msgid "Loading..."
-msgstr "Lädt..."
-
-msgid ""
-"Display a notice below Elementor forms connected to Google Sheets through "
-"GSheetConnector."
-msgstr ""
-"Zeigen Sie eine Benachrichtigung unter Elementor-Formularen an, die über "
-"GSheetConnector mit Google Sheets verbunden sind."
-
-msgid "Show a small credit link below your Elementor forms."
-msgstr "Zeigen Sie einen kleinen Kreditlink unter Ihren Elementor-Formularen an."
-
-msgid "No Elementor forms found."
-msgstr "Keine Elementor-Formulare gefunden."
-
-msgid "[Atomic Form]"
-msgstr "[Atomic Form]"
-
-msgid ""
-"Network Active\n"
-"      plugins"
-msgstr ""
-"Netzwerk aktiv\n"
-"      Plugins"
+"Die Google-Anmeldeantwort konnte nicht verifiziert werden. Bitte klicken Sie "
+"erneut auf Mit Google anmelden."
 
 msgid "View Documentation"
 msgstr "Dokumentation anzeigen"
@@ -148,6 +48,18 @@ msgstr "Elementor Google Sheet Pro erhalten"
 msgid "No error logs found."
 msgstr "Keine Fehlerprotokolle gefunden."
 
+msgid ""
+"Google Sheet Connector: your saved Google credentials are currently stored "
+"without encryption because the PHP OpenSSL extension is not enabled on this "
+"server. The plugin will keep working, but please ask your hosting provider to "
+"enable OpenSSL so these credentials can be encrypted at rest."
+msgstr ""
+"Google Sheet Connector: Ihre gespeicherten Google-Anmeldeinformationen werden "
+"derzeit unverschlüsselt gespeichert, da die PHP OpenSSL-Erweiterung auf diesem "
+"Server nicht aktiviert ist. Das Plugin funktioniert weiterhin, aber bitte bitten "
+"Sie Ihren Hosting-Anbieter, OpenSSL zu aktivieren, damit diese "
+"Anmeldeinformationen im Ruhezustand verschlüsselt werden können."
+
 msgid "Entries"
 msgstr "Einträge"
 
@@ -172,6 +84,21 @@ msgstr "Neu heute"
 msgid "Entries Dashboard"
 msgstr "Eintrags-Dashboard"
 
+msgid ""
+"Track how your Elementor Forms submissions are coming in and which ones still "
+"need attention."
+msgstr ""
+"Verfolgen Sie, wie Ihre Elementor-Formularübermittlungen eingehen und welche noch "
+"Aufmerksamkeit benötigen."
+
+msgid ""
+"No Elementor form submissions found yet. Entries are read from Elementor Pro’s "
+"Submissions list, so keep “Collect Submissions” enabled on your forms."
+msgstr ""
+"Es wurden noch keine Elementor-Formularübermittlungen gefunden. Einträge werden "
+"aus der Übermittlungsliste von Elementor Pro gelesen, daher lassen Sie die Option "
+"„Übermittlungen sammeln“ auf Ihren Formularen aktiviert."
+
 msgid "Form"
 msgstr "Formular"
 
@@ -180,6 +107,9 @@ msgstr "Alle Formulare (%s)"
 
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
+
+msgid "Entries Over Time (Last 30 Days)"
+msgstr "Einträge über die Zeit (Letzte 30 Tage)"
 
 msgid "Entries by Status"
 msgstr "Einträge nach Status"
@@ -329,6 +259,12 @@ msgstr "Datenschutz, DSGVO- und Branding-Einstellungen erfolgreich gespeichert."
 msgid "Unnamed Form"
 msgstr "Unbenanntes Formular"
 
+msgid "Form preview"
+msgstr "Formularvorschau"
+
+msgid "Unable to load form preview."
+msgstr "Vorschau des Formulars kann nicht geladen werden."
+
 msgid "GSheetConnector"
 msgstr "GSheetConnector"
 
@@ -361,6 +297,13 @@ msgstr "Sheets abrufen"
 
 msgid "Click here to configure Form Feeds"
 msgstr "Hier klicken, um Form Feeds zu konfigurieren"
+
+msgid ""
+"Click here to Setup form feeds settings to easily configure multiple feeds "
+"simultaneously"
+msgstr ""
+"Klicken Sie hier, um die Einstellungen für Formularfeeds einzurichten, um mehrere "
+"Feeds gleichzeitig einfach zu konfigurieren."
 
 msgid "Upgrade to GSheetConnector Pro"
 msgstr "Auf GSheetConnector Pro upgraden"
@@ -411,6 +354,15 @@ msgstr "Mit Ihrem Google-Konto authentifizieren"
 msgid "Your connection has expired or hasn’t been set up yet."
 msgstr "Ihre Verbindung ist abgelaufen oder wurde noch nicht eingerichtet."
 
+msgid ""
+"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> "
+"is missing or expired. Please authenticate to continue syncing data without "
+"interruptions."
+msgstr ""
+"Ihre Google-Verbindung für <strong>GSheetConnector für Elementor Forms</strong> "
+"fehlt oder ist abgelaufen. Bitte authentifizieren Sie sich, um das "
+"Synchronisieren von Daten ohne Unterbrechungen fortzusetzen."
+
 msgid "Authenticate Now"
 msgstr "Jetzt authentifizieren"
 
@@ -422,6 +374,14 @@ msgstr "Schließen"
 
 msgid "Enjoying the Plugin?"
 msgstr "Gefällt Ihnen das Plugin?"
+
+msgid ""
+"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
+"consider leaving a 5-star review. Your support helps us improve and grow."
+msgstr ""
+"Wenn Ihnen <strong>GSheetConnector für Elementor Forms</strong> gefällt, ziehen "
+"Sie bitte in Betracht, eine 5-Sterne-Bewertung abzugeben. Ihre Unterstützung "
+"hilft uns, uns zu verbessern und zu wachsen."
 
 msgid "Ok, you deserve it!"
 msgstr "Ok, das haben Sie verdient!"
@@ -1129,6 +1089,18 @@ msgstr ""
 msgid "JetFormBuilder Google Sheet Connector"
 msgstr "JetFormBuilder Google Sheet Connector"
 
+msgid ""
+"Connect JetFormBuilder to Google Sheets and send every form submission straight "
+"to your spreadsheet automatically. Map form fields to columns, capture leads and "
+"customer inquiries in real time, and skip manual exports. Keep your team working "
+"from a single, always up-to-date sheet for faster reporting and analysis."
+msgstr ""
+"Verbinden Sie JetFormBuilder mit Google Sheets und senden Sie jede "
+"Formularübermittlung automatisch direkt an Ihr Spreadsheet. Ordnen Sie "
+"Formularfelder Spalten zu, erfassen Sie Leads und Kundenanfragen in Echtzeit und "
+"überspringen Sie manuelle Exporte. Halten Sie Ihr Team dazu, mit einem einzigen, "
+"immer aktuellen Sheet für schnellere Berichterstattung und Analyse zu arbeiten."
+
 msgid "WooCommerce Google Sheet Connector"
 msgstr "WooCommerce Google Sheet Connector"
 
@@ -1222,8 +1194,14 @@ msgstr "Abbrechen"
 msgid "Invalid security token."
 msgstr "Ungültiges Sicherheitstoken."
 
+msgid "You do not have permission to install plugin."
+msgstr "Sie haben keine Berechtigung, das Plugin zu installieren."
+
 msgid "Missing required parameters."
 msgstr "Erforderliche Parameter fehlen."
+
+msgid "Invalid download URL."
+msgstr "Ungültige Download-URL."
 
 msgid "Installation failed: "
 msgstr "Installation fehlgeschlagen: "
@@ -1231,8 +1209,14 @@ msgstr "Installation fehlgeschlagen: "
 msgid "Plugin installed successfully."
 msgstr "Plugin erfolgreich installiert."
 
+msgid "You do not have permission to activate plugin."
+msgstr "Sie haben keine Berechtigung, das Plugin zu aktivieren."
+
 msgid "Plugin slug is missing."
 msgstr "Plugin-Slug fehlt."
+
+msgid "Plugin is already activated."
+msgstr "Plugin ist bereits aktiviert."
 
 msgid "Plugin activated successfully."
 msgstr "Plugin erfolgreich aktiviert."
@@ -1386,6 +1370,9 @@ msgstr " Verbunden"
 
 msgid "Sheet Name"
 msgstr "Blattname"
+
+msgid "Loading..."
+msgstr "Lädt..."
 
 msgid "Let's Connect"
 msgstr "Lass uns verbinden"
@@ -1550,6 +1537,13 @@ msgid "Enable GDPR Notice"
 msgstr "DSGVO-Hinweis aktivieren"
 
 msgid ""
+"Display a notice below Elementor forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr ""
+"Zeigen Sie eine Benachrichtigung unter Elementor-Formularen an, die über "
+"GSheetConnector mit Google Sheets verbunden sind."
+
+msgid ""
 "You can customize this message using the text editor below. The notice is "
 "displayed only when this setting is enabled."
 msgstr ""
@@ -1558,6 +1552,9 @@ msgstr ""
 
 msgid "Enable “Powered by GSheetConnector” credit"
 msgstr "Aktiviere „Betrieben von GSheetConnector“-Kredit"
+
+msgid "Show a small credit link below your Elementor forms."
+msgstr "Zeigen Sie einen kleinen Kreditlink unter Ihren Elementor-Formularen an."
 
 msgid "Preview of the branding credit"
 msgstr "Vorschau des Branding-Kredits"
@@ -1615,6 +1612,9 @@ msgstr "Formularvorschau"
 
 msgid "No forms found"
 msgstr "Keine Formulare gefunden"
+
+msgid "No Elementor forms found."
+msgstr "Keine Elementor-Formulare gefunden."
 
 msgid "Save Settings successfully."
 msgstr "Einstellungen erfolgreich gespeichert."
@@ -1683,6 +1683,9 @@ msgstr "Formular auswählen"
 
 msgid "Unknown Element ID"
 msgstr "Unbekannte Element-ID"
+
+msgid "[Atomic Form]"
+msgstr "[Atomic Form]"
 
 msgid "MetForm: "
 msgstr "MetForm: "
@@ -2349,6 +2352,13 @@ msgstr "Autoren-Website"
 
 msgid "Theme directory location"
 msgstr "Standort des Theme-Verzeichnisses"
+
+msgid ""
+"Network Active\n"
+"      plugins"
+msgstr ""
+"Netzwerk aktiv\n"
+"      Plugins"
 
 msgid "Active Plugins"
 msgstr "Aktive Plugins"

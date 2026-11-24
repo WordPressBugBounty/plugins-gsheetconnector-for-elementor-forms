@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
-"POT-Creation-Date: 2026-11-13 18:58+0530\n"
+"POT-Creation-Date: 2026-11-24 19:45+0530\n"
 "PO-Revision-Date: 2023-08-14 18:58+0530\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -23,7 +23,8 @@ msgstr ""
 msgid "View Documentation"
 msgstr ""
 
-#: gsheetconnector-for-elementor-forms.php:297 includes/pages/admin-footer.php:135
+#: gsheetconnector-for-elementor-forms.php:297
+#: includes/pages/admin-footer.php:135
 msgid "Docs"
 msgstr ""
 
@@ -31,7 +32,8 @@ msgstr ""
 msgid "Get Support"
 msgstr ""
 
-#: gsheetconnector-for-elementor-forms.php:298 includes/pages/admin-footer.php:155
+#: gsheetconnector-for-elementor-forms.php:298
+#: includes/pages/admin-footer.php:155
 msgid "Support"
 msgstr ""
 
@@ -39,15 +41,17 @@ msgstr ""
 msgid "Google Sheet Connector Elementor Add-on requires Elementor Pro or Pro Elements or MetForm Plugin to be installed and activated."
 msgstr ""
 
-#: gsheetconnector-for-elementor-forms.php:858 includes/gsc-elementor-sidemenu.php:360
+#: gsheetconnector-for-elementor-forms.php:862
+#: includes/gsc-elementor-sidemenu.php:360
 msgid "GSheetConnector For Elementor Forms"
 msgstr ""
 
-#: gsheetconnector-for-elementor-forms.php:882
+#: gsheetconnector-for-elementor-forms.php:886
 msgid "Get Elementor Google Sheet Pro"
 msgstr ""
 
-#: gsheetconnector-for-elementor-forms.php:959 includes/gsc-elementor-error-logs.php:294
+#: gsheetconnector-for-elementor-forms.php:963
+#: includes/gsc-elementor-error-logs.php:294
 msgid "No error logs found."
 msgstr ""
 
@@ -59,11 +63,13 @@ msgstr ""
 msgid "Entries"
 msgstr ""
 
-#: includes/class-gsc-elementor-entries-analytics.php:317 includes/class-gsc-elementor-entries-analytics.php:386
+#: includes/class-gsc-elementor-entries-analytics.php:317
+#: includes/class-gsc-elementor-entries-analytics.php:386
 msgid "Read"
 msgstr ""
 
-#: includes/class-gsc-elementor-entries-analytics.php:318 includes/class-gsc-elementor-entries-analytics.php:385
+#: includes/class-gsc-elementor-entries-analytics.php:318
+#: includes/class-gsc-elementor-entries-analytics.php:385
 msgid "Unread"
 msgstr ""
 
@@ -71,7 +77,10 @@ msgstr ""
 msgid "Total"
 msgstr ""
 
-#: includes/class-gsc-elementor-entries-analytics.php:332 includes/class-gsc-elementor-privacy-notices.php:319 includes/class-gsc-elementor-privacy-notices.php:747 includes/gsc-elementor-error-logs.php:440
+#: includes/class-gsc-elementor-entries-analytics.php:332
+#: includes/class-gsc-elementor-privacy-notices.php:319
+#: includes/class-gsc-elementor-privacy-notices.php:747
+#: includes/gsc-elementor-error-logs.php:440
 msgid "Permission denied."
 msgstr ""
 
@@ -95,7 +104,8 @@ msgstr ""
 msgid "No Elementor form submissions found yet. Entries are read from Elementor Pro’s Submissions list, so keep “Collect Submissions” enabled on your forms."
 msgstr ""
 
-#: includes/class-gsc-elementor-entries-analytics.php:404 includes/pages/gsc-elementor-dashboard.php:418
+#: includes/class-gsc-elementor-entries-analytics.php:404
+#: includes/pages/gsc-elementor-dashboard.php:418
 msgid "Form"
 msgstr ""
 
@@ -123,27 +133,29 @@ msgstr ""
 msgid "View All Entries"
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:356
+#: includes/class-gsc-elementor-integration.php:359
 msgid "No Form Feeds Created Yet"
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:360
+#: includes/class-gsc-elementor-integration.php:363
 msgid "Connect your form to Google Sheets to automatically sync submissions in real time. Create a feed to start sending data to your spreadsheet."
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:399 includes/pages/gsc-elementor-dashboard-widget.php:243
+#: includes/class-gsc-elementor-integration.php:402
+#: includes/pages/gsc-elementor-dashboard-widget.php:243
 msgid "Not connected"
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:528
+#: includes/class-gsc-elementor-integration.php:543
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:550
+#: includes/class-gsc-elementor-integration.php:565
 msgid "Uninstall settings saved successfully."
 msgstr ""
 
-#: includes/class-gsc-elementor-privacy-notices.php:183 includes/pages/gsc-elementor-privacy-gdpr.php:94
+#: includes/class-gsc-elementor-privacy-notices.php:183
+#: includes/pages/gsc-elementor-privacy-gdpr.php:94
 msgid "Powered by"
 msgstr ""
 
@@ -215,7 +227,9 @@ msgstr ""
 msgid "Privacy, GDPR & Branding settings saved successfully."
 msgstr ""
 
-#: includes/class-gsc-elementor-privacy-notices.php:373 includes/class-gsc-elementor-privacy-notices.php:407 includes/pages/gsc-feed-google-sheet.php:271
+#: includes/class-gsc-elementor-privacy-notices.php:373
+#: includes/class-gsc-elementor-privacy-notices.php:407
+#: includes/pages/gsc-feed-google-sheet.php:271
 msgid "Unnamed Form"
 msgstr ""
 
@@ -228,7 +242,9 @@ msgid "Unable to load form preview."
 msgstr ""
 
 #. Author of the plugin/theme
-#: includes/gsc-elementor-actions.php:47 includes/gsc-elementor-actions.php:313 includes/gsc-elementor-global-notices.php:192 includes/gsc-elementor-global-notices.php:224
+#: includes/gsc-elementor-actions.php:47 includes/gsc-elementor-actions.php:313
+#: includes/gsc-elementor-global-notices.php:192
+#: includes/gsc-elementor-global-notices.php:224
 msgid "GSheetConnector"
 msgstr ""
 
@@ -236,17 +252,49 @@ msgstr ""
 msgid "Enable Manual Google Sheets Configuration"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:364 includes/pages/gsc-system-status.php:202 includes/pages/gsc-system-status.php:209 includes/pages/gsc-system-status.php:217 includes/pages/gsc-system-status.php:225 includes/pages/gsc-system-status.php:272 includes/pages/gsc-system-status.php:548 includes/pages/gsc-system-status.php:556 includes/pages/gsc-system-status.php:564
-#: includes/pages/gsc-system-status.php:762 includes/pages/gsc-system-status.php:769 includes/pages/gsc-system-status.php:776 includes/pages/gsc-system-status.php:783 includes/pages/gsc-system-status.php:790 includes/pages/gsc-system-status.php:797 includes/pages/gsc-system-status.php:804 includes/pages/gsc-system-status.php:822
+#: includes/gsc-elementor-actions.php:364
+#: includes/pages/gsc-system-status.php:202
+#: includes/pages/gsc-system-status.php:209
+#: includes/pages/gsc-system-status.php:217
+#: includes/pages/gsc-system-status.php:225
+#: includes/pages/gsc-system-status.php:272
+#: includes/pages/gsc-system-status.php:548
+#: includes/pages/gsc-system-status.php:556
+#: includes/pages/gsc-system-status.php:564
+#: includes/pages/gsc-system-status.php:762
+#: includes/pages/gsc-system-status.php:769
+#: includes/pages/gsc-system-status.php:776
+#: includes/pages/gsc-system-status.php:783
+#: includes/pages/gsc-system-status.php:790
+#: includes/pages/gsc-system-status.php:797
+#: includes/pages/gsc-system-status.php:804
+#: includes/pages/gsc-system-status.php:822
 msgid "Yes"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:365 includes/pages/gsc-system-status.php:202 includes/pages/gsc-system-status.php:209 includes/pages/gsc-system-status.php:217 includes/pages/gsc-system-status.php:225 includes/pages/gsc-system-status.php:272 includes/pages/gsc-system-status.php:548 includes/pages/gsc-system-status.php:556 includes/pages/gsc-system-status.php:564
-#: includes/pages/gsc-system-status.php:762 includes/pages/gsc-system-status.php:769 includes/pages/gsc-system-status.php:776 includes/pages/gsc-system-status.php:783 includes/pages/gsc-system-status.php:790 includes/pages/gsc-system-status.php:797 includes/pages/gsc-system-status.php:804 includes/pages/gsc-system-status.php:822
+#: includes/gsc-elementor-actions.php:365
+#: includes/pages/gsc-system-status.php:202
+#: includes/pages/gsc-system-status.php:209
+#: includes/pages/gsc-system-status.php:217
+#: includes/pages/gsc-system-status.php:225
+#: includes/pages/gsc-system-status.php:272
+#: includes/pages/gsc-system-status.php:548
+#: includes/pages/gsc-system-status.php:556
+#: includes/pages/gsc-system-status.php:564
+#: includes/pages/gsc-system-status.php:762
+#: includes/pages/gsc-system-status.php:769
+#: includes/pages/gsc-system-status.php:776
+#: includes/pages/gsc-system-status.php:783
+#: includes/pages/gsc-system-status.php:790
+#: includes/pages/gsc-system-status.php:797
+#: includes/pages/gsc-system-status.php:804
+#: includes/pages/gsc-system-status.php:822
 msgid "No"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:395 includes/gsc-elementor-actions.php:481 includes/pages/edit-sheet.php:624 includes/pages/edit-sheet.php:853
+#: includes/gsc-elementor-actions.php:395
+#: includes/gsc-elementor-actions.php:481 includes/pages/edit-sheet.php:624
+#: includes/pages/edit-sheet.php:853
 msgid "Google Spreadsheet Name"
 msgstr ""
 
@@ -254,7 +302,9 @@ msgstr ""
 msgid "Google Spreadsheet ID"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:429 includes/gsc-elementor-actions.php:501 includes/pages/edit-sheet.php:666 includes/pages/edit-sheet.php:875
+#: includes/gsc-elementor-actions.php:429
+#: includes/gsc-elementor-actions.php:501 includes/pages/edit-sheet.php:666
+#: includes/pages/edit-sheet.php:875
 msgid "Google Spreadsheet Tab Name"
 msgstr ""
 
@@ -298,15 +348,18 @@ msgstr ""
 msgid "Error logs are saved in the database. Please clear them regularly to avoid increasing the database size."
 msgstr ""
 
-#: includes/gsc-elementor-error-logs.php:211 includes/pages/gsc-system-status.php:921
+#: includes/gsc-elementor-error-logs.php:211
+#: includes/pages/gsc-system-status.php:910
 msgid "Clear Logs"
 msgstr ""
 
-#: includes/gsc-elementor-error-logs.php:219 includes/pages/gsc-system-status.php:924
+#: includes/gsc-elementor-error-logs.php:219
+#: includes/pages/gsc-system-status.php:913
 msgid "Download CSV"
 msgstr ""
 
-#: includes/gsc-elementor-error-logs.php:222 includes/pages/gsc-system-status.php:927
+#: includes/gsc-elementor-error-logs.php:222
+#: includes/pages/gsc-system-status.php:916
 msgid "Copy Logs"
 msgstr ""
 
@@ -330,79 +383,102 @@ msgstr ""
 msgid "Details"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:196 includes/gsc-elementor-sidemenu.php:304 includes/pages/gsc-integration.php:87
+#: includes/gsc-elementor-global-notices.php:196
+#: includes/gsc-elementor-sidemenu.php:304
+#: includes/pages/gsc-integration.php:98
 msgid "Authenticate with Your Google Account"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:198 includes/gsc-elementor-sidemenu.php:308
+#: includes/gsc-elementor-global-notices.php:198
+#: includes/gsc-elementor-sidemenu.php:308
 msgid "Your connection has expired or hasn’t been set up yet."
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:199 includes/gsc-elementor-sidemenu.php:312
+#: includes/gsc-elementor-global-notices.php:199
+#: includes/gsc-elementor-sidemenu.php:312
 msgid "Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> is missing or expired. Please authenticate to continue syncing data without interruptions."
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:202 includes/gsc-elementor-sidemenu.php:319
+#: includes/gsc-elementor-global-notices.php:202
+#: includes/gsc-elementor-sidemenu.php:319
 msgid "Authenticate Now"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:205 includes/gsc-elementor-sidemenu.php:325
+#: includes/gsc-elementor-global-notices.php:205
+#: includes/gsc-elementor-sidemenu.php:325
 msgid "Learn How"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:209 includes/gsc-elementor-global-notices.php:246
+#: includes/gsc-elementor-global-notices.php:209
+#: includes/gsc-elementor-global-notices.php:246
 msgid "Dismiss"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:228 includes/gsc-elementor-sidemenu.php:187
+#: includes/gsc-elementor-global-notices.php:228
+#: includes/gsc-elementor-sidemenu.php:187
 msgid "Enjoying the Plugin?"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:230 includes/gsc-elementor-sidemenu.php:191
+#: includes/gsc-elementor-global-notices.php:230
+#: includes/gsc-elementor-sidemenu.php:191
 msgid "If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please consider leaving a 5-star review. Your support helps us improve and grow."
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:233 includes/gsc-elementor-sidemenu.php:198
+#: includes/gsc-elementor-global-notices.php:233
+#: includes/gsc-elementor-sidemenu.php:198
 msgid "Ok, you deserve it!"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:236 includes/gsc-elementor-sidemenu.php:202
+#: includes/gsc-elementor-global-notices.php:236
+#: includes/gsc-elementor-sidemenu.php:202
 msgid "I already did"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:239 includes/gsc-elementor-sidemenu.php:208
+#: includes/gsc-elementor-global-notices.php:239
+#: includes/gsc-elementor-sidemenu.php:208
 msgid "I need help"
 msgstr ""
 
-#: includes/gsc-elementor-global-notices.php:242 includes/gsc-elementor-sidemenu.php:213 includes/gsc-elementor-sidemenu.php:253
+#: includes/gsc-elementor-global-notices.php:242
+#: includes/gsc-elementor-sidemenu.php:213
+#: includes/gsc-elementor-sidemenu.php:253
 msgid "Maybe Later"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:26 includes/gsc-elementor-sidemenu.php:404 includes/pages/gsc-elementor-dashboard-widget.php:205
+#: includes/gsc-elementor-sidemenu.php:26
+#: includes/gsc-elementor-sidemenu.php:404
+#: includes/pages/gsc-elementor-dashboard-widget.php:205
 msgid "Google Sheet"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:68 includes/gsc-elementor-sidemenu.php:436
+#: includes/gsc-elementor-sidemenu.php:68
+#: includes/gsc-elementor-sidemenu.php:436
 msgid "Integration"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:70 includes/gsc-elementor-sidemenu.php:437
+#: includes/gsc-elementor-sidemenu.php:70
+#: includes/gsc-elementor-sidemenu.php:437
 msgid "Form Feeds"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:72 includes/gsc-elementor-sidemenu.php:438
+#: includes/gsc-elementor-sidemenu.php:72
+#: includes/gsc-elementor-sidemenu.php:438
 msgid "Settings"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:74 includes/gsc-elementor-sidemenu.php:439
+#: includes/gsc-elementor-sidemenu.php:74
+#: includes/gsc-elementor-sidemenu.php:439
 msgid "System Status"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:76 includes/gsc-elementor-sidemenu.php:440 includes/pages/gsc-elementor-privacy-gdpr.php:34
+#: includes/gsc-elementor-sidemenu.php:76
+#: includes/gsc-elementor-sidemenu.php:440
+#: includes/pages/gsc-elementor-privacy-gdpr.php:34
 msgid "GDPR & Privacy Policy"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:78 includes/gsc-elementor-sidemenu.php:441
+#: includes/gsc-elementor-sidemenu.php:78
+#: includes/gsc-elementor-sidemenu.php:441
 msgid "Extensions"
 msgstr ""
 
@@ -474,79 +550,98 @@ msgstr ""
 msgid "Improve your sheet management with smart automation and flexible customization features."
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:543 includes/pages/gsc-elementor-dashboard.php:376
+#: includes/gsc-elementor-sidemenu.php:543
+#: includes/pages/gsc-elementor-dashboard.php:376
 msgid "Google Sheets API v4"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:544 includes/pages/gsc-elementor-dashboard.php:377
+#: includes/gsc-elementor-sidemenu.php:544
+#: includes/pages/gsc-elementor-dashboard.php:377
 msgid "One-Click Authentication"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:545 includes/pages/gsc-elementor-dashboard.php:378
+#: includes/gsc-elementor-sidemenu.php:545
+#: includes/pages/gsc-elementor-dashboard.php:378
 msgid "Authenticated Email Display"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:546 includes/pages/gsc-elementor-dashboard.php:379
+#: includes/gsc-elementor-sidemenu.php:546
+#: includes/pages/gsc-elementor-dashboard.php:379
 msgid "Click & Fetch Automation"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:547 includes/pages/gsc-elementor-dashboard.php:380
+#: includes/gsc-elementor-sidemenu.php:547
+#: includes/pages/gsc-elementor-dashboard.php:380
 msgid "Create New Spreadsheet"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:548 includes/pages/gsc-elementor-dashboard.php:381
+#: includes/gsc-elementor-sidemenu.php:548
+#: includes/pages/gsc-elementor-dashboard.php:381
 msgid "Manual Sheet / Tab Name"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:551 includes/pages/gsc-elementor-dashboard.php:384
+#: includes/gsc-elementor-sidemenu.php:551
+#: includes/pages/gsc-elementor-dashboard.php:384
 msgid "Automated Sheet & Tab"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:552 includes/pages/gsc-elementor-dashboard.php:385
+#: includes/gsc-elementor-sidemenu.php:552
+#: includes/pages/gsc-elementor-dashboard.php:385
 msgid "Custom / Merge Tags"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:553 includes/pages/gsc-elementor-dashboard.php:386
+#: includes/gsc-elementor-sidemenu.php:553
+#: includes/pages/gsc-elementor-dashboard.php:386
 msgid "Drag-and-Drop Column Order"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:554 includes/pages/gsc-elementor-dashboard.php:387
+#: includes/gsc-elementor-sidemenu.php:554
+#: includes/pages/gsc-elementor-dashboard.php:387
 msgid "Headers On / Off + Rename"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:555 includes/pages/gsc-elementor-dashboard.php:388
+#: includes/gsc-elementor-sidemenu.php:555
+#: includes/pages/gsc-elementor-dashboard.php:388
 msgid "Image / PDF Attachment Link"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:556 includes/pages/gsc-elementor-dashboard.php:389
+#: includes/gsc-elementor-sidemenu.php:556
+#: includes/pages/gsc-elementor-dashboard.php:389
 msgid "Freeze & Color Headers"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:557 includes/pages/gsc-elementor-dashboard.php:390
+#: includes/gsc-elementor-sidemenu.php:557
+#: includes/pages/gsc-elementor-dashboard.php:390
 msgid "Conditional Options"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:560 includes/pages/gsc-elementor-dashboard.php:394
+#: includes/gsc-elementor-sidemenu.php:560
+#: includes/pages/gsc-elementor-dashboard.php:394
 msgid "Sync Past Entries"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:561 includes/pages/gsc-elementor-dashboard.php:395
+#: includes/gsc-elementor-sidemenu.php:561
+#: includes/pages/gsc-elementor-dashboard.php:395
 msgid "Role Management"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:562 includes/pages/gsc-elementor-dashboard.php:396
+#: includes/gsc-elementor-sidemenu.php:562
+#: includes/pages/gsc-elementor-dashboard.php:396
 msgid "Quick Configuration"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:563 includes/pages/gsc-elementor-dashboard.php:397
+#: includes/gsc-elementor-sidemenu.php:563
+#: includes/pages/gsc-elementor-dashboard.php:397
 msgid "Multi-Language Support"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:564 includes/pages/gsc-elementor-dashboard.php:398
+#: includes/gsc-elementor-sidemenu.php:564
+#: includes/pages/gsc-elementor-dashboard.php:398
 msgid "Multi-Site Support"
 msgstr ""
 
-#: includes/gsc-elementor-sidemenu.php:565 includes/pages/gsc-elementor-dashboard.php:399
+#: includes/gsc-elementor-sidemenu.php:565
+#: includes/pages/gsc-elementor-dashboard.php:399
 msgid "Latest WP & PHP Support"
 msgstr ""
 
@@ -595,23 +690,32 @@ msgstr ""
 msgid "Displays the form and feed information used for Google Sheets synchronization."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:539 includes/pages/gsc-feed-google-sheet.php:350
+#: includes/pages/edit-sheet.php:539
+#: includes/pages/gsc-feed-google-sheet.php:350
 msgid "Form ID"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:550 includes/pages/gsc-elementor-dashboard-widget.php:83 includes/pages/gsc-elementor-dashboard.php:92 includes/pages/gsc-feed-google-sheet.php:249 includes/pages/gsc-feed-google-sheet.php:351
+#: includes/pages/edit-sheet.php:550
+#: includes/pages/gsc-elementor-dashboard-widget.php:83
+#: includes/pages/gsc-elementor-dashboard.php:92
+#: includes/pages/gsc-feed-google-sheet.php:249
+#: includes/pages/gsc-feed-google-sheet.php:351
 msgid "Feed Name"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:561 includes/pages/gsc-elementor-dashboard.php:91 includes/pages/gsc-feed-google-sheet.php:352
+#: includes/pages/edit-sheet.php:561
+#: includes/pages/gsc-elementor-dashboard.php:91
+#: includes/pages/gsc-feed-google-sheet.php:352
 msgid "Form Name"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:574 includes/pages/gsc-feed-google-sheet.php:353
+#: includes/pages/edit-sheet.php:574
+#: includes/pages/gsc-feed-google-sheet.php:353
 msgid "Page Name"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:589 includes/pages/gsc-feed-google-sheet.php:354
+#: includes/pages/edit-sheet.php:589
+#: includes/pages/gsc-feed-google-sheet.php:354
 msgid "Timestamp"
 msgstr ""
 
@@ -639,7 +743,10 @@ msgstr ""
 msgid "You can get the Tab ID from your Google Sheet URL after gid=."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:726 includes/pages/gsc-beta-version.php:149 includes/pages/gsc-elementor-privacy-gdpr.php:217 includes/pages/gsc-general-setting.php:65 includes/pages/gsc-role-setting.php:206
+#: includes/pages/edit-sheet.php:726 includes/pages/gsc-beta-version.php:149
+#: includes/pages/gsc-elementor-privacy-gdpr.php:217
+#: includes/pages/gsc-general-setting.php:65
+#: includes/pages/gsc-role-setting.php:206
 msgid "Save Settings"
 msgstr ""
 
@@ -731,7 +838,10 @@ msgstr ""
 msgid "Real-time entry updates"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:822 includes/pages/gsc-beta-version.php:85 includes/pages/gsc-integration.php:592 includes/pages/gsc-integration.php:690 includes/pages/gsc-role-setting.php:115
+#: includes/pages/edit-sheet.php:822 includes/pages/gsc-beta-version.php:85
+#: includes/pages/gsc-integration.php:603
+#: includes/pages/gsc-integration.php:701
+#: includes/pages/gsc-role-setting.php:115
 msgid "Upgrade to Unlock"
 msgstr ""
 
@@ -739,8 +849,19 @@ msgstr ""
 msgid "Automatic Google Sheets Configuration"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:840 includes/pages/edit-sheet.php:936 includes/pages/edit-sheet.php:1124 includes/pages/edit-sheet.php:1337 includes/pages/extensions/extensions.php:167 includes/pages/extensions/extensions.php:187 includes/pages/extensions/extensions.php:207 includes/pages/extensions/extensions.php:227 includes/pages/extensions/extensions.php:306
-#: includes/pages/extensions/extensions.php:365 includes/pages/extensions/extensions.php:405 includes/pages/extensions/extensions.php:425 includes/pages/gsc-integration.php:377 includes/pages/gsc-integration.php:384 includes/pages/gsc-integration.php:391
+#: includes/pages/edit-sheet.php:840 includes/pages/edit-sheet.php:936
+#: includes/pages/edit-sheet.php:1124 includes/pages/edit-sheet.php:1337
+#: includes/pages/extensions/extensions.php:167
+#: includes/pages/extensions/extensions.php:187
+#: includes/pages/extensions/extensions.php:207
+#: includes/pages/extensions/extensions.php:227
+#: includes/pages/extensions/extensions.php:306
+#: includes/pages/extensions/extensions.php:365
+#: includes/pages/extensions/extensions.php:405
+#: includes/pages/extensions/extensions.php:425
+#: includes/pages/gsc-integration.php:388
+#: includes/pages/gsc-integration.php:395
+#: includes/pages/gsc-integration.php:402
 msgid "PRO"
 msgstr ""
 
@@ -996,8 +1117,18 @@ msgstr ""
 msgid "Easily connect Contact Form 7 to Google Sheets and automatically sync form submissions in real-time. Every entry is instantly added to your selected spreadsheet, helping you manage leads, inquiries, and customer data efficiently without manual export."
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:166 includes/pages/extensions/extensions.php:186 includes/pages/extensions/extensions.php:206 includes/pages/extensions/extensions.php:226 includes/pages/extensions/extensions.php:246 includes/pages/extensions/extensions.php:265 includes/pages/extensions/extensions.php:285 includes/pages/extensions/extensions.php:305
-#: includes/pages/extensions/extensions.php:364 includes/pages/extensions/extensions.php:383 includes/pages/extensions/extensions.php:404 includes/pages/extensions/extensions.php:424
+#: includes/pages/extensions/extensions.php:166
+#: includes/pages/extensions/extensions.php:186
+#: includes/pages/extensions/extensions.php:206
+#: includes/pages/extensions/extensions.php:226
+#: includes/pages/extensions/extensions.php:246
+#: includes/pages/extensions/extensions.php:265
+#: includes/pages/extensions/extensions.php:285
+#: includes/pages/extensions/extensions.php:305
+#: includes/pages/extensions/extensions.php:364
+#: includes/pages/extensions/extensions.php:383
+#: includes/pages/extensions/extensions.php:404
+#: includes/pages/extensions/extensions.php:424
 msgid "Install"
 msgstr ""
 
@@ -1033,7 +1164,13 @@ msgstr ""
 msgid "Integrate Forminator Forms with Google Sheets to automatically store form entries in your spreadsheet. Eliminate manual data entry and ensure accurate, real-time syncing for better data tracking and analysis."
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:247 includes/pages/extensions/extensions.php:266 includes/pages/extensions/extensions.php:286 includes/pages/extensions/extensions.php:384 includes/pages/extensions/extensions.php:587 includes/pages/extensions/extensions.php:731 includes/pages/extensions/extensions.php:874
+#: includes/pages/extensions/extensions.php:247
+#: includes/pages/extensions/extensions.php:266
+#: includes/pages/extensions/extensions.php:286
+#: includes/pages/extensions/extensions.php:384
+#: includes/pages/extensions/extensions.php:587
+#: includes/pages/extensions/extensions.php:731
+#: includes/pages/extensions/extensions.php:874
 msgid "Free"
 msgstr ""
 
@@ -1069,11 +1206,13 @@ msgstr ""
 msgid "Connect Avada Forms to Google Sheets and automatically transfer form entries to your spreadsheet. Streamline lead management, automate data collection, and improve business reporting with seamless integration."
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:324 includes/pages/extensions/extensions.php:344
+#: includes/pages/extensions/extensions.php:324
+#: includes/pages/extensions/extensions.php:344
 msgid "Get Pro"
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:325 includes/pages/extensions/extensions.php:345
+#: includes/pages/extensions/extensions.php:325
+#: includes/pages/extensions/extensions.php:345
 msgid "Available PRO Version"
 msgstr ""
 
@@ -1125,15 +1264,25 @@ msgstr ""
 msgid "View and manage all currently installed and active connectors on your site. You can activate, deactivate, or upgrade plugins from here."
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:513 includes/pages/extensions/extensions.php:691 includes/pages/extensions/extensions.php:727 includes/pages/extensions/extensions.php:877
+#: includes/pages/extensions/extensions.php:513
+#: includes/pages/extensions/extensions.php:691
+#: includes/pages/extensions/extensions.php:727
+#: includes/pages/extensions/extensions.php:877
 msgid "Pro"
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:544 includes/pages/extensions/extensions.php:618 includes/pages/extensions/extensions.php:749 includes/pages/extensions/extensions.php:904
+#: includes/pages/extensions/extensions.php:544
+#: includes/pages/extensions/extensions.php:618
+#: includes/pages/extensions/extensions.php:749
+#: includes/pages/extensions/extensions.php:904
 msgid "View Docs"
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:553 includes/pages/extensions/extensions.php:627 includes/pages/extensions/extensions.php:949 includes/pages/gsc-integration.php:230 includes/pages/gsc-integration.php:722
+#: includes/pages/extensions/extensions.php:553
+#: includes/pages/extensions/extensions.php:627
+#: includes/pages/extensions/extensions.php:949
+#: includes/pages/gsc-integration.php:241
+#: includes/pages/gsc-integration.php:733
 msgid "Deactivate"
 msgstr ""
 
@@ -1145,7 +1294,9 @@ msgstr ""
 msgid "Discover recommended plugins that enhance your workflow and help you get more value from your Google Sheets integration."
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:754 includes/pages/extensions/extensions.php:760 includes/pages/extensions/extensions.php:773
+#: includes/pages/extensions/extensions.php:754
+#: includes/pages/extensions/extensions.php:760
+#: includes/pages/extensions/extensions.php:773
 msgid "Activate"
 msgstr ""
 
@@ -1185,11 +1336,16 @@ msgstr ""
 msgid " Are you sure you want to deactivate this plugin?"
 msgstr ""
 
-#: includes/pages/extensions/extensions.php:946 includes/pages/extensions/extensions.php:971 includes/pages/gsc-feed-google-sheet.php:555 includes/pages/gsc-general-setting.php:98 includes/pages/gsc-integration.php:719
+#: includes/pages/extensions/extensions.php:946
+#: includes/pages/extensions/extensions.php:971
+#: includes/pages/gsc-feed-google-sheet.php:555
+#: includes/pages/gsc-general-setting.php:98
+#: includes/pages/gsc-integration.php:730
 msgid "Cancel"
 msgstr ""
 
-#: includes/pages/extensions/gs-elementor-extension-service.php:91 includes/pages/extensions/gs-elementor-extension-service.php:145
+#: includes/pages/extensions/gs-elementor-extension-service.php:91
+#: includes/pages/extensions/gs-elementor-extension-service.php:167
 msgid "Invalid security token."
 msgstr ""
 
@@ -1201,27 +1357,32 @@ msgstr ""
 msgid "Missing required parameters."
 msgstr ""
 
-#: includes/pages/extensions/gs-elementor-extension-service.php:123
+#: includes/pages/extensions/gs-elementor-extension-service.php:120
+msgid "Invalid download URL."
+msgstr ""
+
+#: includes/pages/extensions/gs-elementor-extension-service.php:136
+#: includes/pages/extensions/gs-elementor-extension-service.php:145
 msgid "Installation failed: "
 msgstr ""
 
-#: includes/pages/extensions/gs-elementor-extension-service.php:128
+#: includes/pages/extensions/gs-elementor-extension-service.php:150
 msgid "Plugin installed successfully."
 msgstr ""
 
-#: includes/pages/extensions/gs-elementor-extension-service.php:152
+#: includes/pages/extensions/gs-elementor-extension-service.php:174
 msgid "You do not have permission to activate plugin."
 msgstr ""
 
-#: includes/pages/extensions/gs-elementor-extension-service.php:159
+#: includes/pages/extensions/gs-elementor-extension-service.php:181
 msgid "Plugin slug is missing."
 msgstr ""
 
-#: includes/pages/extensions/gs-elementor-extension-service.php:173
+#: includes/pages/extensions/gs-elementor-extension-service.php:195
 msgid "Plugin is already activated."
 msgstr ""
 
-#: includes/pages/extensions/gs-elementor-extension-service.php:187
+#: includes/pages/extensions/gs-elementor-extension-service.php:209
 msgid "Plugin activated successfully."
 msgstr ""
 
@@ -1373,15 +1534,20 @@ msgstr ""
 msgid "GSheetConnector is a powerful automation plugin that syncs WordPress data with Google Sheets in real time. It supports WooCommerce, Easy Digital Downloads, and popular form plugins such as Gravity Forms, Contact Form 7, Elementor Forms, along with 10+ additional WordPress integrations for efficient data management."
 msgstr ""
 
-#: includes/pages/gsc-elementor-dashboard.php:38 includes/pages/gsc-feed-google-sheet.php:180 includes/pages/gsc-integration.php:37
+#: includes/pages/gsc-elementor-dashboard.php:38
+#: includes/pages/gsc-feed-google-sheet.php:180
+#: includes/pages/gsc-integration.php:45
 msgid "Existing Client / Secret Key (Auto Setup)"
 msgstr ""
 
-#: includes/pages/gsc-elementor-dashboard.php:50 includes/pages/gsc-integration.php:48
+#: includes/pages/gsc-elementor-dashboard.php:50
+#: includes/pages/gsc-integration.php:56
 msgid "Google Account Connection"
 msgstr ""
 
-#: includes/pages/gsc-elementor-dashboard.php:66 includes/pages/gsc-integration.php:175 includes/pages/gsc-system-status.php:110
+#: includes/pages/gsc-elementor-dashboard.php:66
+#: includes/pages/gsc-integration.php:186
+#: includes/pages/gsc-system-status.php:110
 msgid "Connected Email Account"
 msgstr ""
 
@@ -1517,15 +1683,18 @@ msgstr ""
 msgid "12 plugin available"
 msgstr ""
 
-#: includes/pages/gsc-elementor-dashboard.php:323 includes/pages/gsc-sheet-setting.php:71
+#: includes/pages/gsc-elementor-dashboard.php:323
+#: includes/pages/gsc-sheet-setting.php:71
 msgid "Need more support? We're here to help."
 msgstr ""
 
-#: includes/pages/gsc-elementor-dashboard.php:326 includes/pages/gsc-sheet-setting.php:74
+#: includes/pages/gsc-elementor-dashboard.php:326
+#: includes/pages/gsc-sheet-setting.php:74
 msgid "Submit a Support Ticket"
 msgstr ""
 
-#: includes/pages/gsc-elementor-dashboard.php:346 includes/pages/gsc-sheet-setting.php:94
+#: includes/pages/gsc-elementor-dashboard.php:346
+#: includes/pages/gsc-sheet-setting.php:94
 msgid "Our fast and friendly support team is always happy to help!"
 msgstr ""
 
@@ -1737,7 +1906,8 @@ msgstr ""
 msgid "Select a form and give your feed a name to start syncing form submissions with Google Sheets in real time."
 msgstr ""
 
-#: includes/pages/gsc-feed-google-sheet.php:257 includes/pages/gsc-feed-google-sheet.php:260
+#: includes/pages/gsc-feed-google-sheet.php:257
+#: includes/pages/gsc-feed-google-sheet.php:260
 msgid "Select Form"
 msgstr ""
 
@@ -1837,327 +2007,340 @@ msgstr ""
 msgid "Enable Deletion"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:27
+#: includes/pages/gsc-integration.php:35
 msgid "Google Sheets Integration for Elementor Forms"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:35
+#: includes/pages/gsc-integration.php:43
 msgid "Choose Google API Setting"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:38
+#: includes/pages/gsc-integration.php:46
 msgid "Manual Client/Secret Key (Use Your Google API Configuration)"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:39
+#: includes/pages/gsc-integration.php:47
 msgid "Service Account (Recommended)"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:42
+#: includes/pages/gsc-integration.php:50
 msgid "Select how Elementor Forms should authenticate with Google Sheets."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:49
+#: includes/pages/gsc-integration.php:57
 msgid "Auto Setup"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:51
+#: includes/pages/gsc-integration.php:59
 msgid "Sign in with your Google account to connect Elementor Forms with Google Sheets. Once connected, your data syncs based on your settings. Learn more in the documentation"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:52
+#: includes/pages/gsc-integration.php:60
 msgid "click here"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:94
-msgid "Click on the <strong>Sign in with Google</strong> button."
-msgstr ""
-
-#: includes/pages/gsc-integration.php:99
-msgid "Log in using your Google account."
-msgstr ""
-
-#: includes/pages/gsc-integration.php:102
-msgid "Select the Google account where your Sheets are stored."
+#: includes/pages/gsc-integration.php:88
+msgid "The Google sign-in response could not be verified. Please click Sign in with Google again."
 msgstr ""
 
 #: includes/pages/gsc-integration.php:105
+msgid "Click on the <strong>Sign in with Google</strong> button."
+msgstr ""
+
+#: includes/pages/gsc-integration.php:110
+msgid "Log in using your Google account."
+msgstr ""
+
+#: includes/pages/gsc-integration.php:113
+msgid "Select the Google account where your Sheets are stored."
+msgstr ""
+
+#: includes/pages/gsc-integration.php:116
 msgid "Grant access to:"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:108
+#: includes/pages/gsc-integration.php:119
 msgid "Google Drive"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:111
+#: includes/pages/gsc-integration.php:122
 msgid "Google Sheets"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:118
+#: includes/pages/gsc-integration.php:129
 msgid "Click <strong>Allow</strong> to finish authorization."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:123
+#: includes/pages/gsc-integration.php:134
 msgid "Save the authentication code if prompted."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:127
+#: includes/pages/gsc-integration.php:138
 msgid "This allows the plugin to securely sync your form data with Google Sheets."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:148
+#: includes/pages/gsc-integration.php:159
 msgid ""
 "<p class=\"fw-400 text-dark\"><strong>Google Drive</strong> and <strong>Google Sheets</strong> permissions were not granted during authentication with Google.</p>\n"
 "                                        <p class=\"fw-400 text-dark\"><strong>Refer to Step 4 in the Connection Guide shown alongside.</strong><br> Then, deactivate the connection and re-authorize it, ensuring both Google Drive and Google Sheets permissions are enabled.</p>"
 msgstr ""
 
 #. translators: %s: Google account email.
-#: includes/pages/gsc-integration.php:154 includes/pages/gsc-integration.php:200 includes/pages/gsc-integration.php:214
+#: includes/pages/gsc-integration.php:165
+#: includes/pages/gsc-integration.php:211
+#: includes/pages/gsc-integration.php:225
 #, php-format
 msgid "Last connected with %s."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:188
+#: includes/pages/gsc-integration.php:199
 msgid "Connected"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:197 includes/pages/gsc-integration.php:211
+#: includes/pages/gsc-integration.php:208
+#: includes/pages/gsc-integration.php:222
 msgid "Authentication failed. Your Google access token may be expired or invalid. Please re-authenticate your account with the required permissions."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:249
+#: includes/pages/gsc-integration.php:260
 msgid "Connect Your Google Account"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:250
+#: includes/pages/gsc-integration.php:261
 msgid "Securely link your Google account to start syncing form entries automatically."
 msgstr ""
 
 #. translators: %s: Google account email.
-#: includes/pages/gsc-integration.php:253
+#: includes/pages/gsc-integration.php:264
 #, php-format
 msgid "Last connected with %s. Sign in with the same account so your existing sheets and feeds keep working."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:266 includes/pages/gsc-integration.php:425
+#: includes/pages/gsc-integration.php:277
+#: includes/pages/gsc-integration.php:436
 msgid "Sign in with Google"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:282
+#: includes/pages/gsc-integration.php:293
 msgid "Client Token"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:301
+#: includes/pages/gsc-integration.php:312
 msgid "Save Client Token"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:323
+#: includes/pages/gsc-integration.php:334
 msgid "We do not store any of the data from your Google account on our servers, everything is processed & stored on your server. We take your privacy extremely seriously and ensure it is never misused. Learn more in the documentation"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:325
+#: includes/pages/gsc-integration.php:336
 msgid "click here."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:338
+#: includes/pages/gsc-integration.php:349
 msgid "Connection Status & Next Steps"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:344
+#: includes/pages/gsc-integration.php:355
 msgid "Your Google account has been successfully connected. You are now ready to sync your form submissions with Google Sheets securely and automatically."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:356
+#: includes/pages/gsc-integration.php:367
 msgid "Create New Feed"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:363
+#: includes/pages/gsc-integration.php:374
 msgid "Select Google Spreadsheet"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:370
+#: includes/pages/gsc-integration.php:381
 msgid "Add Labels in Sheet Headers Manually"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:377
+#: includes/pages/gsc-integration.php:388
 msgid "Enable Fields to Sync"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:384
+#: includes/pages/gsc-integration.php:395
 msgid "Customize the Headers Appearance"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:391
+#: includes/pages/gsc-integration.php:402
 msgid "Use Sync Settings (Past Entries)"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:396
+#: includes/pages/gsc-integration.php:407
 msgid "Upgrade to unlock"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:408
+#: includes/pages/gsc-integration.php:419
 msgid "Connection Guide"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:409
+#: includes/pages/gsc-integration.php:420
 msgid "Step-by-Step"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:411
+#: includes/pages/gsc-integration.php:422
 msgid "Follow these steps to connect your Google account and start syncing your form data with Google Sheets."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:418
+#: includes/pages/gsc-integration.php:429
 msgid "Step-1 Connect Your Google Account"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:419
+#: includes/pages/gsc-integration.php:430
 msgid "Sign in with your Google account to start the automatic Google Sheets integration."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:433
+#: includes/pages/gsc-integration.php:444
 msgid "Step-2 Choose Google Account"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:433
+#: includes/pages/gsc-integration.php:444
 msgid "Choose the Google account where your Sheets are stored."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:439 includes/pages/gsc-integration.php:450 includes/pages/gsc-integration.php:463 includes/pages/gsc-integration.php:476 includes/pages/gsc-integration.php:490
+#: includes/pages/gsc-integration.php:450
+#: includes/pages/gsc-integration.php:461
+#: includes/pages/gsc-integration.php:474
+#: includes/pages/gsc-integration.php:487
+#: includes/pages/gsc-integration.php:501
 msgid "check our detailed guideline"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:444
+#: includes/pages/gsc-integration.php:455
 msgid "Step-3 Review Access Information"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:444
+#: includes/pages/gsc-integration.php:455
 msgid "Google will show what information the plugin can access."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:457
+#: includes/pages/gsc-integration.php:468
 msgid "Step-4 Grant Required Permissions"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:457
+#: includes/pages/gsc-integration.php:468
 msgid "Allow required permissions for Google Sheets and Drive access."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:470
+#: includes/pages/gsc-integration.php:481
 msgid "Step-5 Save Authentication Code"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:470
+#: includes/pages/gsc-integration.php:481
 msgid "Save the authentication code to complete the Google account connection."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:484
+#: includes/pages/gsc-integration.php:495
 msgid "Step-6 Integration Completed"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:484
+#: includes/pages/gsc-integration.php:495
 msgid "Your Google account is now successfully connected."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:520
+#: includes/pages/gsc-integration.php:531
 msgid "Manual Google Sheets Integration"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:521
+#: includes/pages/gsc-integration.php:532
 msgid ""
 "Connect Elementor Forms to Google Sheets using your own Google Cloud project.\n"
 "                            Ideal for advanced users who need full API control, custom OAuth setup,\n"
 "                            and independent credential management."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:538
+#: includes/pages/gsc-integration.php:549
 msgid "Custom API Credentials"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:539
+#: includes/pages/gsc-integration.php:550
 msgid "Connect using your own Google Cloud Client ID and Client Secret for full authentication control."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:552
+#: includes/pages/gsc-integration.php:563
 msgid "Secure Authentication"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:553
+#: includes/pages/gsc-integration.php:564
 msgid "Authenticate directly with Google using a secure Authentication flow without third-party dependency."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:568
+#: includes/pages/gsc-integration.php:579
 msgid "Advanced Configuration"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:569
+#: includes/pages/gsc-integration.php:580
 msgid "Set custom Redirect URIs, manage scopes, and configure API settings based on your project needs."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:583
+#: includes/pages/gsc-integration.php:594
 msgid "Priority Technical Support"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:584
+#: includes/pages/gsc-integration.php:595
 msgid "Get fast assistance from our expert team for setup, troubleshooting, and optimization."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:593 includes/pages/gsc-integration.php:691
+#: includes/pages/gsc-integration.php:604
+#: includes/pages/gsc-integration.php:702
 msgid "View Pro Features"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:609
+#: includes/pages/gsc-integration.php:620
 msgid "Service Account Google Sheets Integration"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:610
+#: includes/pages/gsc-integration.php:621
 msgid "Securely connect Elementor Forms to Google Sheets using a Google Cloud Service Account JSON key. Ideal for automated server-to-server syncing without requiring manual Google login."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:628
+#: includes/pages/gsc-integration.php:639
 msgid "Secure JSON Authentication"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:629
+#: includes/pages/gsc-integration.php:640
 msgid "Authenticate using a secure Google Cloud JSON key file for direct and encrypted communication with Google Sheets."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:645
+#: includes/pages/gsc-integration.php:656
 msgid "No Authentication Login Required"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:646
+#: includes/pages/gsc-integration.php:657
 msgid "Enable automatic background syncing without requiring Google account sign-in during setup."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:663
+#: includes/pages/gsc-integration.php:674
 msgid "Direct Spreadsheet Access"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:664
+#: includes/pages/gsc-integration.php:675
 msgid "Share your Google Sheet with the service account email to enable automatic data transfer."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:681
+#: includes/pages/gsc-integration.php:692
 msgid "Production-Ready & Reliable"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:682
+#: includes/pages/gsc-integration.php:693
 msgid "Built for stable, uninterrupted syncing in professional and high-traffic environments."
 msgstr ""
 
-#: includes/pages/gsc-integration.php:708
+#: includes/pages/gsc-integration.php:719
 msgid "Deactivate Integration"
 msgstr ""
 
-#: includes/pages/gsc-integration.php:709
+#: includes/pages/gsc-integration.php:720
 msgid ""
 "Are you sure you want to deactivate Google Sheets integration?\n"
 "        This will stop syncing your form entries."
 msgstr ""
 
 #. translators: %s: Google account email.
-#: includes/pages/gsc-integration.php:714
+#: includes/pages/gsc-integration.php:725
 #, php-format
 msgid "Currently connected as %s. Note this account, you will need to sign in with it again."
 msgstr ""
@@ -2170,7 +2353,8 @@ msgstr ""
 msgid "Unlock Role-Based Access Control"
 msgstr ""
 
-#: includes/pages/gsc-role-setting.php:55 includes/pages/gsc-sheet-setting.php:25
+#: includes/pages/gsc-role-setting.php:55
+#: includes/pages/gsc-sheet-setting.php:25
 msgid "Role Permissions"
 msgstr ""
 
@@ -2352,7 +2536,8 @@ msgstr ""
 msgid "WordPress"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:158 includes/pages/gsc-system-status.php:299
+#: includes/pages/gsc-system-status.php:158
+#: includes/pages/gsc-system-status.php:299
 msgid "Version"
 msgstr ""
 
@@ -2494,7 +2679,8 @@ msgstr ""
 msgid "PHP Time Limit"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:508 includes/pages/gsc-system-status.php:521
+#: includes/pages/gsc-system-status.php:508
+#: includes/pages/gsc-system-status.php:521
 msgid "seconds"
 msgstr ""
 
@@ -2538,11 +2724,13 @@ msgstr ""
 msgid ".htaccess Rules"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:583 includes/pages/gsc-system-status.php:893
+#: includes/pages/gsc-system-status.php:583
+#: includes/pages/gsc-system-status.php:882
 msgid "Writable"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:583 includes/pages/gsc-system-status.php:894
+#: includes/pages/gsc-system-status.php:583
+#: includes/pages/gsc-system-status.php:883
 msgid "Not Writable"
 msgstr ""
 
@@ -2618,31 +2806,31 @@ msgstr ""
 msgid "Shows whether WordPress is able to write to the directories it needs access to."
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:872
+#: includes/pages/gsc-system-status.php:865
 msgid "The main WordPress directory"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:873
+#: includes/pages/gsc-system-status.php:866
 msgid "The wp-content directory"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:874
+#: includes/pages/gsc-system-status.php:867
 msgid "The uploads directory"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:875
+#: includes/pages/gsc-system-status.php:868
 msgid "The plugins directory"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:876
+#: includes/pages/gsc-system-status.php:869
 msgid "The themes directory"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:911
+#: includes/pages/gsc-system-status.php:900
 msgid "Debug Log"
 msgstr ""
 
-#: includes/pages/gsc-system-status.php:939
+#: includes/pages/gsc-system-status.php:928
 msgid "Copied successfully."
 msgstr ""
 

@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 18:58+0530\n"
-"PO-Revision-Date: 2026-11-13 19:16+0530\n"
+"POT-Creation-Date: 2026-11-24 19:45+0530\n"
+"PO-Revision-Date: 2026-11-24 19:55+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: gu <noreply@poforge.com>\n"
 "Language: gu\n"
@@ -12,6 +12,44 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
+
+msgid "Invalid download URL."
+msgstr "અયોગ્ય ડાઉનલોડ URL."
+
+msgid ""
+"The Google sign-in response could not be verified. Please click Sign in with "
+"Google again."
+msgstr ""
+"ગુગલ સાઇન-ઇનનું પ્રતિસાદ સંગ્રહિત કરી શકાયું નથી. કૃપા કરીને ફરીથી ગુગલ સાથે સાઇન ઇન પર ક્લિક "
+"કરો."
+
+msgid "View Documentation"
+msgstr "દસ્તાવેજીકરણ જુઓ"
+
+msgid "Docs"
+msgstr "દસ્તાવેજો"
+
+msgid "Get Support"
+msgstr "સહાય મેળવો"
+
+msgid "Support"
+msgstr "સમર્થન"
+
+msgid ""
+"Google Sheet Connector Elementor Add-on requires Elementor Pro or Pro Elements or "
+"MetForm Plugin to be installed and activated."
+msgstr ""
+"ગૂગલ શીટ કનેક્ટર એલિમેન્ટર એડ-ઓનને એલિમેન્ટર પ્રો અથવા પ્રો એલિમેન્ટ્સ અથવા મેટફોર્મ પ્લગિન ઇન્સ્ટોલ "
+"અને સક્રિય કરવાની જરૂર છે."
+
+msgid "GSheetConnector For Elementor Forms"
+msgstr "એલિમેન્ટર ફોર્મ માટે GSheetConnector"
+
+msgid "Get Elementor Google Sheet Pro"
+msgstr "એલિમેન્ટર ગૂગલ શીટ પ્રો મેળવો"
+
+msgid "No error logs found."
+msgstr "કોઈ ભૂલ લોગ્સ મળ્યા નથી."
 
 msgid ""
 "Google Sheet Connector: your saved Google credentials are currently stored without "
@@ -35,6 +73,12 @@ msgstr "અવાંચિત"
 msgid "Total"
 msgstr "કુલ"
 
+msgid "Permission denied."
+msgstr "પરવાનગી નકારી."
+
+msgid "Total Entries"
+msgstr "કુલ એન્ટ્રીઓ"
+
 msgid "New Today"
 msgstr "આજે નવા"
 
@@ -55,6 +99,9 @@ msgstr ""
 "હજુ સુધી કોઈ Elementor ફોર્મની રજૂઆત મળી નહીં. એન્ટ્રિઓ Elementor Pro ની સબમિશન સૂચિમાંથી "
 "વાંચવામાં આવે છે, તેથી તમારા ફોર્મ પર \"સબમિશન્સ એકત્રિત કરો\" સક્રિય રાખો."
 
+msgid "Form"
+msgstr "ફોર્મ"
+
 msgid "All Forms (%s)"
 msgstr "બધા ફોર્મ (%s)"
 
@@ -69,6 +116,25 @@ msgstr "તાજેતરના સ્થિતિ સાથેની એન્
 
 msgid "View All Entries"
 msgstr "બધી એન્ટ્રીઓ જુઓ"
+
+msgid "No Form Feeds Created Yet"
+msgstr "હજી સુધી કોઈ ફોર્મ ફીડ્સ બનાવવામાં આવ્યા નથી"
+
+msgid ""
+"Connect your form to Google Sheets to automatically sync submissions in real time. "
+"Create a feed to start sending data to your spreadsheet."
+msgstr ""
+"તમારા ફોર્મને Google Sheets સાથે જોડવા માટે સતત મૂળભૂત પ્રકાશન છે. ડેટા તમારા સ્પ્રેડશીટમાં "
+"મોકલવા માટે ફીડ બનાવો."
+
+msgid "Not connected"
+msgstr "જોડાયેલ નથી"
+
+msgid "You do not have permission to perform this action."
+msgstr "આ ક્રિયા કરવા માટે તમારી પાસે પરવાનગી નથી."
+
+msgid "Uninstall settings saved successfully."
+msgstr "અનઇન્સ્ટોલ સેટિંગ્સ સફળતાપૂર્વક સાચવાઈ ગઈ."
 
 msgid "Powered by"
 msgstr "શક્તિ વડે"
@@ -179,240 +245,14 @@ msgstr ""
 msgid "Privacy, GDPR & Branding settings saved successfully."
 msgstr "ગોપનીયતા, GDPR & બ્રાંડિંગ સુવિધાઓ સફળતાપૂર્વક સંગ્રહિત."
 
+msgid "Unnamed Form"
+msgstr "નામહીન ફોર્મ"
+
 msgid "Form preview"
 msgstr "ફોર્મ પૂર્વાવલોકન"
 
 msgid "Unable to load form preview."
 msgstr "ફોર્મ પૂર્વાવલોકન લોડ કરવામાં અસમર્થ."
-
-msgid "Google Spreadsheet ID"
-msgstr "ગૂગલ સ્પ્રેડશીટ ID"
-
-msgid "Google Spreadsheet Tab Name"
-msgstr "ગૂગલ સ્પ્રેડશીટ ટેબ નામ"
-
-msgid "Google Spreadsheet Tab ID"
-msgstr "ગૂગલ સ્પ્રેડશીટ ટેબ ID"
-
-msgid ""
-"Click here to Setup form feeds settings to easily configure multiple feeds "
-"simultaneously"
-msgstr ""
-"એકસાથે ઘણા ફીડને સરળતાથી રૂપરેખાંકિત કરવા માટે ફોર્મ ફીડની સેટિંગ્સને સેટઅપ કરવા માટે અહીં ક્લિક "
-"કરો"
-
-msgid ""
-"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> is "
-"missing or expired. Please authenticate to continue syncing data without "
-"interruptions."
-msgstr ""
-"તમારો ગૂગલ કનેક્શન <strong>GSheetConnector for Elementor Forms</strong> ગુમાવ્યું અથવા "
-"સમાપ્ત થયું છે. કૃપા કરીને ડેટાને વિક્ષેપ વિના સમીટ કરવા માટે ઓથેન્ટિકેટ કરો."
-
-msgid ""
-"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
-"consider leaving a 5-star review. Your support helps us improve and grow."
-msgstr ""
-"જો તમે <strong>GSheetConnector for Elementor Forms</strong> નો આનંદ માણી રહ્યા છો, તો "
-"કૃપા કરી 5-તારા સમીક્ષા મૂકવાનો વિચાર કરો. તમારો ટેકો અમને સુધારવા અને વધવા માટે મદદ કરે છે."
-
-msgid "GDPR & Privacy Policy"
-msgstr "GDPR & ગોપનીયતા નીતિ"
-
-msgid "Freeze Column"
-msgstr "કોલમ કચેરી"
-
-msgid "JetFormBuilder Google Sheet Connector"
-msgstr "જેટફોર્મબિલ્ડર ગૂગલ શીટ કનેક્ટર"
-
-msgid ""
-"Connect JetFormBuilder to Google Sheets and send every form submission straight to "
-"your spreadsheet automatically. Map form fields to columns, capture leads and "
-"customer inquiries in real time, and skip manual exports. Keep your team working "
-"from a single, always up-to-date sheet for faster reporting and analysis."
-msgstr ""
-"જેટફોર્મબિલ્ડરને ગૂગલ શીટ્સ સાથે કનેક્ટ કરો અને દરેક ફોર્મની સબમિશનને સીધા તમારા સ્પ્રેડશીટમાં "
-"આપોઆપણ મોકલી આપો. ફોર્મના ક્ષેત્રોને કૉલમ સાથે પસાર કરો, વીડિયો લીડ્સ અને ગ્રાહકની પૂછપરછો "
-"જળવાઈ રાખો અને મેન્યુઅલ નિકાસ જવાનું છોડી દીધું. વધુ ઝડપી રિપોર્ટિંગ અને વિશ્લેષણ માટે તે જ, કાયમ "
-"અપડેટેડ શીટમાંથી કાર્ય કરે છે."
-
-msgid ""
-"Manage the notices displayed on your connected forms and your website’s Privacy "
-"Policy page. Customize the messages to explain how submitted information may be "
-"used and stored."
-msgstr ""
-"તમારા કનેક્ટ થયેલા ફોર્મ્સ અને તમારી વેબસાઇટની ગોપનીયતા નીતિના પાનું પર દર્શાવતાં સૂચનાઓનું "
-"સંચાલન કરો. રજૂ થયેલી માહિતી કેવી રીતે ઉપયોગમાં લેવાઈ શકે છે અને સંગ્રહિત થાય છે તે સમજાવવાની "
-"સૂચનાને કસ્ટમાઇઝ કરો."
-
-msgid "Enable GDPR Notice"
-msgstr "GDPR સૂચના સક્રિય કરો"
-
-msgid ""
-"Display a notice below Elementor forms connected to Google Sheets through "
-"GSheetConnector."
-msgstr "GSheetConnector મારફત ગૂગલ શીટ્સ સાથે જોડાયેલા Elementor ફોર્મ્સ નીચે નોંધ આપી."
-
-msgid ""
-"You can customize this message using the text editor below. The notice is "
-"displayed only when this setting is enabled."
-msgstr ""
-"તમે નીચેની લખાણ સંપાદકનો ઉપયોગ કરીને આ સંદેશને કસ્ટમાઇઝ કરી શકો છો. આ સૂચના ત્યારે જ બતાવવામાં "
-"આવે છે જ્યારે આ સેટિંગને સક્રિય કરવામાં આવી હોય."
-
-msgid "Enable “Powered by GSheetConnector” credit"
-msgstr "“GSheetConnector દ્વારા શક્તિ મેળવવામાં” ક્રેડિટ સક્રિય કરો"
-
-msgid "Show a small credit link below your Elementor forms."
-msgstr "તમારા Elementor ફોર્મ્સ નીચે એક નાની ક્રેડિટ લિંક બતાવવી."
-
-msgid "Preview of the branding credit"
-msgstr "બ્રાંડિંગ ક્રેડિટનો પૂર્વાવલોકન"
-
-msgid "Display"
-msgstr "દિવસ"
-
-msgid "Visible beneath the form notice"
-msgstr "ફોર્મની સૂચનાના નીચે દેખાય છે"
-
-msgid "Hidden"
-msgstr "ગૂમ થવું"
-
-msgid "Add rel=\"nofollow\" to the branding link"
-msgstr "બ્રાંડિંગ લિંકને rel=\"nofollow\" ઉમેરો"
-
-msgid "Enable Privacy Policy Notice"
-msgstr "ગોપનીયતા નીતિના સૂચનાને સક્રિય કરો"
-
-msgid ""
-"Choose where to display a privacy notice on your website’s designated Privacy "
-"Policy page."
-msgstr ""
-"તમારી વેબસાઇટની નિર્ધારિત ગોપનીયતા નીતિ પૃષ્ઠ પર ગોપનીયતા સૂચનાને બતાવવા માટે પસંદ કરો."
-
-msgid "Display On"
-msgstr "જે પર દર્શાવો"
-
-msgid "Shown on your website’s designated Privacy Policy page."
-msgstr "તમારી વેબસાઇટની નિર્ધારિત ગોપનીયતા નીતિ પૃષ્ઠ પર દર્શાવાય છે."
-
-msgid "View Privacy Policy Page"
-msgstr "ગોપનીયતા નીતિ પૃષ્ઠ જુઓ"
-
-msgid ""
-"No Privacy Policy page has been selected. Please configure one in Settings → "
-"Privacy."
-msgstr ""
-"કોઈ ગોપણતા નીતિ પૃષ્ઠ પસંદ કરેલ નથી. કૃપા કરીને એકને સેટિંગ્સ → ગોપનીયતા માં રૂપરેખાંકિત કરો."
-
-msgid ""
-"Customize this message to match your website’s data practices. The notice is "
-"displayed according to the setting selected above."
-msgstr ""
-"આ સંદેશને તમારી વેબસાઇટની ડેટા પ્રથાઓ સાથે મેળ ખાતા માટે કસ્ટમાઇઝ કરો. જેવી રીતે જુઓ આ પ્રશ્નને "
-"ઉપર પસંદ કરેલી સેટિંગ અનુસાર દર્શાવ થશે."
-
-msgid "GDPR Notices"
-msgstr "GDPR સૂચનાઓ"
-
-msgid "Form Preview"
-msgstr "ફોર્મ પૂર્વાવલોકન"
-
-msgid "No forms found"
-msgstr "કોઈ ફોર્મ મળ્યું નથી"
-
-msgid "No Elementor forms found."
-msgstr "કોઈ Elementor ફોર્મ મળ્યું નથી."
-
-msgid "Save Settings successfully."
-msgstr "સેટિંગ્સ સફળતાપૂર્વક સંગ્રહિત."
-
-msgid "[Atomic Form]"
-msgstr "[એટમિક ફોર્મ]"
-
-msgid "Last connected with %s."
-msgstr "આખરી વખત %s સાથે કનેકટ થયેલ."
-
-msgid ""
-"Last connected with %s. Sign in with the same account so your existing sheets and "
-"feeds keep working."
-msgstr ""
-"આખરી વખત %s સાથે કનેક્ટ થયેલ. તમારી મૌજ હોવાથી સંગઠિત કરવામાં આવેલ શીટ્સ અને ફીડ સાથે સાઇન "
-"ઇન કરો."
-
-msgid ""
-"Currently connected as %s. Note this account, you will need to sign in with it "
-"again."
-msgstr "વિશેષમાં %s તરીકે કનેક્ટેડ. આ ખાતું નોંધો, પછી ફરીથી સાઇન ઇન કરવામાં જરૂર પડશે."
-
-msgid ""
-"Network Active\n"
-"      plugins"
-msgstr ""
-"નેટવર્ક સક્રિય\n"
-"      પ્લગિન્સ"
-
-msgid "Inactive Plugins"
-msgstr "અક્રિyat ફિલ્ટર્સ"
-
-msgid "View Documentation"
-msgstr "દસ્તાવેજીકરણ જુઓ"
-
-msgid "Docs"
-msgstr "દસ્તાવેજો"
-
-msgid "Get Support"
-msgstr "સહાય મેળવો"
-
-msgid "Support"
-msgstr "સમર્થન"
-
-msgid ""
-"Google Sheet Connector Elementor Add-on requires Elementor Pro or Pro Elements or "
-"MetForm Plugin to be installed and activated."
-msgstr ""
-"ગૂગલ શીટ કનેક્ટર એલિમેન્ટર એડ-ઓનને એલિમેન્ટર પ્રો અથવા પ્રો એલિમેન્ટ્સ અથવા મેટફોર્મ પ્લગિન ઇન્સ્ટોલ "
-"અને સક્રિય કરવાની જરૂર છે."
-
-msgid "GSheetConnector For Elementor Forms"
-msgstr "એલિમેન્ટર ફોર્મ માટે GSheetConnector"
-
-msgid "Get Elementor Google Sheet Pro"
-msgstr "એલિમેન્ટર ગૂગલ શીટ પ્રો મેળવો"
-
-msgid "No error logs found."
-msgstr "કોઈ ભૂલ લોગ્સ મળ્યા નથી."
-
-msgid "Permission denied."
-msgstr "પરવાનગી નકારી."
-
-msgid "Total Entries"
-msgstr "કુલ એન્ટ્રીઓ"
-
-msgid "Form"
-msgstr "ફોર્મ"
-
-msgid "No Form Feeds Created Yet"
-msgstr "હજી સુધી કોઈ ફોર્મ ફીડ્સ બનાવવામાં આવ્યા નથી"
-
-msgid ""
-"Connect your form to Google Sheets to automatically sync submissions in real time. "
-"Create a feed to start sending data to your spreadsheet."
-msgstr ""
-"તમારા ફોર્મને Google Sheets સાથે જોડવા માટે સતત મૂળભૂત પ્રકાશન છે. ડેટા તમારા સ્પ્રેડશીટમાં "
-"મોકલવા માટે ફીડ બનાવો."
-
-msgid "Not connected"
-msgstr "જોડાયેલ નથી"
-
-msgid "You do not have permission to perform this action."
-msgstr "આ ક્રિયા કરવા માટે તમારી પાસે પરવાનગી નથી."
-
-msgid "Uninstall settings saved successfully."
-msgstr "અનઇન્સ્ટોલ સેટિંગ્સ સફળતાપૂર્વક સાચવાઈ ગઈ."
-
-msgid "Unnamed Form"
-msgstr "નામહીન ફોર્મ"
 
 msgid "GSheetConnector"
 msgstr "GSheetConnector"
@@ -429,6 +269,15 @@ msgstr "ના"
 msgid "Google Spreadsheet Name"
 msgstr "ગૂગલ સ્પ્રેડશીટ નામ"
 
+msgid "Google Spreadsheet ID"
+msgstr "ગૂગલ સ્પ્રેડશીટ ID"
+
+msgid "Google Spreadsheet Tab Name"
+msgstr "ગૂગલ સ્પ્રેડશીટ ટેબ નામ"
+
+msgid "Google Spreadsheet Tab ID"
+msgstr "ગૂગલ સ્પ્રેડશીટ ટેબ ID"
+
 msgid "View Spreadsheet"
 msgstr "સ્પ્રેડશીટ જુઓ"
 
@@ -437,6 +286,13 @@ msgstr "શીટ્સ મેળવો"
 
 msgid "Click here to configure Form Feeds"
 msgstr "ફોર્મ ફીડ્સ કન્ફિગર કરવા માટે અહીં ક્લિક કરો"
+
+msgid ""
+"Click here to Setup form feeds settings to easily configure multiple feeds "
+"simultaneously"
+msgstr ""
+"એકસાથે ઘણા ફીડને સરળતાથી રૂપરેખાંકિત કરવા માટે ફોર્મ ફીડની સેટિંગ્સને સેટઅપ કરવા માટે અહીં ક્લિક "
+"કરો"
 
 msgid "Upgrade to GSheetConnector Pro"
 msgstr "જીશીટકનેક્ટર પ્રો માટે અપગ્રેડ કરો"
@@ -487,6 +343,14 @@ msgstr "તમારા Google એકાઉન્ટ સાથે પ્રમ�
 msgid "Your connection has expired or hasn’t been set up yet."
 msgstr "તમારો કનેક્શન સમાપ્ત થઈ ગયો છે અથવા હજુ સેટઅપ કરવામાં આવ્યો નથી."
 
+msgid ""
+"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> is "
+"missing or expired. Please authenticate to continue syncing data without "
+"interruptions."
+msgstr ""
+"તમારો ગૂગલ કનેક્શન <strong>GSheetConnector for Elementor Forms</strong> ગુમાવ્યું અથવા "
+"સમાપ્ત થયું છે. કૃપા કરીને ડેટાને વિક્ષેપ વિના સમીટ કરવા માટે ઓથેન્ટિકેટ કરો."
+
 msgid "Authenticate Now"
 msgstr "હવે પ્રમાણિત કરો"
 
@@ -498,6 +362,13 @@ msgstr "બંધી નાખો"
 
 msgid "Enjoying the Plugin?"
 msgstr "પ્લગિનનો આનંદ માણી રહ્યા છો?"
+
+msgid ""
+"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
+"consider leaving a 5-star review. Your support helps us improve and grow."
+msgstr ""
+"જો તમે <strong>GSheetConnector for Elementor Forms</strong> નો આનંદ માણી રહ્યા છો, તો "
+"કૃપા કરી 5-તારા સમીક્ષા મૂકવાનો વિચાર કરો. તમારો ટેકો અમને સુધારવા અને વધવા માટે મદદ કરે છે."
 
 msgid "Ok, you deserve it!"
 msgstr "બરાબર, તમે આને હકદાર છો!"
@@ -525,6 +396,9 @@ msgstr "સેટિંગ્સ"
 
 msgid "System Status"
 msgstr "સિસ્ટમ સ્થિતિ"
+
+msgid "GDPR & Privacy Policy"
+msgstr "GDPR & ગોપનીયતા નીતિ"
 
 msgid "Extensions"
 msgstr "વિસ્તરણ"
@@ -865,6 +739,9 @@ msgstr ""
 msgid "Header Behavior"
 msgstr "હેડર વર્તન"
 
+msgid "Freeze Column"
+msgstr "કોલમ કચેરી"
+
 msgid "Sheet Sorting"
 msgstr "શીટ સોર્ટિંગ"
 
@@ -1161,6 +1038,20 @@ msgstr ""
 "વર્ડપ્રેસ કોર ડેટા (જેમ કે ટિપ્પણો અથવા કસ્ટમ સબમિશન્સ) ને ગૂગલ શીટ્સમાં આપોઆપ મોકલો. વેબસાઇટ "
 "ડેટા ટ્રેકિંગને સરળ બનાવો, રેકોર્ડ રાખવાની પ્રક્રિયાને ઓટોમેટ કરો, અને એક ગોઠવેલા સ્પ્રેડશીટમાં "
 "મહત્વપૂર્ણ માહિતી કેન્દ્રિત કરો."
+
+msgid "JetFormBuilder Google Sheet Connector"
+msgstr "જેટફોર્મબિલ્ડર ગૂગલ શીટ કનેક્ટર"
+
+msgid ""
+"Connect JetFormBuilder to Google Sheets and send every form submission straight to "
+"your spreadsheet automatically. Map form fields to columns, capture leads and "
+"customer inquiries in real time, and skip manual exports. Keep your team working "
+"from a single, always up-to-date sheet for faster reporting and analysis."
+msgstr ""
+"જેટફોર્મબિલ્ડરને ગૂગલ શીટ્સ સાથે કનેક્ટ કરો અને દરેક ફોર્મની સબમિશનને સીધા તમારા સ્પ્રેડશીટમાં "
+"આપોઆપણ મોકલી આપો. ફોર્મના ક્ષેત્રોને કૉલમ સાથે પસાર કરો, વીડિયો લીડ્સ અને ગ્રાહકની પૂછપરછો "
+"જળવાઈ રાખો અને મેન્યુઅલ નિકાસ જવાનું છોડી દીધું. વધુ ઝડપી રિપોર્ટિંગ અને વિશ્લેષણ માટે તે જ, કાયમ "
+"અપડેટેડ શીટમાંથી કાર્ય કરે છે."
 
 msgid "WooCommerce Google Sheet Connector"
 msgstr "વૂકોમર્સ ગૂગલ શીટ કનેક્ટર"
@@ -1569,6 +1460,97 @@ msgstr "કસ્ટમ મેપિંગ"
 msgid "Video Tutorials"
 msgstr "વિડિયો ટ્યુટોરિયલ"
 
+msgid ""
+"Manage the notices displayed on your connected forms and your website’s Privacy "
+"Policy page. Customize the messages to explain how submitted information may be "
+"used and stored."
+msgstr ""
+"તમારા કનેક્ટ થયેલા ફોર્મ્સ અને તમારી વેબસાઇટની ગોપનીયતા નીતિના પાનું પર દર્શાવતાં સૂચનાઓનું "
+"સંચાલન કરો. રજૂ થયેલી માહિતી કેવી રીતે ઉપયોગમાં લેવાઈ શકે છે અને સંગ્રહિત થાય છે તે સમજાવવાની "
+"સૂચનાને કસ્ટમાઇઝ કરો."
+
+msgid "Enable GDPR Notice"
+msgstr "GDPR સૂચના સક્રિય કરો"
+
+msgid ""
+"Display a notice below Elementor forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr "GSheetConnector મારફત ગૂગલ શીટ્સ સાથે જોડાયેલા Elementor ફોર્મ્સ નીચે નોંધ આપી."
+
+msgid ""
+"You can customize this message using the text editor below. The notice is "
+"displayed only when this setting is enabled."
+msgstr ""
+"તમે નીચેની લખાણ સંપાદકનો ઉપયોગ કરીને આ સંદેશને કસ્ટમાઇઝ કરી શકો છો. આ સૂચના ત્યારે જ બતાવવામાં "
+"આવે છે જ્યારે આ સેટિંગને સક્રિય કરવામાં આવી હોય."
+
+msgid "Enable “Powered by GSheetConnector” credit"
+msgstr "“GSheetConnector દ્વારા શક્તિ મેળવવામાં” ક્રેડિટ સક્રિય કરો"
+
+msgid "Show a small credit link below your Elementor forms."
+msgstr "તમારા Elementor ફોર્મ્સ નીચે એક નાની ક્રેડિટ લિંક બતાવવી."
+
+msgid "Preview of the branding credit"
+msgstr "બ્રાંડિંગ ક્રેડિટનો પૂર્વાવલોકન"
+
+msgid "Display"
+msgstr "દિવસ"
+
+msgid "Visible beneath the form notice"
+msgstr "ફોર્મની સૂચનાના નીચે દેખાય છે"
+
+msgid "Hidden"
+msgstr "ગૂમ થવું"
+
+msgid "Add rel=\"nofollow\" to the branding link"
+msgstr "બ્રાંડિંગ લિંકને rel=\"nofollow\" ઉમેરો"
+
+msgid "Enable Privacy Policy Notice"
+msgstr "ગોપનીયતા નીતિના સૂચનાને સક્રિય કરો"
+
+msgid ""
+"Choose where to display a privacy notice on your website’s designated Privacy "
+"Policy page."
+msgstr ""
+"તમારી વેબસાઇટની નિર્ધારિત ગોપનીયતા નીતિ પૃષ્ઠ પર ગોપનીયતા સૂચનાને બતાવવા માટે પસંદ કરો."
+
+msgid "Display On"
+msgstr "જે પર દર્શાવો"
+
+msgid "Shown on your website’s designated Privacy Policy page."
+msgstr "તમારી વેબસાઇટની નિર્ધારિત ગોપનીયતા નીતિ પૃષ્ઠ પર દર્શાવાય છે."
+
+msgid "View Privacy Policy Page"
+msgstr "ગોપનીયતા નીતિ પૃષ્ઠ જુઓ"
+
+msgid ""
+"No Privacy Policy page has been selected. Please configure one in Settings → "
+"Privacy."
+msgstr ""
+"કોઈ ગોપણતા નીતિ પૃષ્ઠ પસંદ કરેલ નથી. કૃપા કરીને એકને સેટિંગ્સ → ગોપનીયતા માં રૂપરેખાંકિત કરો."
+
+msgid ""
+"Customize this message to match your website’s data practices. The notice is "
+"displayed according to the setting selected above."
+msgstr ""
+"આ સંદેશને તમારી વેબસાઇટની ડેટા પ્રથાઓ સાથે મેળ ખાતા માટે કસ્ટમાઇઝ કરો. જેવી રીતે જુઓ આ પ્રશ્નને "
+"ઉપર પસંદ કરેલી સેટિંગ અનુસાર દર્શાવ થશે."
+
+msgid "GDPR Notices"
+msgstr "GDPR સૂચનાઓ"
+
+msgid "Form Preview"
+msgstr "ફોર્મ પૂર્વાવલોકન"
+
+msgid "No forms found"
+msgstr "કોઈ ફોર્મ મળ્યું નથી"
+
+msgid "No Elementor forms found."
+msgstr "કોઈ Elementor ફોર્મ મળ્યું નથી."
+
+msgid "Save Settings successfully."
+msgstr "સેટિંગ્સ સફળતાપૂર્વક સંગ્રહિત."
+
 msgid "Google Sheets Setup Required"
 msgstr "ગૂગલ શીટ્સ સેટઅપ જરૂરી છે"
 
@@ -1630,6 +1612,9 @@ msgstr "ફોર્મ પસંદ કરો"
 
 msgid "Unknown Element ID"
 msgstr "અજ્ઞાત એલિમેન્ટ ID"
+
+msgid "[Atomic Form]"
+msgstr "[એટમિક ફોર્મ]"
 
 msgid "MetForm: "
 msgstr "MetForm: "
@@ -1781,6 +1766,9 @@ msgstr ""
 "દર્શાવેલ કનેક્શન માર્ગદર્શિકા માં પગલું 4 ને જુઓ.</strong><br> પછી, કનેક્શનને નિષ્ક્રિય કરો અને "
 "ફરીથી અધિકૃત કરો, ખાતરી કરો કે ગૂગલ ડ્રાઈવ અને ગૂગલ શીટ્સ પરવાનગીઓ સક્રિય છે.</p>"
 
+msgid "Last connected with %s."
+msgstr "આખરી વખત %s સાથે કનેકટ થયેલ."
+
 msgid "Connected"
 msgstr "જોડાયેલ"
 
@@ -1797,6 +1785,13 @@ msgstr "તમારો ગૂગલ એકાઉન્ટ કનેક્ટ �
 msgid ""
 "Securely link your Google account to start syncing form entries automatically."
 msgstr "ફોર્મ એન્ટ્રીઓને આપમેળે સમંકલન કરવા માટે તમારા ગૂગલ એકાઉન્ટને સુરક્ષિત રીતે લિંક કરો."
+
+msgid ""
+"Last connected with %s. Sign in with the same account so your existing sheets and "
+"feeds keep working."
+msgstr ""
+"આખરી વખત %s સાથે કનેક્ટ થયેલ. તમારી મૌજ હોવાથી સંગઠિત કરવામાં આવેલ શીટ્સ અને ફીડ સાથે સાઇન "
+"ઇન કરો."
 
 msgid "Sign in with Google"
 msgstr "Google સાથે સાઇન ઇન કરો"
@@ -2013,6 +2008,11 @@ msgid ""
 msgstr ""
 "શું તમે Google Sheets એકીકરણ અક્ષમ કરવા માંગો છો?\n"
 "        આ તમારા ફોર્મ પ્રવેશોને સમન્વયિત થવા રોકશે."
+
+msgid ""
+"Currently connected as %s. Note this account, you will need to sign in with it "
+"again."
+msgstr "વિશેષમાં %s તરીકે કનેક્ટેડ. આ ખાતું નોંધો, પછી ફરીથી સાઇન ઇન કરવામાં જરૂર પડશે."
 
 msgid "Permission Not Allowed"
 msgstr "પરવાનગી મંજૂર નથી"
@@ -2236,8 +2236,18 @@ msgstr "લેખકની વેબસાઇટ"
 msgid "Theme directory location"
 msgstr "થિમ ડિરેક્ટરી સ્થાન"
 
+msgid ""
+"Network Active\n"
+"      plugins"
+msgstr ""
+"નેટવર્ક સક્રિય\n"
+"      પ્લગિન્સ"
+
 msgid "Active Plugins"
 msgstr "સક્રિય પ્લગઇન્સ"
+
+msgid "Inactive Plugins"
+msgstr "અક્રિyat ફિલ્ટર્સ"
 
 msgid "Server"
 msgstr "સર્વર"

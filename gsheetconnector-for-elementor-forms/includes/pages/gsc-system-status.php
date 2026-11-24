@@ -857,13 +857,6 @@ if (is_multisite()) {
 
 <table>
   <?php
-  global $gselef_wp_filesystem;
-
-  if (empty($gselef_wp_filesystem)) {
-    require_once ABSPATH . 'wp-admin/includes/file.php';
-    WP_Filesystem();
-  }
-
   /* Safer uploads directory */
   $gselef_upload_dir = wp_get_upload_dir();
   $gselef_uploads_path = isset($gselef_upload_dir['basedir']) ? $gselef_upload_dir['basedir'] : '';
@@ -878,11 +871,7 @@ if (is_multisite()) {
 
   foreach ($gselef_paths as $gselef_label => $gselef_path) {
 
-    $gselef_writable = (
-      isset($gselef_wp_filesystem) &&
-      $gselef_wp_filesystem->exists($gselef_path) &&
-      $gselef_wp_filesystem->is_writable($gselef_path)
-    );
+    $gselef_writable = ($gselef_path !== '' && file_exists($gselef_path) && wp_is_writable($gselef_path));
     ?>
     <tr>
       <td><?php echo esc_html($gselef_label); ?></td>

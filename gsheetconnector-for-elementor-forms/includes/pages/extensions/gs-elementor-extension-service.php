@@ -108,6 +108,19 @@ class gselef_ElementorForm_Extensions
         $plugin_slug  = sanitize_text_field(wp_unslash($_POST['plugin_slug']));
         $download_url = esc_url_raw(wp_unslash($_POST['download_url']));
 
+        // Only plugin packages hosted on WordPress.org can be installed from here.
+        $download_parts = wp_parse_url($download_url);
+        if (
+            empty($download_parts['scheme']) || 'https' !== $download_parts['scheme']
+            || empty($download_parts['host']) || 'downloads.wordpress.org' !== strtolower($download_parts['host'])
+            || ! empty($download_parts['port'])
+            || empty($download_parts['path']) || ! preg_match('#^/plugin/[A-Za-z0-9._-]+\.zip$#', $download_parts['path'])
+        ) {
+            wp_send_json_error(array(
+                'message' => __('Invalid download URL.', 'gsheetconnector-for-elementor-forms')
+            ));
+        }
+
         require_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';
         require_once ABSPATH . 'wp-admin/includes/plugin-install.php';
         require_once ABSPATH . 'wp-admin/includes/file.php';
@@ -121,6 +134,15 @@ class gselef_ElementorForm_Extensions
         if (is_wp_error($result)) {
             wp_send_json_error(array(
                 'message' => __('Installation failed: ', 'gsheetconnector-for-elementor-forms') . $result->get_error_message()
+            ));
+        }
+
+        // The upgrader returns true only when the plugin was really installed (false/empty on download or unpack failure).
+        if (true !== $result) {
+            $skin_errors = $upgrader->skin->get_errors();
+            $skin_message = is_wp_error($skin_errors) && $skin_errors->has_errors() ? $skin_errors->get_error_message() : '';
+            wp_send_json_error(array(
+                'message' => __('Installation failed: ', 'gsheetconnector-for-elementor-forms') . $skin_message
             ));
         }
 

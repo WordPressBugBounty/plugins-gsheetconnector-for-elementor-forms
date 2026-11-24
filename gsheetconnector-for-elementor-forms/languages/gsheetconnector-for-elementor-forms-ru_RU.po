@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 18:58+0530\n"
-"PO-Revision-Date: 2026-11-13 19:19+0530\n"
+"POT-Creation-Date: 2026-11-24 19:45+0530\n"
+"PO-Revision-Date: 2026-11-24 19:53+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: ru_RU <noreply@poforge.com>\n"
 "Language: ru_RU\n"
@@ -15,97 +15,11 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 
 msgid ""
-"Google Sheet Connector: your saved Google credentials are currently stored without "
-"encryption because the PHP OpenSSL extension is not enabled on this server. The "
-"plugin will keep working, but please ask your hosting provider to enable OpenSSL "
-"so these credentials can be encrypted at rest."
+"The Google sign-in response could not be verified. Please click Sign in with "
+"Google again."
 msgstr ""
-"Google Sheet Connector: ваши сохраненные учетные данные Google в настоящее время "
-"хранятся без шифрования, так как расширение PHP OpenSSL не включено на этом "
-"сервере. Плагин продолжит работать, но, пожалуйста, попросите вашего хостинг-"
-"провайдера включить OpenSSL, чтобы эти учетные данные могли шифроваться в покое."
-
-msgid ""
-"Track how your Elementor Forms submissions are coming in and which ones still need "
-"attention."
-msgstr ""
-"Отслеживайте, как поступают ваши отправки форм Elementor и какие из них все еще "
-"требуют внимания."
-
-msgid ""
-"No Elementor form submissions found yet. Entries are read from Elementor Pro’s "
-"Submissions list, so keep “Collect Submissions” enabled on your forms."
-msgstr ""
-"Формы Elementor пока не найдены. Записи считываются из списка отправок Elementor "
-"Pro, поэтому оставляйте «Собирать отправки» включенным для ваших форм."
-
-msgid "Entries Over Time (Last 30 Days)"
-msgstr "Записи за время (последние 30 дней)"
-
-msgid "Form preview"
-msgstr "Предварительный просмотр формы"
-
-msgid "Unable to load form preview."
-msgstr "Не удалось загрузить предварительный просмотр формы."
-
-msgid ""
-"Click here to Setup form feeds settings to easily configure multiple feeds "
-"simultaneously"
-msgstr ""
-"Нажмите здесь, чтобы настроить параметры получения форм для легкой конфигурации "
-"нескольких потоков одновременно"
-
-msgid ""
-"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> is "
-"missing or expired. Please authenticate to continue syncing data without "
-"interruptions."
-msgstr ""
-"Ваше соединение с Google для <strong>GSheetConnector for Elementor Forms</strong> "
-"отсутствует или истекло. Пожалуйста, выполните аутентификацию, чтобы продолжить "
-"синхронизацию данных без прерываний."
-
-msgid ""
-"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
-"consider leaving a 5-star review. Your support helps us improve and grow."
-msgstr ""
-"Если вам нравится <strong>GSheetConnector for Elementor Forms</strong>, "
-"пожалуйста, подумайте о том, чтобы оставить отзыв на 5 звезд. Ваша поддержка "
-"помогает нам улучшаться и развиваться."
-
-msgid ""
-"Connect JetFormBuilder to Google Sheets and send every form submission straight to "
-"your spreadsheet automatically. Map form fields to columns, capture leads and "
-"customer inquiries in real time, and skip manual exports. Keep your team working "
-"from a single, always up-to-date sheet for faster reporting and analysis."
-msgstr ""
-"Подключите JetFormBuilder к Google Sheets и автоматически отправляйте каждую "
-"отправку формы прямо в вашу таблицу. Соответствуйте полям формы столбцам, "
-"захватывайте потенциальных клиентов и запросы в реальном времени и избегайте "
-"ручного экспорта. Держите вашу команду работающей с единой, всегда актуальной "
-"таблицей для более быстрого отчетности и анализа."
-
-msgid ""
-"Display a notice below Elementor forms connected to Google Sheets through "
-"GSheetConnector."
-msgstr ""
-"Отображайте уведомление ниже форм Elementor, подключенных к Google Sheets через "
-"GSheetConnector."
-
-msgid "Show a small credit link below your Elementor forms."
-msgstr "Показать небольшую ссылку на кредит ниже ваших форм Elementor."
-
-msgid "No Elementor forms found."
-msgstr "Формы Elementor не найдены."
-
-msgid "[Atomic Form]"
-msgstr "[Atomic Form]"
-
-msgid ""
-"Network Active\n"
-"      plugins"
-msgstr ""
-"Активные плагины сети\n"
-"      "
+"Ответ входа в систему Google не может быть проверен. Пожалуйста, нажмите 'Вход с "
+"помощью Google' снова."
 
 msgid "View Documentation"
 msgstr "Просмотреть документацию"
@@ -135,6 +49,17 @@ msgstr "Получите Elementor Google Sheet Pro"
 msgid "No error logs found."
 msgstr "Логи ошибок не найдены."
 
+msgid ""
+"Google Sheet Connector: your saved Google credentials are currently stored without "
+"encryption because the PHP OpenSSL extension is not enabled on this server. The "
+"plugin will keep working, but please ask your hosting provider to enable OpenSSL "
+"so these credentials can be encrypted at rest."
+msgstr ""
+"Google Sheet Connector: ваши сохраненные учетные данные Google в настоящее время "
+"хранятся без шифрования, так как расширение PHP OpenSSL не включено на этом "
+"сервере. Плагин продолжит работать, но, пожалуйста, попросите вашего хостинг-"
+"провайдера включить OpenSSL, чтобы эти учетные данные могли шифроваться в покое."
+
 msgid "Entries"
 msgstr "Записи"
 
@@ -159,6 +84,20 @@ msgstr "Новые сегодня"
 msgid "Entries Dashboard"
 msgstr "Приборная панель записей"
 
+msgid ""
+"Track how your Elementor Forms submissions are coming in and which ones still need "
+"attention."
+msgstr ""
+"Отслеживайте, как поступают ваши отправки форм Elementor и какие из них все еще "
+"требуют внимания."
+
+msgid ""
+"No Elementor form submissions found yet. Entries are read from Elementor Pro’s "
+"Submissions list, so keep “Collect Submissions” enabled on your forms."
+msgstr ""
+"Формы Elementor пока не найдены. Записи считываются из списка отправок Elementor "
+"Pro, поэтому оставляйте «Собирать отправки» включенным для ваших форм."
+
 msgid "Form"
 msgstr "Форма"
 
@@ -167,6 +106,9 @@ msgstr "Все формы (%s)"
 
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
+
+msgid "Entries Over Time (Last 30 Days)"
+msgstr "Записи за время (последние 30 дней)"
 
 msgid "Entries by Status"
 msgstr "Записи по статусу"
@@ -310,6 +252,12 @@ msgstr "Настройки конфиденциальности, GDPR и бре�
 msgid "Unnamed Form"
 msgstr "Безымянная форма"
 
+msgid "Form preview"
+msgstr "Предварительный просмотр формы"
+
+msgid "Unable to load form preview."
+msgstr "Не удалось загрузить предварительный просмотр формы."
+
 msgid "GSheetConnector"
 msgstr "GSheetConnector"
 
@@ -342,6 +290,13 @@ msgstr "Получить таблицы"
 
 msgid "Click here to configure Form Feeds"
 msgstr "Нажмите здесь, чтобы настроить подачу форм"
+
+msgid ""
+"Click here to Setup form feeds settings to easily configure multiple feeds "
+"simultaneously"
+msgstr ""
+"Нажмите здесь, чтобы настроить параметры получения форм для легкой конфигурации "
+"нескольких потоков одновременно"
 
 msgid "Upgrade to GSheetConnector Pro"
 msgstr "Обновите до GSheetConnector Pro"
@@ -392,6 +347,15 @@ msgstr "Аутентификация с вашей учетной записью
 msgid "Your connection has expired or hasn’t been set up yet."
 msgstr "Ваше соединение истекло или еще не настроено."
 
+msgid ""
+"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> is "
+"missing or expired. Please authenticate to continue syncing data without "
+"interruptions."
+msgstr ""
+"Ваше соединение с Google для <strong>GSheetConnector for Elementor Forms</strong> "
+"отсутствует или истекло. Пожалуйста, выполните аутентификацию, чтобы продолжить "
+"синхронизацию данных без прерываний."
+
 msgid "Authenticate Now"
 msgstr "Авторизоваться сейчас"
 
@@ -403,6 +367,14 @@ msgstr "Закрыть"
 
 msgid "Enjoying the Plugin?"
 msgstr "Нравится плагин?"
+
+msgid ""
+"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
+"consider leaving a 5-star review. Your support helps us improve and grow."
+msgstr ""
+"Если вам нравится <strong>GSheetConnector for Elementor Forms</strong>, "
+"пожалуйста, подумайте о том, чтобы оставить отзыв на 5 звезд. Ваша поддержка "
+"помогает нам улучшаться и развиваться."
 
 msgid "Ok, you deserve it!"
 msgstr "Хорошо, вы это заслужили!"
@@ -1098,6 +1070,18 @@ msgstr ""
 msgid "JetFormBuilder Google Sheet Connector"
 msgstr "JetFormBuilder Google Sheet Connector"
 
+msgid ""
+"Connect JetFormBuilder to Google Sheets and send every form submission straight to "
+"your spreadsheet automatically. Map form fields to columns, capture leads and "
+"customer inquiries in real time, and skip manual exports. Keep your team working "
+"from a single, always up-to-date sheet for faster reporting and analysis."
+msgstr ""
+"Подключите JetFormBuilder к Google Sheets и автоматически отправляйте каждую "
+"отправку формы прямо в вашу таблицу. Соответствуйте полям формы столбцам, "
+"захватывайте потенциальных клиентов и запросы в реальном времени и избегайте "
+"ручного экспорта. Держите вашу команду работающей с единой, всегда актуальной "
+"таблицей для более быстрого отчетности и анализа."
+
 msgid "WooCommerce Google Sheet Connector"
 msgstr "Подключение Google Sheets для WooCommerce"
 
@@ -1194,6 +1178,9 @@ msgstr "У вас нет прав для установки плагина."
 
 msgid "Missing required parameters."
 msgstr "Отсутствуют обязательные параметры."
+
+msgid "Invalid download URL."
+msgstr "Недопустимый URL для загрузки."
 
 msgid "Installation failed: "
 msgstr "Ошибка установки: "
@@ -1527,6 +1514,13 @@ msgid "Enable GDPR Notice"
 msgstr "Включить уведомление GDPR"
 
 msgid ""
+"Display a notice below Elementor forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr ""
+"Отображайте уведомление ниже форм Elementor, подключенных к Google Sheets через "
+"GSheetConnector."
+
+msgid ""
 "You can customize this message using the text editor below. The notice is "
 "displayed only when this setting is enabled."
 msgstr ""
@@ -1535,6 +1529,9 @@ msgstr ""
 
 msgid "Enable “Powered by GSheetConnector” credit"
 msgstr "Включить кредит «С поддержкой GSheetConnector»"
+
+msgid "Show a small credit link below your Elementor forms."
+msgstr "Показать небольшую ссылку на кредит ниже ваших форм Elementor."
 
 msgid "Preview of the branding credit"
 msgstr "Предпросмотр брендингового кредита"
@@ -1592,6 +1589,9 @@ msgstr "Предпросмотр формы"
 
 msgid "No forms found"
 msgstr "Формы не найдены"
+
+msgid "No Elementor forms found."
+msgstr "Формы Elementor не найдены."
 
 msgid "Save Settings successfully."
 msgstr "Настройки успешно сохранены."
@@ -1658,6 +1658,9 @@ msgstr "Выбрать форму"
 
 msgid "Unknown Element ID"
 msgstr "Неизвестный ID элемента"
+
+msgid "[Atomic Form]"
+msgstr "[Atomic Form]"
 
 msgid "MetForm: "
 msgstr "MetForm: "
@@ -2306,6 +2309,13 @@ msgstr "Сайт автора"
 
 msgid "Theme directory location"
 msgstr "Расположение каталога темы"
+
+msgid ""
+"Network Active\n"
+"      plugins"
+msgstr ""
+"Активные плагины сети\n"
+"      "
 
 msgid "Active Plugins"
 msgstr "Активные плагины"

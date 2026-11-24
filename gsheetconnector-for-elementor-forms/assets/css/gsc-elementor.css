@@ -729,35 +729,6 @@
 .gselef-free .full-table > tbody > :nth-child(even) {
   background-color: #f6f7f7;
 }
-.pagination {
-  display: flex;
-  gap: 6px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-}
-.gselef-free .pagination .current {
-  background: #199436;
-  color: #fff;
-  border-color: #199436;
-}
-.gselef-free .pagination a,
-.pagination span {
-  display: inline-block;
-  padding: 6px 12px !important;
-  border: 1px solid #dcdcde;
-  border-radius: 4px;
-  text-decoration: none;
-  background: #fff;
-  color: #1d2327;
-  font-size: 13px;
-}
-.pagination a:hover {
-  background: #f0f0f1;
-}
 
 .gselef-free .form-feed-table-common .fa-pen-to-square {
   color: #3b82f6;

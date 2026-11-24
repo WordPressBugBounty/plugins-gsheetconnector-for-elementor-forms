@@ -838,7 +838,7 @@ document.addEventListener("DOMContentLoaded", function () {
 /**   jquery For Badge  */
 document.addEventListener("DOMContentLoaded", function () {
   var el = document.querySelector(".gselef-selected-method");
-  var getvalue = el.getAttribute("data-value");
+  var getvalue = el ? el.getAttribute("data-value") : "";
 
   if (el && el.dataset.value && el.dataset.value.trim() !== "") {
     var badgeText = el.dataset.value.trim();
@@ -1128,8 +1128,8 @@ jQuery(document).ready(function ($) {
     $.post(
       ajaxurl,
       {
-        action: "elefgs_free_paginate_feed_list",
-        security: $("#gselef-pagination-nonce").val(),
+        action: "elefgs_free_load_feed_list",
+        security: $("#gselef-feed-list-nonce").val(),
       },
       function (res) {
         if (res.success) {

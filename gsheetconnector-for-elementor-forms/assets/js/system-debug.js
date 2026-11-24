@@ -42,6 +42,11 @@
           var label = cols[0].innerText.trim();
           var value = cols[1].innerText.trim();
 
+          /* Filesystem Permission rows have a third column (Writable / Not Writable) */
+          if (contentDiv.id === "ftps-gselef-free-info-container" && cols.length >= 3) {
+            value += " - " + cols[2].innerText.trim();
+          }
+
           textToCopy += label + ": " + value + "\n";
         }
       });

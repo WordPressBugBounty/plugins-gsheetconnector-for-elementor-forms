@@ -6,7 +6,7 @@
  * Description: Send your Elementor Form data to your Google Spreadsheet.
  * Requires at least: 5.6
  * Requires PHP: 7.4
- * Version: 1.4.0
+ * Version: 1.4.1
  * Author: GSheetConnector
  * Author URI: https://www.gsheetconnector.com/
  * Text Domain: gsheetconnector-for-elementor-forms
@@ -113,8 +113,8 @@ if ($gsc_activate_the_plugin) {
 /* Freemius End */
 
 // Declare some global constants
-define('GS_CONN_ELE_VERSION', '1.4.0');
-define('GS_CONN_ELE_DB_VERSION', '1.4.0');
+define('GS_CONN_ELE_VERSION', '1.4.1');
+define('GS_CONN_ELE_DB_VERSION', '1.4.1');
 define('GS_CONN_ELE_ROOT', dirname(__FILE__));
 define('GS_CONN_ELE_URL', plugins_url('/', __FILE__));
 define('GS_CONN_ELE_BASE_FILE', basename(dirname(__FILE__)) . '/gsheetconnector-for-elementor-forms.php');
@@ -479,6 +479,10 @@ public static function gsc_elementor_after_save_settings($gsc_elementor_post_id,
     $gsc_elementor_data = json_decode(sanitize_text_field(wp_unslash($_REQUEST['actions'])), true);
     // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Elementor internal request
     $elementor_post_id = isset( $_REQUEST['editor_post_id'] ) ? absint( wp_unslash( $_REQUEST['editor_post_id'] ) ): 0;
+    // Always use the document Elementor actually saved (already permission-checked), not a request value.
+    if ( ! empty( $gsc_elementor_post_id ) ) {
+        $elementor_post_id = absint( $gsc_elementor_post_id );
+    }
 
     $gsc_elementor_data = \ElementorPro\Plugin::elementor()->db->iterate_data(
         $gsc_elementor_data,
@@ -493,7 +497,7 @@ public static function gsc_elementor_after_save_settings($gsc_elementor_post_id,
                 $gsc_elemetor_new_create_sheet_name = $gsc_elementor_settings['gs_elementor_setting_create_sheet'] ?? '';
 
                     // Create new sheet if changed
-                if (!empty($gsc_elemetor_new_create_sheet_name) && $get_create_sheet_name !== $gsc_elemetor_new_create_sheet_name) {
+                if (!empty($gsc_elemetor_new_create_sheet_name) && $get_create_sheet_name !== $gsc_elemetor_new_create_sheet_name && current_user_can('manage_options') && class_exists('GSC_Elementor_Pro')) {
                     update_option('gsc_create_sheet_elementor_settings', $gsc_elemetor_new_create_sheet_name);
 
                     $doc = new GSC_Elementor_Pro();
@@ -523,7 +527,7 @@ public static function gsc_elementor_after_save_settings($gsc_elementor_post_id,
                     $gsc_elementor_spreadsheetid = $gsc_elementor_settings['manual_sheet_id'] ?? '';
                     $gsc_elementor_sheetname = $gsc_elementor_settings['manual_tab_id'] ?? 'Sheet1';
                     $sheetName = $gsc_elementor_settings['manual_tab_name'] ?? $gsc_elementor_sheetname;
-                } elseif (!empty($gsc_elementor_settings['gs_spreadsheet_id']) && !empty($gsc_elementor_settings['gs_spreadsheet_tab_name'])) {
+                } elseif (!empty($gsc_elementor_settings['gs_spreadsheet_id']) && isset($gsc_elementor_settings['gs_spreadsheet_tab_name']) && $gsc_elementor_settings['gs_spreadsheet_tab_name'] !== '') {
                     $gsc_elementor_spreadsheetid = $gsc_elementor_settings['gs_spreadsheet_id'];
                     $gsc_elementor_sheetname = $gsc_elementor_settings['gs_spreadsheet_tab_name'];
                     $sheet_tabId = get_option('elefgs_tabsId');

@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 18:58+0530\n"
-"PO-Revision-Date: 2026-11-13 19:15+0530\n"
+"POT-Creation-Date: 2026-11-24 19:45+0530\n"
+"PO-Revision-Date: 2026-11-24 19:52+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: zh_CN <noreply@poforge.com>\n"
 "Language: zh_CN\n"
@@ -14,86 +14,9 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 
 msgid ""
-"Google Sheet Connector: your saved Google credentials are currently stored "
-"without encryption because the PHP OpenSSL extension is not enabled on this "
-"server. The plugin will keep working, but please ask your hosting provider to "
-"enable OpenSSL so these credentials can be encrypted at rest."
-msgstr ""
-"Google Sheet 连接器：您保存的 Google 凭据当前未加密存储，因为此服务器上未启用 PHP "
-"OpenSSL 扩展。插件将继续正常工作，但请请求您的主机提供商启用 OpenSSL，以便这些凭据"
-"可以在静态时加密。"
-
-msgid ""
-"Track how your Elementor Forms submissions are coming in and which ones still "
-"need attention."
-msgstr "跟踪您的 Elementor 表单提交情况以及哪些仍需关注。"
-
-msgid ""
-"No Elementor form submissions found yet. Entries are read from Elementor Pro’s "
-"Submissions list, so keep “Collect Submissions” enabled on your forms."
-msgstr ""
-"尚未找到 Elementor 表单提交。条目是从 Elementor Pro 的提交列表中读取的，因此请确保"
-"在表单上启用“收集提交”。"
-
-msgid "Entries Over Time (Last 30 Days)"
-msgstr "随时间变化的条目（过去 30 天）"
-
-msgid "Form preview"
-msgstr "表单预览"
-
-msgid "Unable to load form preview."
-msgstr "无法加载表单预览。"
-
-msgid ""
-"Click here to Setup form feeds settings to easily configure multiple feeds "
-"simultaneously"
-msgstr "点击这里设置表单源设置，以便轻松同时配置多个源"
-
-msgid ""
-"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> "
-"is missing or expired. Please authenticate to continue syncing data without "
-"interruptions."
-msgstr ""
-"您的 <strong>GSheetConnector for Elementor Forms</strong> 的 Google 连接丢失或已过"
-"期。请进行身份验证以继续无干扰同步数据。"
-
-msgid ""
-"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
-"consider leaving a 5-star review. Your support helps us improve and grow."
-msgstr ""
-"如果您喜欢 <strong>GSheetConnector for Elementor Forms</strong>，请考虑留下 5 星好"
-"评。您的支持帮助我们改进和成长。"
-
-msgid ""
-"Connect JetFormBuilder to Google Sheets and send every form submission straight "
-"to your spreadsheet automatically. Map form fields to columns, capture leads and "
-"customer inquiries in real time, and skip manual exports. Keep your team working "
-"from a single, always up-to-date sheet for faster reporting and analysis."
-msgstr ""
-"将 JetFormBuilder 连接到 Google Sheets，并自动将每个表单提交直接发送到您的电子表"
-"格。将表单字段映射到列，实时捕获潜在客户和客户咨询，跳过手动导出。让您的团队始终在"
-"单一的最新电子表格上工作，以便更快的报告和分析。"
-
-msgid ""
-"Display a notice below Elementor forms connected to Google Sheets through "
-"GSheetConnector."
-msgstr "在通过 GSheetConnector 连接到 Google Sheets 的 Elementor 表单下方显示通知。"
-
-msgid "Show a small credit link below your Elementor forms."
-msgstr "在您的 Elementor 表单下方显示一个小的版权链接。"
-
-msgid "No Elementor forms found."
-msgstr "未找到 Elementor 表单。"
-
-msgid "[Atomic Form]"
-msgstr "[原子表单]"
-
-msgid ""
-"Network Active\n"
-"      plugins"
-msgstr ""
-"网络活动\n"
-"      插件"
+"The Google sign-in response could not be verified. Please click Sign in with "
+"Google again."
+msgstr "无法验证 Google 登录响应。请再次点击使用 Google 登录。"
 
 msgid "View Documentation"
 msgstr "查看文档"
@@ -123,6 +46,16 @@ msgstr "获取 Elementor Google Sheet Pro"
 msgid "No error logs found."
 msgstr "未找到错误日志。"
 
+msgid ""
+"Google Sheet Connector: your saved Google credentials are currently stored "
+"without encryption because the PHP OpenSSL extension is not enabled on this "
+"server. The plugin will keep working, but please ask your hosting provider to "
+"enable OpenSSL so these credentials can be encrypted at rest."
+msgstr ""
+"Google Sheet 连接器：您保存的 Google 凭据当前未加密存储，因为此服务器上未启用 PHP "
+"OpenSSL 扩展。插件将继续正常工作，但请请求您的主机提供商启用 OpenSSL，以便这些凭据"
+"可以在静态时加密。"
+
 msgid "Entries"
 msgstr "条目"
 
@@ -147,6 +80,18 @@ msgstr "今天的新提交"
 msgid "Entries Dashboard"
 msgstr "条目仪表板"
 
+msgid ""
+"Track how your Elementor Forms submissions are coming in and which ones still "
+"need attention."
+msgstr "跟踪您的 Elementor 表单提交情况以及哪些仍需关注。"
+
+msgid ""
+"No Elementor form submissions found yet. Entries are read from Elementor Pro’s "
+"Submissions list, so keep “Collect Submissions” enabled on your forms."
+msgstr ""
+"尚未找到 Elementor 表单提交。条目是从 Elementor Pro 的提交列表中读取的，因此请确保"
+"在表单上启用“收集提交”。"
+
 msgid "Form"
 msgstr "表单"
 
@@ -155,6 +100,9 @@ msgstr "所有表单 (%s)"
 
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
+
+msgid "Entries Over Time (Last 30 Days)"
+msgstr "随时间变化的条目（过去 30 天）"
 
 msgid "Entries by Status"
 msgstr "按状态分类的条目"
@@ -284,6 +232,12 @@ msgstr "隐私、GDPR 和品牌设置已成功保存。"
 msgid "Unnamed Form"
 msgstr "未命名表单"
 
+msgid "Form preview"
+msgstr "表单预览"
+
+msgid "Unable to load form preview."
+msgstr "无法加载表单预览。"
+
 msgid "GSheetConnector"
 msgstr "GSheetConnector"
 
@@ -316,6 +270,11 @@ msgstr "获取表格"
 
 msgid "Click here to configure Form Feeds"
 msgstr "点击这里配置表单数据"
+
+msgid ""
+"Click here to Setup form feeds settings to easily configure multiple feeds "
+"simultaneously"
+msgstr "点击这里设置表单源设置，以便轻松同时配置多个源"
 
 msgid "Upgrade to GSheetConnector Pro"
 msgstr "升级到 GSheetConnector Pro"
@@ -364,6 +323,14 @@ msgstr "使用您的 Google 帐户进行身份验证"
 msgid "Your connection has expired or hasn’t been set up yet."
 msgstr "您的连接已过期或尚未设置。"
 
+msgid ""
+"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> "
+"is missing or expired. Please authenticate to continue syncing data without "
+"interruptions."
+msgstr ""
+"您的 <strong>GSheetConnector for Elementor Forms</strong> 的 Google 连接丢失或已过"
+"期。请进行身份验证以继续无干扰同步数据。"
+
 msgid "Authenticate Now"
 msgstr "立即验证"
 
@@ -375,6 +342,13 @@ msgstr "忽略"
 
 msgid "Enjoying the Plugin?"
 msgstr "您喜欢这个插件吗？"
+
+msgid ""
+"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
+"consider leaving a 5-star review. Your support helps us improve and grow."
+msgstr ""
+"如果您喜欢 <strong>GSheetConnector for Elementor Forms</strong>，请考虑留下 5 星好"
+"评。您的支持帮助我们改进和成长。"
 
 msgid "Ok, you deserve it!"
 msgstr "好的，您值得拥有！"
@@ -1027,6 +1001,16 @@ msgstr ""
 msgid "JetFormBuilder Google Sheet Connector"
 msgstr "JetFormBuilder Google 表格连接器"
 
+msgid ""
+"Connect JetFormBuilder to Google Sheets and send every form submission straight "
+"to your spreadsheet automatically. Map form fields to columns, capture leads and "
+"customer inquiries in real time, and skip manual exports. Keep your team working "
+"from a single, always up-to-date sheet for faster reporting and analysis."
+msgstr ""
+"将 JetFormBuilder 连接到 Google Sheets，并自动将每个表单提交直接发送到您的电子表"
+"格。将表单字段映射到列，实时捕获潜在客户和客户咨询，跳过手动导出。让您的团队始终在"
+"单一的最新电子表格上工作，以便更快的报告和分析。"
+
 msgid "WooCommerce Google Sheet Connector"
 msgstr "WooCommerce Google Sheet 连接器"
 
@@ -1117,6 +1101,9 @@ msgstr "您没有权限安装插件。"
 
 msgid "Missing required parameters."
 msgstr "缺少必需的参数。"
+
+msgid "Invalid download URL."
+msgstr "无效的下载 URL。"
 
 msgid "Installation failed: "
 msgstr "安装失败："
@@ -1441,12 +1428,20 @@ msgid "Enable GDPR Notice"
 msgstr "启用 GDPR 通知"
 
 msgid ""
+"Display a notice below Elementor forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr "在通过 GSheetConnector 连接到 Google Sheets 的 Elementor 表单下方显示通知。"
+
+msgid ""
 "You can customize this message using the text editor below. The notice is "
 "displayed only when this setting is enabled."
 msgstr "您可以使用下面的文本编辑器自定义此消息。仅当启用此设置时，通知才会显示。"
 
 msgid "Enable “Powered by GSheetConnector” credit"
 msgstr "启用“由 GSheetConnector 提供支持”的信用"
+
+msgid "Show a small credit link below your Elementor forms."
+msgstr "在您的 Elementor 表单下方显示一个小的版权链接。"
 
 msgid "Preview of the branding credit"
 msgstr "品牌信用的预览"
@@ -1498,6 +1493,9 @@ msgstr "表单预览"
 
 msgid "No forms found"
 msgstr "未找到表单"
+
+msgid "No Elementor forms found."
+msgstr "未找到 Elementor 表单。"
 
 msgid "Save Settings successfully."
 msgstr "设置成功保存。"
@@ -1558,6 +1556,9 @@ msgstr "选择表单"
 
 msgid "Unknown Element ID"
 msgstr "未知元素 ID"
+
+msgid "[Atomic Form]"
+msgstr "[原子表单]"
 
 msgid "MetForm: "
 msgstr "MetForm: "
@@ -2154,6 +2155,13 @@ msgstr "作者网站"
 
 msgid "Theme directory location"
 msgstr "主题目录位置"
+
+msgid ""
+"Network Active\n"
+"      plugins"
+msgstr ""
+"网络活动\n"
+"      插件"
 
 msgid "Active Plugins"
 msgstr "活动插件"

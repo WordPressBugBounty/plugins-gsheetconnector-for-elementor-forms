@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 18:58+0530\n"
-"PO-Revision-Date: 2026-11-13 19:21+0530\n"
+"POT-Creation-Date: 2026-11-24 19:45+0530\n"
+"PO-Revision-Date: 2026-11-24 19:52+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: ja <noreply@poforge.com>\n"
 "Language: ja\n"
@@ -14,99 +14,11 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 
 msgid ""
-"Google Sheet Connector: your saved Google credentials are currently stored without "
-"encryption because the PHP OpenSSL extension is not enabled on this server. The "
-"plugin will keep working, but please ask your hosting provider to enable OpenSSL "
-"so these credentials can be encrypted at rest."
+"The Google sign-in response could not be verified. Please click Sign in with "
+"Google again."
 msgstr ""
-"Google Sheet Connector: 現在、保存されたGoogle認証情報は、このサーバーでPHP OpenSSL"
-"拡張が有効になっていないため、暗号化されずに保存されています。プラグインは引き続き"
-"動作しますが、これらの認証情報を静止状態で暗号化できるように、ホスティングプロバイ"
-"ダーにOpenSSLを有効にするよう依頼してください。"
-
-msgid ""
-"Track how your Elementor Forms submissions are coming in and which ones still need "
-"attention."
-msgstr ""
-"Elementorフォームの送信がどのように入ってきているか、どのフォームがまだ対応が必要か"
-"を追跡します。"
-
-msgid ""
-"No Elementor form submissions found yet. Entries are read from Elementor Pro’s "
-"Submissions list, so keep “Collect Submissions” enabled on your forms."
-msgstr ""
-"まだElementorフォームの送信は見つかりませんでした。エントリはElementor Proの送信リ"
-"ストから読み取られるため、フォームで「送信を収集」を有効にしておいてください。"
-
-msgid "Entries Over Time (Last 30 Days)"
-msgstr "時間経過によるエントリ（過去30日間）"
-
-msgid "Form preview"
-msgstr "フォームプレビュー"
-
-msgid "Unable to load form preview."
-msgstr "フォームプレビューを読み込めませんでした。"
-
-msgid ""
-"Click here to Setup form feeds settings to easily configure multiple feeds "
-"simultaneously"
-msgstr ""
-"ここをクリックして、複数のフィードを同時に簡単に設定するためのフォームフィード設定"
-"を行ってください"
-
-msgid ""
-"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> is "
-"missing or expired. Please authenticate to continue syncing data without "
-"interruptions."
-msgstr ""
-"あなたの<strong>GSheetConnector for Elementor Forms</strong>のGoogle接続が不足して"
-"いるか、期限切れです。中断することなくデータを同期し続けるためには認証してくださ"
-"い。"
-
-msgid ""
-"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
-"consider leaving a 5-star review. Your support helps us improve and grow."
-msgstr ""
-"<strong>GSheetConnector for Elementor Forms</strong>を楽しんでいる場合は、5つ星のレ"
-"ビューを残していただけると嬉しいです。あなたのサポートは私たちの改善と成長を助けま"
-"す。"
-
-msgid "JetFormBuilder Google Sheet Connector"
-msgstr "JetFormBuilder Google Sheet Connector"
-
-msgid ""
-"Connect JetFormBuilder to Google Sheets and send every form submission straight to "
-"your spreadsheet automatically. Map form fields to columns, capture leads and "
-"customer inquiries in real time, and skip manual exports. Keep your team working "
-"from a single, always up-to-date sheet for faster reporting and analysis."
-msgstr ""
-"JetFormBuilderをGoogle Sheetsに接続し、すべてのフォーム送信を自動的にスプレッドシー"
-"トに送信します。フォームフィールドを列にマッピングし、リードや顧客の問い合わせをリ"
-"アルタイムでキャプチャし、手動エクスポートをスキップします。常に最新のシートでチー"
-"ムが作業を行い、迅速な報告と分析を行います。"
-
-msgid ""
-"Display a notice below Elementor forms connected to Google Sheets through "
-"GSheetConnector."
-msgstr ""
-"GSheetConnectorを通じてGoogle Sheetsに接続されたElementorフォームの下に通知を表示し"
-"ます。"
-
-msgid "Show a small credit link below your Elementor forms."
-msgstr "あなたのElementorフォームの下に小さなクレジットリンクを表示します。"
-
-msgid "No Elementor forms found."
-msgstr "Elementorフォームは見つかりませんでした。"
-
-msgid "[Atomic Form]"
-msgstr "[Atomic Form]"
-
-msgid ""
-"Network Active\n"
-"      plugins"
-msgstr ""
-"ネットワークアクティブ\n"
-"      プラグイン"
+"Googleサインインのレスポンスを確認できませんでした。再度「Googleでサインイン」をク"
+"リックしてください。"
 
 msgid "View Documentation"
 msgstr "ドキュメントを見る"
@@ -136,6 +48,17 @@ msgstr "Elementor Google Sheet Proを取得"
 msgid "No error logs found."
 msgstr "エラーログは見つかりませんでした。"
 
+msgid ""
+"Google Sheet Connector: your saved Google credentials are currently stored without "
+"encryption because the PHP OpenSSL extension is not enabled on this server. The "
+"plugin will keep working, but please ask your hosting provider to enable OpenSSL "
+"so these credentials can be encrypted at rest."
+msgstr ""
+"Google Sheet Connector: 現在、保存されたGoogle認証情報は、このサーバーでPHP OpenSSL"
+"拡張が有効になっていないため、暗号化されずに保存されています。プラグインは引き続き"
+"動作しますが、これらの認証情報を静止状態で暗号化できるように、ホスティングプロバイ"
+"ダーにOpenSSLを有効にするよう依頼してください。"
+
 msgid "Entries"
 msgstr "エントリ"
 
@@ -160,6 +83,20 @@ msgstr "今日の新規"
 msgid "Entries Dashboard"
 msgstr "エントリダッシュボード"
 
+msgid ""
+"Track how your Elementor Forms submissions are coming in and which ones still need "
+"attention."
+msgstr ""
+"Elementorフォームの送信がどのように入ってきているか、どのフォームがまだ対応が必要か"
+"を追跡します。"
+
+msgid ""
+"No Elementor form submissions found yet. Entries are read from Elementor Pro’s "
+"Submissions list, so keep “Collect Submissions” enabled on your forms."
+msgstr ""
+"まだElementorフォームの送信は見つかりませんでした。エントリはElementor Proの送信リ"
+"ストから読み取られるため、フォームで「送信を収集」を有効にしておいてください。"
+
 msgid "Form"
 msgstr "フォーム"
 
@@ -168,6 +105,9 @@ msgstr "すべてのフォーム (%s)"
 
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
+
+msgid "Entries Over Time (Last 30 Days)"
+msgstr "時間経過によるエントリ（過去30日間）"
 
 msgid "Entries by Status"
 msgstr "ステータス別のエントリ"
@@ -305,6 +245,12 @@ msgstr "プライバシー、GDPRおよびブランディング設定が正常�
 msgid "Unnamed Form"
 msgstr "名前のないフォーム"
 
+msgid "Form preview"
+msgstr "フォームプレビュー"
+
+msgid "Unable to load form preview."
+msgstr "フォームプレビューを読み込めませんでした。"
+
 msgid "GSheetConnector"
 msgstr "GSheetConnector"
 
@@ -337,6 +283,13 @@ msgstr "シートを取得"
 
 msgid "Click here to configure Form Feeds"
 msgstr "フォームフィードを設定するにはここをクリック"
+
+msgid ""
+"Click here to Setup form feeds settings to easily configure multiple feeds "
+"simultaneously"
+msgstr ""
+"ここをクリックして、複数のフィードを同時に簡単に設定するためのフォームフィード設定"
+"を行ってください"
 
 msgid "Upgrade to GSheetConnector Pro"
 msgstr "GSheetConnector Proにアップグレード"
@@ -387,6 +340,15 @@ msgstr "Googleアカウントで認証する"
 msgid "Your connection has expired or hasn’t been set up yet."
 msgstr "接続が期限切れまたはまだ設定されていません。"
 
+msgid ""
+"Your Google connection for <strong>GSheetConnector for Elementor Forms</strong> is "
+"missing or expired. Please authenticate to continue syncing data without "
+"interruptions."
+msgstr ""
+"あなたの<strong>GSheetConnector for Elementor Forms</strong>のGoogle接続が不足して"
+"いるか、期限切れです。中断することなくデータを同期し続けるためには認証してくださ"
+"い。"
+
 msgid "Authenticate Now"
 msgstr "今すぐ認証する"
 
@@ -398,6 +360,14 @@ msgstr "閉じる"
 
 msgid "Enjoying the Plugin?"
 msgstr "プラグインを楽しんでいますか？"
+
+msgid ""
+"If you are enjoying <strong>GSheetConnector for Elementor Forms</strong>, please "
+"consider leaving a 5-star review. Your support helps us improve and grow."
+msgstr ""
+"<strong>GSheetConnector for Elementor Forms</strong>を楽しんでいる場合は、5つ星のレ"
+"ビューを残していただけると嬉しいです。あなたのサポートは私たちの改善と成長を助けま"
+"す。"
 
 msgid "Ok, you deserve it!"
 msgstr "はい、あなたはそれに値します！"
@@ -1070,6 +1040,20 @@ msgstr ""
 "ます。ウェブサイトのデータ追跡を簡素化し、記録管理を自動化し、重要な情報を整理され"
 "たスプレッドシートに集中させます。"
 
+msgid "JetFormBuilder Google Sheet Connector"
+msgstr "JetFormBuilder Google Sheet Connector"
+
+msgid ""
+"Connect JetFormBuilder to Google Sheets and send every form submission straight to "
+"your spreadsheet automatically. Map form fields to columns, capture leads and "
+"customer inquiries in real time, and skip manual exports. Keep your team working "
+"from a single, always up-to-date sheet for faster reporting and analysis."
+msgstr ""
+"JetFormBuilderをGoogle Sheetsに接続し、すべてのフォーム送信を自動的にスプレッドシー"
+"トに送信します。フォームフィールドを列にマッピングし、リードや顧客の問い合わせをリ"
+"アルタイムでキャプチャし、手動エクスポートをスキップします。常に最新のシートでチー"
+"ムが作業を行い、迅速な報告と分析を行います。"
+
 msgid "WooCommerce Google Sheet Connector"
 msgstr "WooCommerce Google シートコネクタ"
 
@@ -1163,6 +1147,9 @@ msgstr "プラグインをインストールする権限がありません。"
 
 msgid "Missing required parameters."
 msgstr "必須パラメータが欠けています。"
+
+msgid "Invalid download URL."
+msgstr "無効なダウンロードURL。"
 
 msgid "Installation failed: "
 msgstr "インストールに失敗しました: "
@@ -1495,6 +1482,13 @@ msgid "Enable GDPR Notice"
 msgstr "GDPR通知を有効化"
 
 msgid ""
+"Display a notice below Elementor forms connected to Google Sheets through "
+"GSheetConnector."
+msgstr ""
+"GSheetConnectorを通じてGoogle Sheetsに接続されたElementorフォームの下に通知を表示し"
+"ます。"
+
+msgid ""
 "You can customize this message using the text editor below. The notice is "
 "displayed only when this setting is enabled."
 msgstr ""
@@ -1503,6 +1497,9 @@ msgstr ""
 
 msgid "Enable “Powered by GSheetConnector” credit"
 msgstr "「Powered by GSheetConnector」のクレジットを有効にする"
+
+msgid "Show a small credit link below your Elementor forms."
+msgstr "あなたのElementorフォームの下に小さなクレジットリンクを表示します。"
 
 msgid "Preview of the branding credit"
 msgstr "ブランドクレジットのプレビュー"
@@ -1560,6 +1557,9 @@ msgstr "フォームプレビュー"
 
 msgid "No forms found"
 msgstr "フォームが見つかりません"
+
+msgid "No Elementor forms found."
+msgstr "Elementorフォームは見つかりませんでした。"
 
 msgid "Save Settings successfully."
 msgstr "設定が正常に保存されました。"
@@ -1626,6 +1626,9 @@ msgstr "フォームを選択"
 
 msgid "Unknown Element ID"
 msgstr "不明な要素ID"
+
+msgid "[Atomic Form]"
+msgstr "[Atomic Form]"
 
 msgid "MetForm: "
 msgstr "MetForm: "
@@ -2261,6 +2264,13 @@ msgstr "著者のウェブサイト"
 
 msgid "Theme directory location"
 msgstr "テーマディレクトリの場所"
+
+msgid ""
+"Network Active\n"
+"      plugins"
+msgstr ""
+"ネットワークアクティブ\n"
+"      プラグイン"
 
 msgid "Active Plugins"
 msgstr "アクティブプラグイン"

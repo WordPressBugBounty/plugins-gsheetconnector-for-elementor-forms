@@ -5,7 +5,7 @@ Tags: elementor, elementor forms, elementor addons, metform google sheets, atomi
 Requires at least: 5.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Author URI: https://www.gsheetconnector.com/
@@ -202,6 +202,12 @@ Your Elementor Forms, Elementor Atomic Forms, and MetForm submissions will now s
 
 
 == Changelog ==
+
+= 1.4.1 (24-11-2026) =
+* Fixed: Security vulnerabilities by adding capability checks to AJAX handlers to prevent unauthorized users from modifying Google authentication settings, disconnecting integrations, or deleting feeds.
+* Fixed: File System Permissions status display in the System Status tab.
+* Fixed: Copy System Status functionality to include file system directory paths and their writable status.
+* Removed: Obsolete Dashboard feed pagination code and improved feed loading behavior while retaining the scrollable feed list.
 
 = 1.4.0 (14-11-2026) =
 * Fixed: Added missing capability checks to authenticated AJAX handlers to prevent unauthorized users from accessing Elementor Google Sheets integration actions.

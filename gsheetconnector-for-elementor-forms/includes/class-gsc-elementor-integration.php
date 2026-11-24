@@ -77,8 +77,8 @@ class GSC_Elementor_Integration
         // pro dismiss notice
         add_action('wp_ajax_gselef_dismiss_pro_notice', array($this, 'gselef_dismiss_pro_notice'));
 
-        //dashboard pagination
-        add_action('wp_ajax_elefgs_free_paginate_feed_list', array($this, 'elefgs_free_paginate_feed_list'));
+        //dashboard feed list
+        add_action('wp_ajax_elefgs_free_load_feed_list', array($this, 'elefgs_free_load_feed_list'));
 
         add_action('admin_init', array($this, 'execute_post_data_gscelementor'));
 
@@ -128,20 +128,25 @@ class GSC_Elementor_Integration
 
 
 /**
-* Handles the AJAX request for paginating the dashboard feed list.
+* Handles the AJAX request that loads the dashboard feed list.
 *
-* Verifies security nonces, processes current page parameters, fetches feed entries 
+* Verifies the security nonce and capability, fetches every feed entry
 * from the database, and returns the rendered HTML payload.
+* The Dashboard shows all feeds at once (no pages); the list scrolls inside its card.
 *
 * @since 1.3.3
 *
 * @return void Sends a JSON response using wp_send_json_success().
 */
-public function elefgs_free_paginate_feed_list()
+public function elefgs_free_load_feed_list()
 {
 
 // Nonce check.
-    check_ajax_referer( 'gselef-pagination-nonce', 'security' );
+    check_ajax_referer( 'gselef-feed-list-nonce', 'security' );
+
+    if (! current_user_can('manage_options')) {
+        wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
+    }
 
     // Cached table-wide feed discovery (see get_cached_feed_rows()).
     $query = self::get_cached_feed_rows( true );
@@ -342,12 +347,10 @@ public function elefgs_free_render_feed_page($rows)
 {
 
             // The Dashboard shows every feed; the list scrolls inside its card.
-    $paged_rows = $rows;
-
             // 1. Render Table Rows HTML
     ob_start();
 
-    if (empty($paged_rows)) {
+    if (empty($rows)) {
         ?>
         <tr>
             <td colspan="3" class="gselef-feed-empty-cell">
@@ -366,7 +369,7 @@ public function elefgs_free_render_feed_page($rows)
         </tr>
         <?php
     } else {
-        foreach ($paged_rows as $row) {
+        foreach ($rows as $row) {
             ?>
             <tr>
                 <td>
@@ -434,6 +437,10 @@ public function gselef_dismiss_pro_notice()
     wp_send_json_error( 'Invalid nonce' );
 }
 
+    if (! current_user_can('manage_options')) {
+        wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
+    }
+
 setcookie(
     'gselef_pro_notice_dismissed',
     '1',
@@ -463,6 +470,10 @@ public function gselef_free_dismiss_notice_callback() {
         wp_send_json_error( 'Invalid nonce' );
     }
 
+    if (! current_user_can('manage_options')) {
+        wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
+    }
+
     if ( ! isset( $_POST['key'] ) ) {
         wp_send_json_error( 'Missing key' );
     }
@@ -490,6 +501,10 @@ public function gselef_free_snooze_notice_callback()
 
     if ( ! wp_verify_nonce( $security, 'gselef-ajax-nonce' ) ) {
         wp_send_json_error( 'Invalid nonce' );
+    }
+
+    if (! current_user_can('manage_options')) {
+        wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
     }
 
     if (!isset($_POST['key'])) {
@@ -631,6 +646,10 @@ public function gscelementor_log_elementor_systeminfo()
         // nonce check
     check_ajax_referer('gs-ajax-nonce-ele', 'security');
 
+    if (! current_user_can('manage_options')) {
+        wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
+    }
+
         // Initialize WP_Filesystem
     if (! function_exists('WP_Filesystem')) {
         require_once ABSPATH . 'wp-admin/includes/file.php';
@@ -742,6 +761,10 @@ public function deactivate_auth_gscelementor()
 {
         // nonce check
     check_ajax_referer('gs-ajax-nonce-ele', 'security');
+
+    if (! current_user_can('manage_options')) {
+        wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
+    }
 
     if (get_option('elefgs_token') !== '') {
         delete_option('elefgs_feeds');
@@ -949,6 +972,10 @@ public function gselef_free_delete_feed()
             // Nonce verification
         check_ajax_referer('elementorform-ajax-nonce', 'security');
 
+        if (! current_user_can('manage_options')) {
+            wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
+        }
+
             // Validate and sanitize input
         $feed_id = isset($_POST['feed_id']) ? intval(wp_unslash($_POST['feed_id'])) : 0;
 
@@ -961,6 +988,19 @@ public function gselef_free_delete_feed()
              * installs can live on the form post itself).
              */
             $feed_row = get_metadata_by_mid('post', $feed_id);
+
+            /* Only feed records (the rows the feed list shows) may be deleted here. */
+            if (
+                ! $feed_row
+                || ! (
+                    in_array($feed_row->meta_key, array('metform_gs_settings', 'gscele_form_feeds'), true)
+                    || false !== strpos(maybe_serialize($feed_row->meta_value), 'gscele_form_feeds')
+                )
+            ) {
+                echo 'error';
+                wp_die();
+            }
+
             $is_feed  = $feed_row && (
                 'gscele_form_feeds' === $feed_row->meta_value
                 || ( is_array($feed_row->meta_value)
@@ -1010,6 +1050,9 @@ public function deactivate_gscelementor_integation()
         // nonce check
     check_ajax_referer('gs-ajax-nonce-ele', 'security');
 
+    if (! current_user_can('manage_options')) {
+        wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
+    }
 
     if (get_option('elefgs_token') !== '') {
             //delete_option('gs_feeds');
@@ -1980,7 +2023,7 @@ public function execute_post_data_gscelementor()
             }
 
                 // ✅ Capability check
-            if (!is_user_logged_in() || !current_user_can('edit_posts')) {
+            if (!is_user_logged_in() || !current_user_can('manage_options')) {
                 wp_die('You do not have permission to edit feeds.');
             }
 

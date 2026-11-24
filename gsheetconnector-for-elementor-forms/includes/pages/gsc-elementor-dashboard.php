@@ -107,8 +107,8 @@ if (!defined('ABSPATH')) {
                         </table>
 
                         <input type="hidden"
-                        id="gselef-pagination-nonce"
-                        value="<?php echo esc_attr(wp_create_nonce('gselef-pagination-nonce')); ?>">
+                        id="gselef-feed-list-nonce"
+                        value="<?php echo esc_attr(wp_create_nonce('gselef-feed-list-nonce')); ?>">
                         </div><?php
                     } else { ?> <a class="btn btn-primary link-hover-white text-decoration-none" href="<?php echo esc_url( admin_url( 'admin.php?page=gsheetconnector-elementor-config&tab=integration' ) ); ?>">
                         <?php echo esc_html__( "Let's Connect", 'gsheetconnector-for-elementor-forms' ); ?>

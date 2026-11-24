@@ -255,6 +255,10 @@ public static function has_auth_failure()
  */
 public static function maybe_repair_invalid_token()
 {
+  if (!current_user_can('manage_options')) {
+    return;
+  }
+
   if (get_option('gselef_token_repaired')) {
     return;
   }

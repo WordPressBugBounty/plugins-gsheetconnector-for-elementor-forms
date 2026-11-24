@@ -11,10 +11,18 @@ $token = GsEl_Connector_Utility::has_live_token() ? get_option('elefgs_token') :
 $Code = "";
 update_option('elefgs_manual_setting', 0);
 $header = admin_url('admin.php?page=gsheetconnector-elementor-config&tab=integration');
+// The Google sign-in returns here with ?code=...; only accept it when it carries the state issued for this admin.
+$gselef_state_ok = isset($_GET['gselef_state']) && is_string($_GET['gselef_state'])
+    && wp_verify_nonce(sanitize_text_field(wp_unslash($_GET['gselef_state'])), 'gselef-oauth-state');
+$gselef_state_failed = false;
 if (isset($_GET['code'])) {
-    update_option('is_new_client_secret_elefgscfree', 1);
-    if (is_string($_GET['code'])) {
-        $Code = sanitize_text_field($_GET["code"]);
+    if ($gselef_state_ok) {
+        update_option('is_new_client_secret_elefgscfree', 1);
+        if (is_string($_GET['code'])) {
+            $Code = sanitize_text_field($_GET["code"]);
+        }
+    } else {
+        $gselef_state_failed = true;
     }
 }
 // phpcs:enable
@@ -66,7 +74,7 @@ $gselef_failure_view = empty($token) && empty($Code) && GsEl_Connector_Utility::
                 ?>
                 <?php
                 // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-                $get_code = ! empty($_GET['code']) ? '1' : '0';
+                $get_code = '' !== $Code ? '1' : '0';
                 ?>
 
                 <input type="hidden" name="get_code" id="get_code" value="<?php echo esc_attr($get_code); ?>">
@@ -76,6 +84,9 @@ $gselef_failure_view = empty($token) && empty($Code) && GsEl_Connector_Utility::
                 <input type="hidden" name="gs-ajax-nonce-ele" id="gs-ajax-nonce-ele"
                 value="<?php echo esc_attr($nonce); ?>">
 
+                <?php if ($gselef_state_failed) { ?>
+                    <div class="notice notice-error inline"><p><?php echo esc_html__('The Google sign-in response could not be verified. Please click Sign in with Google again.', 'gsheetconnector-for-elementor-forms'); ?></p></div>
+                <?php } ?>
                 <div class="card-wp ele_apiesc_html_existing_setting">
                     <div class="elem-inside">
                         <?php if (empty($token) && $token == "" && !$gselef_failure_view) { ?>
@@ -234,7 +245,7 @@ $gselef_failure_view = empty($token) && empty($Code) && GsEl_Connector_Utility::
                     </div>
                 <?php } else {
                             // If no token, show input for code and Google sign-in button if code is empty
-                    $redirct_uri = admin_url('admin.php?page=gsheetconnector-elementor-config&tab=integration');
+                    $redirct_uri = admin_url('admin.php?page=gsheetconnector-elementor-config&tab=integration') . '&gselef_state=' . wp_create_nonce('gselef-oauth-state');
                     $gsc_elementorform_auth_url = "https://oauth.gsheetconnector.com/index.php?client_admin_url=" . urlencode($redirct_uri) . "&plugin=woocommercegsheetconnector";
 
 
