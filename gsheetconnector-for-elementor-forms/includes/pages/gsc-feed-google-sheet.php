@@ -353,6 +353,7 @@ if ($show_setting == 1) {
                     <th class="pt-15 pb-15 pl-20 pr-20 text-left bg-white text-dark fw-600">' . esc_html__('Page Name', 'gsheetconnector-for-elementor-forms') . '</th>
                     <th class="pt-15 pb-15 pl-20 pr-20 text-left bg-white text-dark fw-600">' . esc_html__('Timestamp', 'gsheetconnector-for-elementor-forms') . '</th>
                     <th class="pt-15 pb-15 pl-20 pr-20 text-left bg-white text-dark fw-600">' . esc_html__('Actions', 'gsheetconnector-for-elementor-forms') . '</th>
+                    <th class="pt-15 pb-15 pl-20 pr-20 text-left bg-white text-dark fw-600">' . esc_html__('Spreadsheet Connected', 'gsheetconnector-for-elementor-forms') . '</th>
                     <th class="pt-15 pb-15 pl-20 pr-20 text-left bg-white text-dark fw-600">' . esc_html__('Status', 'gsheetconnector-for-elementor-forms') . '</th>
                     </tr>';
 
@@ -467,6 +468,21 @@ $status = get_post_meta($value->meta_id, 'gselef_status', true);
 /* row class */
 $row_class = ($status == 0) ? 'row-disabled' : '';
 
+/* spreadsheet connection: this feed's own saved sheet settings, with the values the writer requires */
+$sheet = get_post_meta($value->meta_id, 'gscele_form_feeds', true);
+$sheet = is_array($sheet) ? $sheet : array();
+$sheet_id = (string) ($sheet['sheet-id'] ?? '');
+$tab_id = (string) ($sheet['tab-id'] ?? ''); // "0" is a valid tab ID
+
+if ('' !== $sheet_id && !empty($sheet['sheet-tab-name']) && '' !== $tab_id) {
+    $dot_state = 'connected';
+    $sheet_label = !empty($sheet['sheet-name']) ? $sheet['sheet-name'] : __('View Spreadsheet', 'gsheetconnector-for-elementor-forms');
+    $sheet_cell = '<a href="' . esc_url('https://docs.google.com/spreadsheets/d/' . rawurlencode($sheet_id) . '/edit#gid=' . rawurlencode($tab_id)) . '" target="_blank" rel="noopener noreferrer" class="text-decoration-none">' . esc_html($sheet_label) . '</a>';
+} else {
+    $dot_state = 'not-connected';
+    $sheet_cell = '<span class="text-gray">' . esc_html__('Not Connected', 'gsheetconnector-for-elementor-forms') . '</span>';
+}
+
 echo '<tr id="feed-' . esc_attr($value->meta_id) . '" class="' . esc_attr($row_class) . '">
 
 
@@ -486,7 +502,7 @@ echo '<tr id="feed-' . esc_attr($value->meta_id) . '" class="' . esc_attr($row_c
 <td class="pt-15 pb-15 pl-20 pr-20 text-left">' . esc_html($display_timezone) . '</td>
 
 <td class="pt-15 pb-15 pl-20 pr-20 text-left">
-<div class="feed-info">
+<div class="feed-info d-flex align-center">
 <div class="feed-edit-option">
 
 <a href="' . esc_url(get_permalink($value->post_id)) . '" target="_blank">
@@ -503,6 +519,8 @@ echo '<tr id="feed-' . esc_attr($value->meta_id) . '" class="' . esc_attr($row_c
 <span class="loading-sign-delete-feed-elegs' . esc_attr($value->meta_id) . '">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 </div>
 </td>
+
+<td class="pt-15 pb-15 pl-20 pr-20 text-left"><div class="d-flex align-center gap-5"><span class="gsc-status-dot ' . $dot_state . '"></span>' . $sheet_cell . '</div></td>
 
 <td class="pt-15 pb-15 pl-20 pr-20 text-left gselef-free_elementorform_status">
 <div class="custom-check">

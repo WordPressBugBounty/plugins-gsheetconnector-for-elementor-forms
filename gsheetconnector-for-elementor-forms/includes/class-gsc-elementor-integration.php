@@ -61,8 +61,6 @@ class GSC_Elementor_Integration
 
         add_action('wp_ajax_gscelementor_log_elementor_systeminfo', array($this, 'gscelementor_log_elementor_systeminfo'));
 
-        // reset feed
-        add_action('wp_ajax_gselef_free_reset_feed', array($this, 'gselef_free_reset_feed'));
         // status update in feed 
         add_action('wp_ajax_gselef_update_status', array($this, 'gselef_update_status'));
 
@@ -598,37 +596,6 @@ public function gselef_update_status()
     }
 
     wp_send_json_error();
-}
-
-/**
-* AJAX handler to reset feed data.
-*
-* This function deletes the stored feed configuration (post meta)
-* for a specific feed via an AJAX request from the admin panel.
-*
-* @since 1.0.0
-*
-* @return void Sends JSON success or error response.
-*/
-public function gselef_free_reset_feed()
-{
-
-    check_ajax_referer('gs-ajax-nonce', 'security');
-
-    if (!current_user_can('manage_options')) {
-        wp_send_json_error('Permission denied');
-    }
-
-    $feed_id = isset($_POST['feed_id']) ? intval($_POST['feed_id']) : 0;
-
-    if ($feed_id) {
-
-        delete_post_meta($feed_id, 'gscele_form_feeds');
-
-        wp_send_json_success('Feed reset successfully');
-    }
-
-    wp_send_json_error('Invalid feed id');
 }
 
 /**

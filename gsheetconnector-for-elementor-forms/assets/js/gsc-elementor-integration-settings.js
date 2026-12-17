@@ -482,28 +482,6 @@ jQuery(document).ready(function ($) {
 });
 
 jQuery(document).ready(function ($) {
-  jQuery(document).on("click", "#gselef-free-execute-reset", function (e) {
-    e.preventDefault();
-    jQuery(".loading-sign-reset").addClass("loading");
-    var feed_id = jQuery("#feed-id").val(); // FIX
-
-    jQuery.ajax({
-      url: ajaxurl,
-      type: "POST",
-      data: {
-        action: "gselef_free_reset_feed",
-        feed_id: feed_id,
-        security: jQuery("#gs-ajax-nonce").val(),
-      },
-      success: function (response) {
-        jQuery(".loading-sign-reset").removeClass("loading");
-
-        if (response.success) {
-          location.reload();
-        }
-      },
-    });
-  });
   if ($("#elementorformtable tr").length === 0) {
     $(".elementor-feeds-list").removeClass("mt-30");
   }

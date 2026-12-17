@@ -3243,3 +3243,33 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Edit Feed: view / download / save row */
+.gselef-free .gselef-free-sheet-actions,
+.gselef-free .gselef-free-sheet-actions .gselef-free-sheet-url {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+.gselef-free .gselef-free-sheet-actions .gselef-free-sheet-url:not(:has(a)) {
+  display: none;
+}
+.gselef-free a.gselef-free-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 50px;
+  height: 37px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+.gselef-free a.gselef-free-icon-btn.is-disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

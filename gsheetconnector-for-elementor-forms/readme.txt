@@ -3,9 +3,9 @@ Contributors: westerndeal, abdullah17, gsheetconnector
 Donate link: https://www.paypal.me/WesternDeal
 Tags: elementor, elementor forms, elementor addons, metform google sheets, atomic forms
 Requires at least: 5.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.1
+Stable tag: 1.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Author URI: https://www.gsheetconnector.com/
@@ -202,6 +202,12 @@ Your Elementor Forms, Elementor Atomic Forms, and MetForm submissions will now s
 
 
 == Changelog ==
+
+= 1.4.2 (17-12-2026) =
+* Added: Spreadsheet Connected column to the Elementor Form Feeds tab to display the Google Spreadsheet connection status for each feed, including a direct link to the connected spreadsheet.
+* Added: Download Spreadsheet icon to the Elementor Form Feed settings, allowing users to download the connected Google Spreadsheet as an XLSX file.
+* Improved: Simplified the Edit Feed interface by removing the Reset button and its associated functionality.
+* Fixed: Resolved an issue with the Elementor **Actions After Submit** integration where form submissions were not being added to Google Sheets when using worksheets with non-zero Tab IDs. Ensured correct worksheet Tab ID handling in both Automatic and Manual methods and improved error logging for failed submissions.
 
 = 1.4.1 (24-11-2026) =
 * Fixed: Security vulnerabilities by adding capability checks to AJAX handlers to prevent unauthorized users from modifying Google authentication settings, disconnecting integrations, or deleting feeds.

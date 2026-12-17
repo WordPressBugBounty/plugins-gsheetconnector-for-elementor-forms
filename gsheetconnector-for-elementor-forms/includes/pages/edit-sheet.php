@@ -703,19 +703,45 @@ if (!empty($sheet_header_names_metfrom)) {
 </div>
 
 
-<!-- Sheet URL -->
-<div class="gselef-free-sheet-url field-row" id="gselef-free-sheet-url">
+<!-- Sheet actions: view, download, save -->
+<div class="gselef-free-sheet-actions field-row mt-30">
+<div class="gselef-free-sheet-url" id="gselef-free-sheet-url">
    <?php if (!empty($sheet_id) && $tab_id !== '') : ?>
-    <a class="sheet-url-elementor gselef-free-common-sheet-url btn mr-10 text-dark text-decoration-none mt-30 blinking-button"
+    <a class="sheet-url-elementor gselef-free-icon-btn"
     href="<?php echo esc_url('https://docs.google.com/spreadsheets/d/' . $sheet_id . '/edit#gid=' . $tab_id); ?>"
-    target="_blank">
-    <?php esc_html_e('View Spreadsheet', 'gsheetconnector-for-elementor-forms'); ?>
-</a>
+    target="_blank" rel="noopener noreferrer"
+    hover-tooltip="<?php echo esc_attr__('View Spreadsheet', 'gsheetconnector-for-elementor-forms'); ?>"
+    aria-label="<?php echo esc_attr__('View Spreadsheet', 'gsheetconnector-for-elementor-forms'); ?>">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 5C6.5 5 2 12 2 12C2 12 6.5 19 12 19C17.5 19 22 12 22 12C22 12 17.5 5 12 5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" />
+        </svg>
+    </a>
+    <?php
+    // Google's own export link: downloads the whole spreadsheet as .xlsx for a signed-in user who has access.
+    $is_valid_sheet_id = (bool) preg_match('/^[A-Za-z0-9_-]{20,}$/', $sheet_id);
+    $download_label    = $is_valid_sheet_id
+        ? __('Download Spreadsheet', 'gsheetconnector-for-elementor-forms')
+        : __('Invalid Spreadsheet ID', 'gsheetconnector-for-elementor-forms');
+    ?>
+    <a class="gselef-free-icon-btn gselef-free-download-sheet<?php echo $is_valid_sheet_id ? '' : ' is-disabled'; ?>"
+    <?php if ($is_valid_sheet_id) : ?>
+    href="<?php echo esc_url('https://docs.google.com/spreadsheets/d/' . $sheet_id . '/export?format=xlsx'); ?>"
+    target="_blank" rel="noopener noreferrer"
+    <?php else : ?>
+    aria-disabled="true"
+    <?php endif; ?>
+    hover-tooltip="<?php echo esc_attr($download_label); ?>"
+    aria-label="<?php echo esc_attr($download_label); ?>">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 4V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M5 20H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+    </a>
 <?php endif; ?>
 </div>
 
-
-<div class="gselef-free-sheet-url field-row mt-30">
     <input type="hidden" name="gs-ajax-nonce" id="gs-ajax-nonce" value="<?php echo esc_attr(wp_create_nonce('gs-ajax-nonce')); ?>" />
 
     <input type="submit"
@@ -724,14 +750,6 @@ if (!empty($sheet_header_names_metfrom)) {
     class="btn btn-primary"
 
     value="<?php echo esc_attr__('Save Settings', 'gsheetconnector-for-elementor-forms'); ?>">
-   <?php if (!empty($sheet_id) && $tab_id !== '') : ?>
-    <input type="submit"
-    name="gselef-free-execute-reset"
-    id="gselef-free-execute-reset"
-    class="gselef-free-reset btn btn-reset ml-5"
-    value="<?php esc_attr_e('Reset', 'gsheetconnector-for-elementor-forms'); ?>">
-<?php endif; ?>
-<div class="loading-sign-reset"></div>
 </div>
 
 

@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-24 19:45+0530\n"
-"PO-Revision-Date: 2026-11-24 19:52+0530\n"
+"POT-Creation-Date: 2026-12-17 18:15+0530\n"
+"PO-Revision-Date: 2026-12-17 18:20+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: hi_IN <noreply@poforge.com>\n"
 "Language: hi_IN\n"
@@ -13,14 +13,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
 
-msgid "Invalid download URL."
-msgstr "अवैध डाउनलोड यूआरएल।"
+msgid "Invalid Spreadsheet ID"
+msgstr "अमान्य स्प्रेडशीट आईडी"
 
-msgid ""
-"The Google sign-in response could not be verified. Please click Sign in with "
-"Google again."
-msgstr ""
-"गूगल साइन-इन प्रतिक्रिया को सत्यापित नहीं किया जा सका। कृपया फिर से गूगल के साथ साइन इन करें।"
+msgid "Spreadsheet Connected"
+msgstr "स्प्रेडशीट जोड़ी गई"
 
 msgid "View Documentation"
 msgstr "दस्तावेज़ देखें"
@@ -601,11 +598,11 @@ msgstr ""
 msgid "You can get the Tab ID from your Google Sheet URL after gid=."
 msgstr "आप अपने गूगल शीट यूआरएल से gid= के बाद टैब आईडी प्राप्त कर सकते हैं।"
 
+msgid "Download Spreadsheet"
+msgstr "स्प्रेडशीट डाउनलोड करें"
+
 msgid "Save Settings"
 msgstr "सेटिंग्स सहेजें"
-
-msgid "Reset"
-msgstr "रीसेट"
 
 msgid "Unlock Advanced Features with Form Feeds"
 msgstr "फॉर्म फीड के साथ उन्नत सुविधाएँ अनलॉक करें"
@@ -1149,6 +1146,9 @@ msgstr "आपके पास प्लगइन स्थापित कर�
 msgid "Missing required parameters."
 msgstr "आवश्यक पैरामीटर गायब हैं।"
 
+msgid "Invalid download URL."
+msgstr "अवैध डाउनलोड यूआरएल।"
+
 msgid "Installation failed: "
 msgstr "स्थापना विफल: "
 
@@ -1631,6 +1631,9 @@ msgstr "क्रियाएँ"
 msgid "Status"
 msgstr "स्थिति"
 
+msgid "Not Connected"
+msgstr "कनेक्टेड नहीं"
+
 msgid "Delete Feed"
 msgstr "फीड हटाएं"
 
@@ -1722,6 +1725,12 @@ msgstr ""
 
 msgid "click here"
 msgstr "यहाँ क्लिक करें"
+
+msgid ""
+"The Google sign-in response could not be verified. Please click Sign in with "
+"Google again."
+msgstr ""
+"गूगल साइन-इन प्रतिक्रिया को सत्यापित नहीं किया जा सका। कृपया फिर से गूगल के साथ साइन इन करें।"
 
 msgid "Click on the <strong>Sign in with Google</strong> button."
 msgstr "<strong>Google के साथ साइन इन करें</strong> बटन पर क्लिक करें।"

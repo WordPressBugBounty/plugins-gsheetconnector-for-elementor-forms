@@ -809,10 +809,11 @@ public function add_row_feed($spreadsheet_id, $sheet_title, $data, $append = tru
 		$token = $this->get_active_token();
 
 		if (!$token || empty($spreadsheet_id) || empty($sheet_title) || empty($data)) {
+			GsEl_Connector_Utility::ele_gs_debug_log('Row not added: missing Google access token, spreadsheet ID, tab name or data.');
 			return;
 		}
 
-		$worksheet_id = $this->getWorkTabId();
+		$worksheet_id = trim((string) $this->getWorkTabId());
 
         /*
          * Get all tabs from spreadsheet
@@ -828,12 +829,14 @@ public function add_row_feed($spreadsheet_id, $sheet_title, $data, $append = tru
         );
 
         if (is_wp_error($response)) {
+        	GsEl_Connector_Utility::ele_gs_debug_log('Row not added: could not read the spreadsheet. ' . $response->get_error_message());
         	return;
         }
 
         $spreadsheet = json_decode(wp_remote_retrieve_body($response), true);
 
         if (empty($spreadsheet['sheets']) || !is_array($spreadsheet['sheets'])) {
+        	GsEl_Connector_Utility::ele_gs_debug_log('Row not added: could not read spreadsheet ' . $spreadsheet_id . '. ' . ($spreadsheet['error']['message'] ?? ''));
         	return;
         }
 
@@ -841,16 +844,19 @@ public function add_row_feed($spreadsheet_id, $sheet_title, $data, $append = tru
 
         foreach ($spreadsheet['sheets'] as $sheet) {
 
-        	if (
-        		isset($sheet['properties']['sheetId']) &&
-        		$sheet['properties']['sheetId'] == $worksheet_id
-        	) {
+        	// Match by tab ID; by tab name only when no ID was given.
+        	$matches = $worksheet_id !== ''
+        		? (string) ($sheet['properties']['sheetId'] ?? '') === $worksheet_id
+        		: ($sheet['properties']['title'] ?? '') === $sheet_title;
+
+        	if ($matches) {
         		$tab_found = true;
         		break;
         	}
         }
 
         if (!$tab_found) {
+        	GsEl_Connector_Utility::ele_gs_debug_log('Row not added: worksheet "' . $sheet_title . '" (tab ID: ' . ($worksheet_id !== '' ? $worksheet_id : 'not set') . ') was not found in spreadsheet ' . $spreadsheet_id . '.');
         	return;
         }
 
@@ -868,12 +874,14 @@ public function add_row_feed($spreadsheet_id, $sheet_title, $data, $append = tru
         );
 
         if (is_wp_error($header_response)) {
+        	GsEl_Connector_Utility::ele_gs_debug_log('Row not added: could not read the header row. ' . $header_response->get_error_message());
         	return;
         }
 
         $header_data = json_decode(wp_remote_retrieve_body($header_response), true);
 
         if (empty($header_data['values'][0])) {
+        	GsEl_Connector_Utility::ele_gs_debug_log('Row not added: no header row in worksheet "' . $sheet_title . '". ' . ($header_data['error']['message'] ?? ''));
         	return;
         }
 
@@ -916,6 +924,9 @@ public function add_row_feed($spreadsheet_id, $sheet_title, $data, $append = tru
         	GsEl_Connector_Utility::ele_gs_debug_log(
         		$append_response->get_error_message()
         	);
+        } elseif (wp_remote_retrieve_response_code($append_response) !== 200) {
+        	$append_body = json_decode(wp_remote_retrieve_body($append_response), true);
+        	GsEl_Connector_Utility::ele_gs_debug_log('Row not added: Google Sheets returned HTTP ' . wp_remote_retrieve_response_code($append_response) . '. ' . ($append_body['error']['message'] ?? ''));
         }
 
     } catch (Exception $e) {

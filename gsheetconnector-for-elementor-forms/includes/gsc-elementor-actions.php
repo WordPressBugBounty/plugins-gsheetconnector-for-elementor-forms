@@ -165,7 +165,9 @@ class GSC_Elementor_Actions_Free extends \ElementorPro\Modules\Forms\Classes\Act
                     $doc = new GSC_Elementor_Free();
                     $doc->auth();
                     // $doc->setSpreadsheetId($spreadsheetsId);
-                    // $doc->setWorkTabId($tab_name); // ✅ This MUST be the actual sheet name
+                    // Tab ID of the selected worksheet. Empty in Manual mode without an ID (matched by name instead).
+                    $is_manual = ($gs_ele_settings['enable_manual_sheet_settings'] ?? '') === 'yes';
+                    $doc->setWorkTabId($is_manual ? ($gs_ele_settings['manual_tab_id'] ?? '') : $tab_id);
                     $doc->add_row_feed($spreadsheetsId, $tab_name, $gsele_value_data, false);
                     // $doc->add_row($gsele_value_data);
                 }

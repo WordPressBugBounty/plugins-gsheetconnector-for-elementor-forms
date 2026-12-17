@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
-"POT-Creation-Date: 2026-11-24 19:45+0530\n"
+"POT-Creation-Date: 2026-12-17 18:15+0530\n"
 "PO-Revision-Date: 2023-08-14 18:58+0530\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -133,24 +133,24 @@ msgstr ""
 msgid "View All Entries"
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:359
+#: includes/class-gsc-elementor-integration.php:357
 msgid "No Form Feeds Created Yet"
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:363
+#: includes/class-gsc-elementor-integration.php:361
 msgid "Connect your form to Google Sheets to automatically sync submissions in real time. Create a feed to start sending data to your spreadsheet."
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:402
+#: includes/class-gsc-elementor-integration.php:400
 #: includes/pages/gsc-elementor-dashboard-widget.php:243
 msgid "Not connected"
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:543
+#: includes/class-gsc-elementor-integration.php:541
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: includes/class-gsc-elementor-integration.php:565
+#: includes/class-gsc-elementor-integration.php:563
 msgid "Uninstall settings saved successfully."
 msgstr ""
 
@@ -242,17 +242,17 @@ msgid "Unable to load form preview."
 msgstr ""
 
 #. Author of the plugin/theme
-#: includes/gsc-elementor-actions.php:47 includes/gsc-elementor-actions.php:313
+#: includes/gsc-elementor-actions.php:47 includes/gsc-elementor-actions.php:315
 #: includes/gsc-elementor-global-notices.php:192
 #: includes/gsc-elementor-global-notices.php:224
 msgid "GSheetConnector"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:361
+#: includes/gsc-elementor-actions.php:363
 msgid "Enable Manual Google Sheets Configuration"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:364
+#: includes/gsc-elementor-actions.php:366
 #: includes/pages/gsc-system-status.php:202
 #: includes/pages/gsc-system-status.php:209
 #: includes/pages/gsc-system-status.php:217
@@ -272,7 +272,7 @@ msgstr ""
 msgid "Yes"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:365
+#: includes/gsc-elementor-actions.php:367
 #: includes/pages/gsc-system-status.php:202
 #: includes/pages/gsc-system-status.php:209
 #: includes/pages/gsc-system-status.php:217
@@ -292,51 +292,53 @@ msgstr ""
 msgid "No"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:395
-#: includes/gsc-elementor-actions.php:481 includes/pages/edit-sheet.php:624
-#: includes/pages/edit-sheet.php:853
+#: includes/gsc-elementor-actions.php:397
+#: includes/gsc-elementor-actions.php:483 includes/pages/edit-sheet.php:624
+#: includes/pages/edit-sheet.php:871
 msgid "Google Spreadsheet Name"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:412 includes/pages/edit-sheet.php:645
+#: includes/gsc-elementor-actions.php:414 includes/pages/edit-sheet.php:645
 msgid "Google Spreadsheet ID"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:429
-#: includes/gsc-elementor-actions.php:501 includes/pages/edit-sheet.php:666
-#: includes/pages/edit-sheet.php:875
+#: includes/gsc-elementor-actions.php:431
+#: includes/gsc-elementor-actions.php:503 includes/pages/edit-sheet.php:666
+#: includes/pages/edit-sheet.php:893
 msgid "Google Spreadsheet Tab Name"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:446 includes/pages/edit-sheet.php:687
+#: includes/gsc-elementor-actions.php:448 includes/pages/edit-sheet.php:687
 msgid "Google Spreadsheet Tab ID"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:534 includes/pages/edit-sheet.php:712
+#: includes/gsc-elementor-actions.php:536 includes/pages/edit-sheet.php:713
+#: includes/pages/edit-sheet.php:714
+#: includes/pages/gsc-feed-google-sheet.php:479
 msgid "View Spreadsheet"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:619 includes/pages/edit-sheet.php:910
+#: includes/gsc-elementor-actions.php:621 includes/pages/edit-sheet.php:928
 msgid "Fetch Sheets"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:668
+#: includes/gsc-elementor-actions.php:670
 msgid "Click here to configure Form Feeds"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:672
+#: includes/gsc-elementor-actions.php:674
 msgid "Click here to Setup form feeds settings to easily configure multiple feeds simultaneously"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:712
+#: includes/gsc-elementor-actions.php:714
 msgid "Upgrade to GSheetConnector Pro"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:763
+#: includes/gsc-elementor-actions.php:765
 msgid "Entry ID"
 msgstr ""
 
-#: includes/gsc-elementor-actions.php:838 includes/pages/edit-sheet.php:1132
+#: includes/gsc-elementor-actions.php:840 includes/pages/edit-sheet.php:1150
 msgid "Freeze Header"
 msgstr ""
 
@@ -743,114 +745,118 @@ msgstr ""
 msgid "You can get the Tab ID from your Google Sheet URL after gid=."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:726 includes/pages/gsc-beta-version.php:149
+#: includes/pages/edit-sheet.php:724
+msgid "Download Spreadsheet"
+msgstr ""
+
+#: includes/pages/edit-sheet.php:725
+msgid "Invalid Spreadsheet ID"
+msgstr ""
+
+#: includes/pages/edit-sheet.php:752 includes/pages/gsc-beta-version.php:149
 #: includes/pages/gsc-elementor-privacy-gdpr.php:217
 #: includes/pages/gsc-general-setting.php:65
 #: includes/pages/gsc-role-setting.php:206
 msgid "Save Settings"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:732
-msgid "Reset"
-msgstr ""
-
-#: includes/pages/edit-sheet.php:762
+#: includes/pages/edit-sheet.php:780
 msgid "Unlock Advanced Features with Form Feeds"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:763 includes/pages/gsc-role-setting.php:47
+#: includes/pages/edit-sheet.php:781 includes/pages/gsc-role-setting.php:47
 msgid "Advanced options are available in PRO"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:770
+#: includes/pages/edit-sheet.php:788
 msgid "Automatically Google Sheet Configuration"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:773
+#: includes/pages/edit-sheet.php:791
 msgid "Auto fetch Google Sheets list"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:774
+#: includes/pages/edit-sheet.php:792
 msgid "Auto detect sheet tabs"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:775
+#: includes/pages/edit-sheet.php:793
 msgid "One-click configuration"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:776
+#: includes/pages/edit-sheet.php:794
 msgid "Real-time entry sync"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:782 includes/pages/edit-sheet.php:936
+#: includes/pages/edit-sheet.php:800 includes/pages/edit-sheet.php:954
 msgid "Select Fields to Sync"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:785
+#: includes/pages/edit-sheet.php:803
 msgid "Drag & drop field reordering"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:786
+#: includes/pages/edit-sheet.php:804
 msgid "Rename column headers"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:787
+#: includes/pages/edit-sheet.php:805
 msgid "Select specific fields to sync"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:793
+#: includes/pages/edit-sheet.php:811
 msgid "Header Settings & Sheet Sorting"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:796
+#: includes/pages/edit-sheet.php:814
 msgid "Freeze header row"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:797
+#: includes/pages/edit-sheet.php:815
 msgid "Custom font styling"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:798
+#: includes/pages/edit-sheet.php:816
 msgid "Header & row color control"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:799
+#: includes/pages/edit-sheet.php:817
 msgid "Sort by any column"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:805
+#: includes/pages/edit-sheet.php:823
 msgid "Spreadsheet Download & Google Sheets Sync"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:808
+#: includes/pages/edit-sheet.php:826
 msgid "Download spreadsheet as file"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:809
+#: includes/pages/edit-sheet.php:827
 msgid "Bulk sync past entries"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:810
+#: includes/pages/edit-sheet.php:828
 msgid "Date range sync"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:811
+#: includes/pages/edit-sheet.php:829
 msgid "Real-time entry updates"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:822 includes/pages/gsc-beta-version.php:85
+#: includes/pages/edit-sheet.php:840 includes/pages/gsc-beta-version.php:85
 #: includes/pages/gsc-integration.php:603
 #: includes/pages/gsc-integration.php:701
 #: includes/pages/gsc-role-setting.php:115
 msgid "Upgrade to Unlock"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:839
+#: includes/pages/edit-sheet.php:857
 msgid "Automatic Google Sheets Configuration"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:840 includes/pages/edit-sheet.php:936
-#: includes/pages/edit-sheet.php:1124 includes/pages/edit-sheet.php:1337
+#: includes/pages/edit-sheet.php:858 includes/pages/edit-sheet.php:954
+#: includes/pages/edit-sheet.php:1142 includes/pages/edit-sheet.php:1355
 #: includes/pages/extensions/extensions.php:167
 #: includes/pages/extensions/extensions.php:187
 #: includes/pages/extensions/extensions.php:207
@@ -865,175 +871,175 @@ msgstr ""
 msgid "PRO"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:844
+#: includes/pages/edit-sheet.php:862
 msgid "Automatic configure your Google Sheets and start syncing form submissions in real time."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:855
+#: includes/pages/edit-sheet.php:873
 msgid "If sheets are not fetched, you can still add sheet and tab details manually."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:863 includes/pages/edit-sheet.php:885
+#: includes/pages/edit-sheet.php:881 includes/pages/edit-sheet.php:903
 msgid "Select"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:864
+#: includes/pages/edit-sheet.php:882
 msgid "Create New"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:877
+#: includes/pages/edit-sheet.php:895
 msgid "If tabs are not fetched, you can still add the tab name manually."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:897
+#: includes/pages/edit-sheet.php:915
 msgid "Create Spreadsheet"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:914
+#: includes/pages/edit-sheet.php:932
 msgid "Spreadsheet Name and URL not showing?"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:916
+#: includes/pages/edit-sheet.php:934
 msgid "Click Here"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:918
+#: includes/pages/edit-sheet.php:936
 msgid "to fetch sheets."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:939
+#: includes/pages/edit-sheet.php:957
 msgid "Enable the fields you want to send to Google Sheets and rename columns if needed."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:946
+#: includes/pages/edit-sheet.php:964
 msgid "Field List"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:951
+#: includes/pages/edit-sheet.php:969
 msgid "Special Mail Tags"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:963
+#: includes/pages/edit-sheet.php:981
 msgid "Select All"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1124
+#: includes/pages/edit-sheet.php:1142
 msgid "Header Settings"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1125
+#: includes/pages/edit-sheet.php:1143
 msgid "Customize the appearance and behavior of your sheet headers and rows for better readability and organization."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1129
+#: includes/pages/edit-sheet.php:1147
 msgid "Header Behavior"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1140
+#: includes/pages/edit-sheet.php:1158
 msgid "Freeze Column"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1151
+#: includes/pages/edit-sheet.php:1169
 msgid "Sheet Sorting"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1163
+#: includes/pages/edit-sheet.php:1181
 msgid "Sort Column"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1169
+#: includes/pages/edit-sheet.php:1187
 msgid "Sort Order"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1171
+#: includes/pages/edit-sheet.php:1189
 msgid "Ascending"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1172
+#: includes/pages/edit-sheet.php:1190
 msgid "Descending"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1177
+#: includes/pages/edit-sheet.php:1195
 msgid "Header Style"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1182
+#: includes/pages/edit-sheet.php:1200
 msgid "Header Appearance"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1195 includes/pages/edit-sheet.php:1258
+#: includes/pages/edit-sheet.php:1213 includes/pages/edit-sheet.php:1276
 msgid "Font Style"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1198 includes/pages/edit-sheet.php:1261
+#: includes/pages/edit-sheet.php:1216 includes/pages/edit-sheet.php:1279
 msgid "Normal"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1200 includes/pages/edit-sheet.php:1263
+#: includes/pages/edit-sheet.php:1218 includes/pages/edit-sheet.php:1281
 msgid "Italic"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1201 includes/pages/edit-sheet.php:1264
+#: includes/pages/edit-sheet.php:1219 includes/pages/edit-sheet.php:1282
 msgid "Bold"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1207 includes/pages/edit-sheet.php:1270
+#: includes/pages/edit-sheet.php:1225 includes/pages/edit-sheet.php:1288
 msgid "Font Size"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1219 includes/pages/edit-sheet.php:1282
+#: includes/pages/edit-sheet.php:1237 includes/pages/edit-sheet.php:1300
 msgid "Font Color"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1227
+#: includes/pages/edit-sheet.php:1245
 msgid "Header Background"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1243
+#: includes/pages/edit-sheet.php:1261
 msgid "Row Style"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1246
+#: includes/pages/edit-sheet.php:1264
 msgid "Row Appearance"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1290
+#: includes/pages/edit-sheet.php:1308
 msgid "Odd Row Color"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1298
+#: includes/pages/edit-sheet.php:1316
 msgid "Even Row Color"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1309
+#: includes/pages/edit-sheet.php:1327
 msgid "Spreadsheet Download"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1323
+#: includes/pages/edit-sheet.php:1341
 msgid "Download"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1337
+#: includes/pages/edit-sheet.php:1355
 msgid "Google Sheets Data Sync"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1338
+#: includes/pages/edit-sheet.php:1356
 msgid "Easily sync past form submissions to your connected Google Sheet. Choose a date range and ensure your spreadsheet stays complete and up to date."
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1343
+#: includes/pages/edit-sheet.php:1361
 msgid "From Date"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1348
+#: includes/pages/edit-sheet.php:1366
 msgid "To Date"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1354
+#: includes/pages/edit-sheet.php:1372
 msgid "Sync Entries"
 msgstr ""
 
-#: includes/pages/edit-sheet.php:1363
+#: includes/pages/edit-sheet.php:1381
 msgid "Close"
 msgstr ""
 
@@ -1338,7 +1344,7 @@ msgstr ""
 
 #: includes/pages/extensions/extensions.php:946
 #: includes/pages/extensions/extensions.php:971
-#: includes/pages/gsc-feed-google-sheet.php:555
+#: includes/pages/gsc-feed-google-sheet.php:573
 #: includes/pages/gsc-general-setting.php:98
 #: includes/pages/gsc-integration.php:730
 msgid "Cancel"
@@ -1932,26 +1938,34 @@ msgid "Actions"
 msgstr ""
 
 #: includes/pages/gsc-feed-google-sheet.php:356
+msgid "Spreadsheet Connected"
+msgstr ""
+
+#: includes/pages/gsc-feed-google-sheet.php:357
 msgid "Status"
 msgstr ""
 
-#: includes/pages/gsc-feed-google-sheet.php:545
+#: includes/pages/gsc-feed-google-sheet.php:483
+msgid "Not Connected"
+msgstr ""
+
+#: includes/pages/gsc-feed-google-sheet.php:563
 msgid "Delete Feed"
 msgstr ""
 
-#: includes/pages/gsc-feed-google-sheet.php:549
+#: includes/pages/gsc-feed-google-sheet.php:567
 msgid "Are you sure you want to Delete Feed."
 msgstr ""
 
-#: includes/pages/gsc-feed-google-sheet.php:559
+#: includes/pages/gsc-feed-google-sheet.php:577
 msgid "Delete"
 msgstr ""
 
-#: includes/pages/gsc-feed-google-sheet.php:602
+#: includes/pages/gsc-feed-google-sheet.php:620
 msgid "« Prev"
 msgstr ""
 
-#: includes/pages/gsc-feed-google-sheet.php:603
+#: includes/pages/gsc-feed-google-sheet.php:621
 msgid "Next »"
 msgstr ""
 
