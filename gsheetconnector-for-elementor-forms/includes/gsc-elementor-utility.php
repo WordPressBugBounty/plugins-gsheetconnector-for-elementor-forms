@@ -164,6 +164,30 @@ public static function maybe_migrate_credentials_encryption()
 }
 
 /**
+ * Fields of a MetForm form, whichever builder made it.
+ *
+ * MetForm's own reader is used when this MetForm version has one (it understands both form
+ * types: the newer form builder and the older Elementor-widget forms). Older MetForm versions
+ * are read from the Elementor data, as before.
+ *
+ * @param int $form_id metform-form post ID.
+ * @return array Field name => field object (widgetType, mf_input_label, ...).
+ */
+public static function get_metform_fields($form_id)
+{
+  $fields = array();
+
+  if (class_exists('\\MetForm\\Core\\Entries\\Action') && method_exists('\\MetForm\\Core\\Entries\\Action', 'get_fields')) {
+    $fields = (new \MetForm\Core\Entries\Action())->get_fields($form_id);
+  } elseif (class_exists('\\Metform\\Widgets\\Manifest') && class_exists('\\MetForm\\Core\\Entries\\Map_El')) {
+    $data   = json_decode((string) get_post_meta($form_id, '_elementor_data', true));
+    $fields = \MetForm\Core\Entries\Map_El::data($data, \Metform\Widgets\Manifest::instance()->get_input_widgets())->get_el();
+  }
+
+  return is_array($fields) ? $fields : array();
+}
+
+/**
  * Encrypts every plaintext string value of a credential set.
  *
  * @since 1.3.9

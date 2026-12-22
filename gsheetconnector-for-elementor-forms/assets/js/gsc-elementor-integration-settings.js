@@ -490,6 +490,25 @@ jQuery(document).ready(function ($) {
     var feed_id = jQuery(this).data("feed-id");
     var status = jQuery(this).is(":checked") ? 1 : 0;
     var nonce = jQuery("#elementorform-ajax-nonce").val();
+    var $toggle = jQuery(this);
+
+    /* A feed without a connected spreadsheet cannot be activated. */
+    if (status === 1 && $toggle.attr("data-sheet-connected") !== "1") {
+      $toggle.prop("checked", false);
+      jQuery("#gselef-free-connect-feed-link").attr("href", $toggle.attr("data-feed-url"));
+      jQuery("#gselef-free-feed-not-connected-popup").removeClass("d-none");
+      return;
+    }
+
+    /* Ignore clicks while a request for this toggle is still running. */
+    if ($toggle.data("gselef-busy")) {
+      $toggle.prop("checked", status === 0);
+      return;
+    }
+
+    var $spinner = $toggle.closest(".custom-check").find(".gselef-feed-status-spinner");
+    $toggle.data("gselef-busy", true).prop("disabled", true);
+    $spinner.addClass("loading");
 
     jQuery.ajax({
       url: ajaxurl,
@@ -501,13 +520,40 @@ jQuery(document).ready(function ($) {
         security: nonce,
       },
       success: function (response) {
-        if (status == 0) {
-          jQuery("#feed-" + feed_id).addClass("row-disabled");
+        if (response && response.success) {
+          if (status == 0) {
+            jQuery("#feed-" + feed_id).addClass("row-disabled");
+          } else {
+            jQuery("#feed-" + feed_id).removeClass("row-disabled");
+          }
         } else {
-          jQuery("#feed-" + feed_id).removeClass("row-disabled");
+          /* Not saved: restore the previous state. */
+          $toggle.prop("checked", status === 0);
         }
       },
+      error: function () {
+        $toggle.prop("checked", status === 0);
+      },
+      complete: function () {
+        $toggle.data("gselef-busy", false).prop("disabled", false);
+        $spinner.removeClass("loading");
+      },
     });
+  });
+
+  /** Close the "spreadsheet connection required" popup */
+  jQuery(document).on("click", ".gselef-free-feed-not-connected-close", function () {
+    jQuery("#gselef-free-feed-not-connected-popup").addClass("d-none");
+  });
+  jQuery(document).on("click", "#gselef-free-feed-not-connected-popup", function (e) {
+    if (e.target === this) {
+      jQuery(this).addClass("d-none");
+    }
+  });
+  jQuery(document).on("keydown", function (e) {
+    if (e.key === "Escape") {
+      jQuery("#gselef-free-feed-not-connected-popup").addClass("d-none");
+    }
   });
 
   /** hide notice  */

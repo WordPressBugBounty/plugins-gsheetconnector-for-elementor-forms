@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 18:15+0530\n"
-"PO-Revision-Date: 2026-12-17 18:20+0530\n"
+"POT-Creation-Date: 2026-12-22 18:57+0530\n"
+"PO-Revision-Date: 2026-12-22 19:02+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: hi_IN <noreply@poforge.com>\n"
 "Language: hi_IN\n"
@@ -13,11 +13,52 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
 
-msgid "Invalid Spreadsheet ID"
-msgstr "अमान्य स्प्रेडशीट आईडी"
+msgid "No Elementor Forms are connected with Google Sheets"
+msgstr "कोई Elementor फ़ॉर्म Google Sheets से जुड़ा नहीं है"
 
-msgid "Spreadsheet Connected"
-msgstr "स्प्रेडशीट जोड़ी गई"
+msgid "Connect a Google Spreadsheet to this feed before activating it."
+msgstr "इस फ़ीड को सक्रिय करने से पहले एक Google Spreadsheet से कनेक्ट करें।"
+
+msgid ""
+"Create rules to decide which submissions this feed sends to Google Sheets. The "
+"rules apply to real-time sync and to Cron Settings."
+msgstr ""
+"नियम बनाएं ताकि यह निर्णय लिया जा सके कि कौन से सबमिशन इस फ़ीड द्वारा Google Sheets में भेजे "
+"जाएं। नियम वास्तविक समय समकालीनता और क्रॉन सेटिंग्स पर लागू होते हैं।"
+
+msgid "Select a field"
+msgstr "एक फ़ील्ड चुनें"
+
+msgid "Add rule"
+msgstr "नियम जोड़ें"
+
+msgid "Remove rule"
+msgstr "नियम हटाएं"
+
+msgid ""
+"Sync past form submissions to your connected Google Sheet. Sync all of them or "
+"choose a date range."
+msgstr ""
+"अपने जुड़े हुए Google Sheet में पिछले फ़ॉर्म सबमिशन को समकालिक करें। सभी को समकालिक करें या कोई "
+"तिथि सीमा चुनें।"
+
+msgid "Sync All Submissions"
+msgstr "सभी सबमिशन समकालिक करें"
+
+msgid "Sync by Date Range"
+msgstr "तिथि सीमा द्वारा समकालिक करें"
+
+msgid "Elementor Forms Connected with Google Sheets."
+msgstr "Google Sheets के साथ जुड़े हुए Elementor फ़ॉर्म।"
+
+msgid "Google Sheet Connection Required"
+msgstr "Google Sheet कनेक्शन आवश्यक है"
+
+msgid "Connect this feed to a Google Sheet before changing its status to enabled."
+msgstr "इसे सक्षम करने की स्थिति में बदलने से पहले इस फ़ीड को एक Google Sheet से कनेक्ट करें।"
+
+msgid "Connect Feed"
+msgstr "फ़ीड कनेक्ट करें"
 
 msgid "View Documentation"
 msgstr "दस्तावेज़ देखें"
@@ -38,8 +79,8 @@ msgstr ""
 "Google Sheet Connector Elementor Add-on के लिए Elementor Pro या Pro Elements या "
 "MetForm Plugin स्थापित और सक्रिय होना आवश्यक है।"
 
-msgid "GSheetConnector For Elementor Forms"
-msgstr "GSheetConnector For Elementor Forms"
+msgid "GSheetConnector for Elementor Forms"
+msgstr "GSheetConnector के लिए Elementor फ़ॉर्म"
 
 msgid "Get Elementor Google Sheet Pro"
 msgstr "Elementor Google Sheet Pro प्राप्त करें"
@@ -112,9 +153,6 @@ msgstr "स्थिति के अनुसार इनपुट"
 msgid "View All Entries"
 msgstr "सभी इनपुट देखें"
 
-msgid "No Form Feeds Created Yet"
-msgstr "अभी तक कोई फॉर्म फीड नहीं बनाए गए"
-
 msgid ""
 "Connect your form to Google Sheets to automatically sync submissions in real time. "
 "Create a feed to start sending data to your spreadsheet."
@@ -122,8 +160,8 @@ msgstr ""
 "अपने फॉर्म को Google Sheets से कनेक्ट करें ताकि सबमिशन को वास्तविक समय में स्वचालित रूप से "
 "समन्वयित किया जा सके। डेटा अपने स्प्रेडशीट पर भेजना शुरू करने के लिए एक फीड बनाएं।"
 
-msgid "Not connected"
-msgstr "कनेक्ट नहीं है"
+msgid "Sheet URL"
+msgstr "Sheet URL"
 
 msgid "You do not have permission to perform this action."
 msgstr "आपको इस क्रिया को करने की अनुमति नहीं है।"
@@ -447,6 +485,9 @@ msgstr "उपकरण खोजें जो सहजता से एकी�
 msgid "View Details"
 msgstr "विवरण देखें"
 
+msgid "GSheetConnector For Elementor Forms"
+msgstr "GSheetConnector For Elementor Forms"
+
 msgid "v"
 msgstr "v"
 
@@ -524,9 +565,6 @@ msgstr "आपके कोड में कुछ गलत है..."
 msgid "Please rate"
 msgstr "कृपया रेट करें"
 
-msgid "GSheetConnector for Elementor Forms"
-msgstr "GSheetConnector के लिए Elementor फ़ॉर्म"
-
 msgid "on"
 msgstr "पर"
 
@@ -600,6 +638,9 @@ msgstr "आप अपने गूगल शीट यूआरएल से gid
 
 msgid "Download Spreadsheet"
 msgstr "स्प्रेडशीट डाउनलोड करें"
+
+msgid "Invalid Spreadsheet ID"
+msgstr "अमान्य स्प्रेडशीट आईडी"
 
 msgid "Save Settings"
 msgstr "सेटिंग्स सहेजें"
@@ -722,6 +763,45 @@ msgstr "विशेष मेल टैग"
 msgid "Select All"
 msgstr "सभी चुनें"
 
+msgid "Conditional Logic"
+msgstr "संविधानिक लॉजिक"
+
+msgid "Process this feed if"
+msgstr "यदि इस फ़ीड को संसाधित करें"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "Any"
+msgstr "कोई भी"
+
+msgid "of the following match:"
+msgstr "निम्नलिखित में से मिलान करें:"
+
+msgid "is"
+msgstr "है"
+
+msgid "is not"
+msgstr "नहीं है"
+
+msgid "greater than"
+msgstr "से बड़ा है"
+
+msgid "less than"
+msgstr "से छोटा है"
+
+msgid "contains"
+msgstr "शामिल है"
+
+msgid "starts with"
+msgstr "से शुरू होता है"
+
+msgid "ends with"
+msgstr "पर समाप्त होता है"
+
+msgid "Enter a value"
+msgstr "एक मान दर्ज करें"
+
 msgid "Header Settings"
 msgstr "हेडर सेटिंग्स"
 
@@ -798,15 +878,51 @@ msgstr "स्प्रेडशीट डाउनलोड"
 msgid "Download"
 msgstr "डाउनलोड"
 
-msgid "Google Sheets Data Sync"
-msgstr "गूगल शीट्स डेटा सिंक"
+msgid "Cron Settings"
+msgstr "क्रॉन सेटिंग्स"
 
 msgid ""
-"Easily sync past form submissions to your connected Google Sheet. Choose a date "
-"range and ensure your spreadsheet stays complete and up to date."
+"Enable automatic background sync to insert any entries that failed to reach your "
+"connected Google Sheet, without clicking Sync manually."
 msgstr ""
-"अपने जुड़े हुए गूगल शीट में पिछले फॉर्म सबमिशन को आसानी से सिंक करें। एक तारीख सीमा चुनें और "
-"सुनिश्चित करें कि आपकी स्प्रेडशीट पूरी और अद्यतित रहे।"
+"किसी भी प्रविष्टियों को जोड़ने के लिए स्वचालित पृष्ठभूमि समन्वयन सक्षम करें जो आपके जुड़े Google "
+"Sheet तक नहीं पहुँची, बिना मैन्युअल रूप से समन्वयित किए।"
+
+msgid "Automatic Scheduling"
+msgstr "स्वचालित शेड्यूलिंग"
+
+msgid "Not Scheduled"
+msgstr "अनुसूचीबद्ध नहीं"
+
+msgid "Schedule Recurrence"
+msgstr "अनुसूची पुनरावृत्ति"
+
+msgid "Every week on…"
+msgstr "हर सप्ताह ..."
+
+msgid "One time run at…"
+msgstr "एक बार चलाएं ..."
+
+msgid "Every Ten Minutes"
+msgstr "हर दस मिनट"
+
+msgid "Every Thirty Minutes"
+msgstr "हर तीस मिनट"
+
+msgid "Once Daily"
+msgstr "हर दिन एक बार"
+
+msgid "Twice Daily"
+msgstr "हर दिन दो बार"
+
+msgid "Every Fifteen Days"
+msgstr "हर पंद्रह दिन"
+
+msgid "Monthly"
+msgstr "मासिक"
+
+msgid "Google Sheets Data Sync"
+msgstr "गूगल शीट्स डेटा सिंक"
 
 msgid "From Date"
 msgstr "से तारीख"
@@ -1113,9 +1229,6 @@ msgstr "अधिक प्लगइन्स खोजें"
 msgid "Discover the right connector for your workflow and automate data syncing."
 msgstr "अपने कार्यप्रवाह के लिए सही कनेक्टर खोजें और डेटा समन्वय को स्वचालित करें।"
 
-msgid "All"
-msgstr "सभी"
-
 msgid "Forms"
 msgstr "फॉर्म"
 
@@ -1274,14 +1387,8 @@ msgstr ""
 "बीटा संस्करण परीक्षण उद्देश्यों के लिए हैं। उचित बैकअप के बिना लाइव उत्पादन वेबसाइटों पर सक्षम न "
 "करें।"
 
-msgid "Elementor Forms Connected Sheets using Pagebuilder"
-msgstr "Elementor फ़ॉर्म कनेक्टेड शीट्स का उपयोग करते हुए Pagebuilder"
-
-msgid "Sheet URL"
-msgstr "Sheet URL"
-
-msgid "No Elementor Forms are connected with Google Sheets."
-msgstr "कोई Elementor फ़ॉर्म गूगल शीट्स के साथ कनेक्टेड नहीं हैं।"
+msgid "Sheet Name"
+msgstr "शीट नाम"
 
 msgid "Welcome To GSheetConnector"
 msgstr "GSheetConnector में आपका स्वागत है"
@@ -1308,9 +1415,6 @@ msgstr "जुड़ा हुआ ईमेल खाता"
 
 msgid " Connected"
 msgstr " कनेक्टेड"
-
-msgid "Sheet Name"
-msgstr "शीट नाम"
 
 msgid "Loading..."
 msgstr "लोड हो रहा है..."
@@ -1627,6 +1731,9 @@ msgstr "सबमिट"
 
 msgid "Actions"
 msgstr "क्रियाएँ"
+
+msgid "Spreadsheet Connected"
+msgstr "स्प्रेडशीट जोड़ी गई"
 
 msgid "Status"
 msgstr "स्थिति"

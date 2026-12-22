@@ -6,7 +6,7 @@
  * Description: Send your Elementor Form data to your Google Spreadsheet.
  * Requires at least: 5.6
  * Requires PHP: 7.4
- * Version: 1.4.2
+ * Version: 1.4.3
  * Author: GSheetConnector
  * Author URI: https://www.gsheetconnector.com/
  * Text Domain: gsheetconnector-for-elementor-forms
@@ -113,8 +113,8 @@ if ($gsc_activate_the_plugin) {
 /* Freemius End */
 
 // Declare some global constants
-define('GS_CONN_ELE_VERSION', '1.4.2');
-define('GS_CONN_ELE_DB_VERSION', '1.4.2');
+define('GS_CONN_ELE_VERSION', '1.4.3');
+define('GS_CONN_ELE_DB_VERSION', '1.4.3');
 define('GS_CONN_ELE_ROOT', dirname(__FILE__));
 define('GS_CONN_ELE_URL', plugins_url('/', __FILE__));
 define('GS_CONN_ELE_BASE_FILE', basename(dirname(__FILE__)) . '/gsheetconnector-for-elementor-forms.php');
@@ -859,7 +859,7 @@ public function add_gsc_elementor_connector_summary_widget()
     }
 
     $img_src = GS_CONN_ELE_URL . "assets/img/elementor-gsc.svg";
-    $title = __("GSheetConnector For Elementor Forms", 'gsheetconnector-for-elementor-forms');
+    $title = __("GSheetConnector for Elementor Forms", 'gsheetconnector-for-elementor-forms');
         // phpcs:ignore PluginCheck.CodeAnalysis.ImageFunctions.NonEnqueuedImage -- Static plugin asset used in dashboard widget
     $widget_title = "<img style='width:30px;margin-right: 10px;' src='" . esc_url($img_src) . "'><span>" . esc_html($title) . "</span>";
 

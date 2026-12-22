@@ -413,11 +413,9 @@ if (is_plugin_active('metform/metform.php')) {
         $met_form_post_type = 'metform-form';
 
         if (get_post_type($form_id) === $met_form_post_type) {
-            $input_widgets_feed    = \Metform\Widgets\Manifest::instance()->get_input_widgets();
-            $widget_input_data_feed = get_post_meta($met_form_id, '_elementor_data', true);
-            $widget_input_data_feed = json_decode($widget_input_data_feed);
-
-            $fieldDetails_feed = \MetForm\Core\Entries\Map_El::data($widget_input_data_feed, $input_widgets_feed)->get_el();
+            // MetForm's own reader covers forms made with the form builder (_metform_builder_document)
+            // as well as older Elementor-widget forms (_elementor_data).
+            $fieldDetails_feed = GsEl_Connector_Utility::get_metform_fields($met_form_id);
             $fields_feed = array();
 
             foreach ($fieldDetails_feed as $key => $field) {
@@ -1086,15 +1084,20 @@ if (!empty($sheet_header_names_metfrom)) {
                         <div class="card-content">
                             <div class="toggle-button field_list_bg">
 
-                                <!-- Toggle Switch -->
+                                <!-- Drag handle (display only in Free, same as the field rows above) -->
+                                <span class="drag-icon">
+                                    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="6" cy="5" r="1.5" fill="currentColor"></circle>
+                                        <circle cx="14" cy="5" r="1.5" fill="currentColor"></circle>
+                                        <circle cx="6" cy="10" r="1.5" fill="currentColor"></circle>
+                                        <circle cx="14" cy="10" r="1.5" fill="currentColor"></circle>
+                                        <circle cx="6" cy="15" r="1.5" fill="currentColor"></circle>
+                                        <circle cx="14" cy="15" r="1.5" fill="currentColor"></circle>
+                                    </svg>
+                                </span>
+
+                                <!-- Toggle Switch: display only (OFF), the working toggle is a PRO feature -->
                                 <label class="switch field-list-new">
-                                    <input
-                                    type="checkbox"
-                                    id="<?php echo esc_attr($gl); ?>-one"
-                                    name="sheet_headers_metfrom[<?php echo esc_attr($mfo); ?>]"
-                                    value="1"
-                                    class="header_name_1-metform sheet_headers-one radio-btn-hide toggle-input"
-                                    <?php echo ($field_list_checked_feed !== '' ? 'checked' : ''); ?>>
                                     <span class="slider round button-toggle"></span>
                                 </label>
 
@@ -1103,13 +1106,7 @@ if (!empty($sheet_header_names_metfrom)) {
                                     <?php echo esc_html($mfo); ?>
                                 </span>
 
-                                <!-- Hidden radio (keep for logic, no UI change) -->
-                                <input style="display: none;" type="radio"
-                                id="<?php echo esc_attr($gl); ?>-two"
-                                name="sheet_headers_metfrom[<?php echo esc_attr($mfo); ?>]"
-                                value="0"
-                                <?php echo ($field_list_checked_feed === '' ? 'checked' : ''); ?>
-                                class="header_name_0-metform sheet_headers_metfrom-two radio-btn-hide">
+                                <i class="dashicons dashicons-edit field-edit-icon"></i>
 
                                 <!-- Input Field -->
                                 <input
@@ -1119,12 +1116,6 @@ if (!empty($sheet_header_names_metfrom)) {
                                 value="<?php echo esc_attr($saved_val); ?>"
                                 placeholder="<?php echo esc_attr($gl); ?>">
 
-                                <!-- Existing icons (kept) -->
-                                <span class="edit_col_name-metform-feed"></span>
-                                <span class="update_col_name-metform-feed" style="display:none">
-                                    <i class="fa fa-check"></i>
-                                </span>
-
                             </div>
                         </div>
                     </div>
@@ -1132,6 +1123,51 @@ if (!empty($sheet_header_names_metfrom)) {
 
             </div>
         <?php endif; ?>
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- Conditional Logic (PRO feature preview: display only, nothing is saved or run) -->
+    <!-- ========================================================================= -->
+    <div class="freez_order_sort shadow-box mt-40 p-30 gselef-conditional-card">
+        <div class="d-flex justify-between align-center mb-20">
+            <div class="heading mt-0 mb-0"><?php echo esc_html__('Conditional Logic', 'gsheetconnector-for-elementor-forms'); ?><span class="pro-ver"><?php esc_html_e('PRO', 'gsheetconnector-for-elementor-forms'); ?></span></div>
+            <label class="switch" for="gselef-free-conditional-checkbox">
+                <input type="checkbox" id="gselef-free-conditional-checkbox" value="1" checked disabled tabindex="-1">
+                <span class="slider round button-toggle"></span>
+            </label>
+        </div>
+        <p><?php echo esc_html__('Create rules to decide which submissions this feed sends to Google Sheets. The rules apply to real-time sync and to Cron Settings.', 'gsheetconnector-for-elementor-forms'); ?></p>
+
+        <div id="gselef-conditional-settings">
+            <div class="gselef-conditional-type mb-20">
+                <span><?php echo esc_html__('Process this feed if', 'gsheetconnector-for-elementor-forms'); ?></span>
+                <select disabled tabindex="-1">
+                    <option><?php echo esc_html__('All', 'gsheetconnector-for-elementor-forms'); ?></option>
+                    <option><?php echo esc_html__('Any', 'gsheetconnector-for-elementor-forms'); ?></option>
+                </select>
+                <span><?php echo esc_html__('of the following match:', 'gsheetconnector-for-elementor-forms'); ?></span>
+            </div>
+
+            <div id="gselef-conditional-rows">
+                <div class="gselef-conditional-row">
+                    <select class="gselef-conditional-field" disabled tabindex="-1">
+                        <option><?php echo esc_html__('Select a field', 'gsheetconnector-for-elementor-forms'); ?></option>
+                    </select>
+                    <select class="gselef-conditional-operator" disabled tabindex="-1">
+                        <option><?php echo esc_html__('is', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('is not', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('greater than', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('less than', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('contains', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('starts with', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('ends with', 'gsheetconnector-for-elementor-forms'); ?></option>
+                    </select>
+                    <input type="text" class="gselef-conditional-value" value="" placeholder="<?php echo esc_attr__('Enter a value', 'gsheetconnector-for-elementor-forms'); ?>" disabled tabindex="-1">
+                    <button type="button" class="gselef-conditional-add" disabled tabindex="-1" aria-label="<?php echo esc_attr__('Add rule', 'gsheetconnector-for-elementor-forms'); ?>">+</button>
+                    <button type="button" class="gselef-conditional-remove" disabled tabindex="-1" aria-label="<?php echo esc_attr__('Remove rule', 'gsheetconnector-for-elementor-forms'); ?>">&minus;</button>
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- ========================================================================= -->
@@ -1347,15 +1383,77 @@ if (!empty($sheet_header_names_metfrom)) {
             </div>
 
 
+            </div><!-- close #header-settings-sheet-sorting (Cron and Sync get their own cards, like PRO) -->
+    </div><!-- close Header Settings card -->
+
+    <!-- ========================================================================= -->
+    <!-- Cron Settings (PRO feature preview: display only, no cron event is scheduled) -->
+    <!-- ========================================================================= -->
+    <div class="freez_order_sort shadow-box mt-40 p-30 gselef-cron-card">
+        <div class="d-flex justify-between align-center mb-20">
+            <div class="heading mt-0 mb-0"><?php echo esc_html__('Cron Settings', 'gsheetconnector-for-elementor-forms'); ?><span class="pro-ver"><?php esc_html_e('PRO', 'gsheetconnector-for-elementor-forms'); ?></span></div>
+            <label class="switch" for="gselef-free-cron-checkbox">
+                <input type="checkbox" id="gselef-free-cron-checkbox" value="1" checked disabled tabindex="-1">
+                <span class="slider round button-toggle"></span>
+            </label>
+        </div>
+        <p><?php echo esc_html__('Enable automatic background sync to insert any entries that failed to reach your connected Google Sheet, without clicking Sync manually.', 'gsheetconnector-for-elementor-forms'); ?></p>
+
+        <div class="gselef-cron-settings mt-20" id="gselef-cron-settings">
+            <div class="d-flex gap-20 mb-20 flex-wrap">
+                <label><input type="radio" value="auto" checked disabled tabindex="-1"> <?php echo esc_html__('Automatic Scheduling', 'gsheetconnector-for-elementor-forms'); ?></label>
+                <label><input type="radio" value="none" disabled tabindex="-1"> <?php echo esc_html__('Not Scheduled', 'gsheetconnector-for-elementor-forms'); ?></label>
+            </div>
+
+            <div id="gselef-cron-automatic">
+                <div class="d-flex gap-20 mb-20 flex-wrap">
+                    <label><input type="radio" value="recurrence" checked disabled tabindex="-1"> <?php echo esc_html__('Schedule Recurrence', 'gsheetconnector-for-elementor-forms'); ?></label>
+                    <label><input type="radio" value="weekly" disabled tabindex="-1"> <?php echo esc_html__('Every week on…', 'gsheetconnector-for-elementor-forms'); ?></label>
+                    <label><input type="radio" value="once" disabled tabindex="-1"> <?php echo esc_html__('One time run at…', 'gsheetconnector-for-elementor-forms'); ?></label>
+                </div>
+
+                <div id="gselef-cron-recurrence" class="form-group">
+                    <select disabled tabindex="-1">
+                        <option><?php echo esc_html__('Every Ten Minutes', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('Every Thirty Minutes', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('Once Daily', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('Twice Daily', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('Every Fifteen Days', 'gsheetconnector-for-elementor-forms'); ?></option>
+                        <option><?php echo esc_html__('Monthly', 'gsheetconnector-for-elementor-forms'); ?></option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Google Sheets Data Sync card (own card, like PRO) -->
+    <div class="freez_order_sort shadow-box mt-40 p-30 sync-mangement">
+        <div class="gselef-free-sync-inner">
             <!-- SECTION 4: Spreadsheet Download -->
             <div id="spreadsheet-download-sync" name="spreadsheet-download-sync">
 
 
                 <div class="settings-card mt-30 w-100 bg-white">
-                    <div class="heading mt-0"><?php echo esc_html(__('Google Sheets Data Sync', 'gsheetconnector-for-elementor-forms')); ?><span class="pro-ver"><?php esc_html_e('PRO', 'gsheetconnector-for-elementor-forms'); ?></span></div>
-                    <p><?php echo esc_html(__('Easily sync past form submissions to your connected Google Sheet. Choose a date range and ensure your spreadsheet stays complete and up to date.', 'gsheetconnector-for-elementor-forms')); ?></p>
+                    <div class="d-flex justify-between align-center mb-20">
+                        <div class="heading mt-0 mb-0"><?php echo esc_html(__('Google Sheets Data Sync', 'gsheetconnector-for-elementor-forms')); ?><span class="pro-ver"><?php esc_html_e('PRO', 'gsheetconnector-for-elementor-forms'); ?></span></div>
+                        <div class="custom-check d-flex align-center gap-10">
+                            <input type="checkbox" id="gselef-free-enable-sync" checked disabled tabindex="-1">
+                            <label for="gselef-free-enable-sync" class="button-toggle"></label>
+                        </div>
+                    </div>
+                    <p><?php echo esc_html(__('Sync past form submissions to your connected Google Sheet. Sync all of them or choose a date range.', 'gsheetconnector-for-elementor-forms')); ?></p>
                     <form method="post" action="">
                         <div class="gs-wpcore-sync-entries manually-method-add pb-30 w-50">
+                            <div class="radio-group d-flex gap-20 mt-20 mb-20">
+                                <label>
+                                    <input type="radio" value="all" disabled tabindex="-1">
+                                    <?php echo esc_html__('Sync All Submissions', 'gsheetconnector-for-elementor-forms'); ?>
+                                </label>
+                                <label>
+                                    <input type="radio" value="date_range" checked disabled tabindex="-1">
+                                    <?php echo esc_html__('Sync by Date Range', 'gsheetconnector-for-elementor-forms'); ?>
+                                </label>
+                            </div>
                             <div class="d-flex gap-10 mb-30">
                                 <div class="form-group w-100">
                                     <label for="sync-from-date"><?php echo esc_html__('From Date', 'gsheetconnector-for-elementor-forms'); ?></label>

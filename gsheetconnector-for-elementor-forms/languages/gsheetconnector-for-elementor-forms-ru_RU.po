@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 18:15+0530\n"
-"PO-Revision-Date: 2026-12-17 18:21+0530\n"
+"POT-Creation-Date: 2026-12-22 18:57+0530\n"
+"PO-Revision-Date: 2026-12-22 19:04+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: ru_RU <noreply@poforge.com>\n"
 "Language: ru_RU\n"
@@ -14,8 +14,14 @@ msgstr ""
 "(n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 3.9\n"
 
-msgid "Invalid Spreadsheet ID"
-msgstr "Некорректный идентификатор таблицы"
+msgid "No Elementor Forms are connected with Google Sheets"
+msgstr "Нет форм Elementor, соединенных с Google Sheets"
+
+msgid "Connect a Google Spreadsheet to this feed before activating it."
+msgstr "Соедините Google Spreadsheet с этим потоком перед его активацией."
+
+msgid "Elementor Forms Connected with Google Sheets."
+msgstr "Формы Elementor, связанные с Google Sheets."
 
 msgid "View Documentation"
 msgstr "Просмотреть документацию"
@@ -36,7 +42,7 @@ msgstr ""
 "Google Sheet Connector Elementor Add-on требует установки и активации Elementor "
 "Pro или Pro Elements или плагина MetForm."
 
-msgid "GSheetConnector For Elementor Forms"
+msgid "GSheetConnector for Elementor Forms"
 msgstr "GSheetConnector для форм Elementor"
 
 msgid "Get Elementor Google Sheet Pro"
@@ -112,9 +118,6 @@ msgstr "Записи по статусу"
 msgid "View All Entries"
 msgstr "Посмотреть все записи"
 
-msgid "No Form Feeds Created Yet"
-msgstr "Пока не создано ни одного Form Feed"
-
 msgid ""
 "Connect your form to Google Sheets to automatically sync submissions in real time. "
 "Create a feed to start sending data to your spreadsheet."
@@ -123,8 +126,8 @@ msgstr ""
 "отправки в реальном времени. Создайте feed, чтобы начать отправку данных в вашу "
 "таблицу."
 
-msgid "Not connected"
-msgstr "Не подключено"
+msgid "Sheet URL"
+msgstr "URL Таблицы"
 
 msgid "You do not have permission to perform this action."
 msgstr "У вас нет разрешения на выполнение этого действия."
@@ -459,6 +462,9 @@ msgstr ""
 msgid "View Details"
 msgstr "Посмотреть детали"
 
+msgid "GSheetConnector For Elementor Forms"
+msgstr "GSheetConnector для форм Elementor"
+
 msgid "v"
 msgstr "v"
 
@@ -538,9 +544,6 @@ msgstr "Что-то не так с вашим кодом..."
 msgid "Please rate"
 msgstr "Пожалуйста, оцените"
 
-msgid "GSheetConnector for Elementor Forms"
-msgstr "GSheetConnector для форм Elementor"
-
 msgid "on"
 msgstr "на"
 
@@ -617,6 +620,9 @@ msgstr "Вы можете получить ID вкладки из URL вашей
 
 msgid "Download Spreadsheet"
 msgstr "Скачать таблицу"
+
+msgid "Invalid Spreadsheet ID"
+msgstr "Некорректный идентификатор таблицы"
 
 msgid "Save Settings"
 msgstr "Сохранить настройки"
@@ -742,6 +748,61 @@ msgstr "Специальные почтовые теги"
 msgid "Select All"
 msgstr "Выбрать все"
 
+msgid "Conditional Logic"
+msgstr "Условная логика"
+
+msgid ""
+"Create rules to decide which submissions this feed sends to Google Sheets. The "
+"rules apply to real-time sync and to Cron Settings."
+msgstr ""
+"Создайте правила, чтобы определить, какие отправки этот фид отправляет в Google "
+"Sheets. Правила применяются к синхронизации в реальном времени и к настройкам Cron."
+
+msgid "Process this feed if"
+msgstr "Обработать этот поток, если"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Any"
+msgstr "Любой"
+
+msgid "of the following match:"
+msgstr "из следующих совпадений:"
+
+msgid "Select a field"
+msgstr "Выберите поле"
+
+msgid "is"
+msgstr "является"
+
+msgid "is not"
+msgstr "не является"
+
+msgid "greater than"
+msgstr "больше чем"
+
+msgid "less than"
+msgstr "меньше чем"
+
+msgid "contains"
+msgstr "содержит"
+
+msgid "starts with"
+msgstr "начинается с"
+
+msgid "ends with"
+msgstr "заканчивается на"
+
+msgid "Enter a value"
+msgstr "Введите значение"
+
+msgid "Add rule"
+msgstr "Добавить правило"
+
+msgid "Remove rule"
+msgstr "Удалить правило"
+
 msgid "Header Settings"
 msgstr "Настройки заголовка"
 
@@ -818,16 +879,65 @@ msgstr "Скачать таблицу"
 msgid "Download"
 msgstr "Скачать"
 
+msgid "Cron Settings"
+msgstr "Настройки Cron"
+
+msgid ""
+"Enable automatic background sync to insert any entries that failed to reach your "
+"connected Google Sheet, without clicking Sync manually."
+msgstr ""
+"Включите автоматическую синхронизацию в фоновом режиме, чтобы вставить любые "
+"записи, которые не смогли достичь вашей связанной таблицы Google, без "
+"необходимости нажимать Синхронизировать вручную."
+
+msgid "Automatic Scheduling"
+msgstr "Автоматическое планирование"
+
+msgid "Not Scheduled"
+msgstr "Не запланировано"
+
+msgid "Schedule Recurrence"
+msgstr "Периодичность расписания"
+
+msgid "Every week on…"
+msgstr "Каждую неделю в…"
+
+msgid "One time run at…"
+msgstr "Одноразовый запуск в…"
+
+msgid "Every Ten Minutes"
+msgstr "Каждые десять минут"
+
+msgid "Every Thirty Minutes"
+msgstr "Каждые тридцать минут"
+
+msgid "Once Daily"
+msgstr "Раз в день"
+
+msgid "Twice Daily"
+msgstr "Дважды в день"
+
+msgid "Every Fifteen Days"
+msgstr "Каждые пятнадцать дней"
+
+msgid "Monthly"
+msgstr "Ежемесячно"
+
 msgid "Google Sheets Data Sync"
 msgstr "Синхронизация данных Google Sheets"
 
 msgid ""
-"Easily sync past form submissions to your connected Google Sheet. Choose a date "
-"range and ensure your spreadsheet stays complete and up to date."
+"Sync past form submissions to your connected Google Sheet. Sync all of them or "
+"choose a date range."
 msgstr ""
-"Легко синхронизируйте предыдущие отправки форм с вашей подключенной таблицей "
-"Google. Выберите диапазон дат и убедитесь, что ваша таблица остается полной и "
-"актуальной."
+"Синхронизируйте предыдущие отправки формы с вашей подключенной таблицей Google. "
+"Синхронизируйте все их или выберите диапазон дат."
+
+msgid "Sync All Submissions"
+msgstr "Синхронизировать все отправки"
+
+msgid "Sync by Date Range"
+msgstr "Синхронизировать по диапазону дат"
 
 msgid "From Date"
 msgstr "С даты"
@@ -1142,9 +1252,6 @@ msgstr ""
 "Найдите подходящий коннектор для вашего рабочего процесса и автоматизируйте "
 "синхронизацию данных."
 
-msgid "All"
-msgstr "Все"
-
 msgid "Forms"
 msgstr "Формы"
 
@@ -1306,14 +1413,8 @@ msgstr ""
 "Бета-версии предназначены для тестирования. Не включайте на живых производственных "
 "сайтах без надлежащих резервных копий."
 
-msgid "Elementor Forms Connected Sheets using Pagebuilder"
-msgstr "Elementor Forms Connected Sheets с использованием Pagebuilder"
-
-msgid "Sheet URL"
-msgstr "URL Таблицы"
-
-msgid "No Elementor Forms are connected with Google Sheets."
-msgstr "Нет форм Elementor, подключенных к Google Sheets."
+msgid "Sheet Name"
+msgstr "Имя Таблицы"
 
 msgid "Welcome To GSheetConnector"
 msgstr "Добро пожаловать в GSheetConnector"
@@ -1341,9 +1442,6 @@ msgstr "Подключенный аккаунт электронной почт�
 
 msgid " Connected"
 msgstr " Подключено"
-
-msgid "Sheet Name"
-msgstr "Имя Таблицы"
 
 msgid "Loading..."
 msgstr "Загрузка..."
@@ -1684,6 +1782,15 @@ msgstr "Вы уверены, что хотите удалить Feed?"
 
 msgid "Delete"
 msgstr "Удалить"
+
+msgid "Google Sheet Connection Required"
+msgstr "Требуется подключение к Google Sheet"
+
+msgid "Connect this feed to a Google Sheet before changing its status to enabled."
+msgstr "Подключите этот фид к Google Sheet перед изменением его статуса на активный."
+
+msgid "Connect Feed"
+msgstr "Подключить фид"
 
 msgid "« Prev"
 msgstr "« Назад"

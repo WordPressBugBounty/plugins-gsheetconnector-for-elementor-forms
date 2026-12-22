@@ -5,7 +5,7 @@ Tags: elementor, elementor forms, elementor addons, metform google sheets, atomi
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.2
+Stable tag: 1.4.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Author URI: https://www.gsheetconnector.com/
@@ -202,6 +202,16 @@ Your Elementor Forms, Elementor Atomic Forms, and MetForm submissions will now s
 
 
 == Changelog ==
+
+= 1.4.3 (22-12-2026) =
+* Improved: Set GDPR & Privacy toggles to OFF by default for new installations while preserving existing users' saved settings.
+* Improved: Prevented feed activation when a Google Spreadsheet is not connected, with a notification prompting users to connect a spreadsheet first.
+* Improved: Displayed both the spreadsheet name and tab name in the Spreadsheet Connected column on the Form Feeds page.
+* Improved: Added a loading indicator to the feed Status toggle when enabling or disabling feeds.
+* Improved: Added support for displaying and mapping fields from both legacy Elementor-widget-based MetForm forms and new MetForm Builder forms.
+* Improved: Updated the Elementor Forms Dashboard widget to display connected forms, feed names, and Google Spreadsheet names with tab links.
+* Improved: Added display-only previews of PRO features, including Sheet Sorting, Cron Settings, Conditional Logic, Sync All, and Sync by Date Range, to the Elementor Free Edit Feed page.
+* Fixed: Resolved an issue where Form Feeds pagination links redirected users to the Dashboard tab instead of keeping them on the Form Feeds tab.
 
 = 1.4.2 (17-12-2026) =
 * Added: Spreadsheet Connected column to the Elementor Form Feeds tab to display the Google Spreadsheet connection status for each feed, including a direct link to the connected spreadsheet.

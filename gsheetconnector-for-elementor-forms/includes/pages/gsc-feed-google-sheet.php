@@ -471,12 +471,14 @@ $row_class = ($status == 0) ? 'row-disabled' : '';
 /* spreadsheet connection: this feed's own saved sheet settings, with the values the writer requires */
 $sheet = get_post_meta($value->meta_id, 'gscele_form_feeds', true);
 $sheet = is_array($sheet) ? $sheet : array();
+$sheet_connected = false;
 $sheet_id = (string) ($sheet['sheet-id'] ?? '');
 $tab_id = (string) ($sheet['tab-id'] ?? ''); // "0" is a valid tab ID
 
 if ('' !== $sheet_id && !empty($sheet['sheet-tab-name']) && '' !== $tab_id) {
+    $sheet_connected = true;
     $dot_state = 'connected';
-    $sheet_label = !empty($sheet['sheet-name']) ? $sheet['sheet-name'] : __('View Spreadsheet', 'gsheetconnector-for-elementor-forms');
+    $sheet_label = (!empty($sheet['sheet-name']) ? $sheet['sheet-name'] : __('View Spreadsheet', 'gsheetconnector-for-elementor-forms')) . ' - ' . $sheet['sheet-tab-name'];
     $sheet_cell = '<a href="' . esc_url('https://docs.google.com/spreadsheets/d/' . rawurlencode($sheet_id) . '/edit#gid=' . rawurlencode($tab_id)) . '" target="_blank" rel="noopener noreferrer" class="text-decoration-none">' . esc_html($sheet_label) . '</a>';
 } else {
     $dot_state = 'not-connected';
@@ -528,11 +530,12 @@ echo '<tr id="feed-' . esc_attr($value->meta_id) . '" class="' . esc_attr($row_c
 <input type="checkbox"
 class="check-toggle gselef-status-toggle"
 id="gselef-free_elementorform_status_' . esc_attr($value->meta_id) . '"
-data-feed-id="' . esc_attr($value->meta_id) . '"
+data-feed-id="' . esc_attr($value->meta_id) . '" data-sheet-connected="' . ($sheet_connected ? '1' : '0') . '" data-feed-url="' . esc_url('?page=gsheetconnector-elementor-config&tab=form_feed_settings&form_id=' . $value->post_id . '&feed_id=' . $value->meta_id) . '"
 value="1"
-' . checked($status, 1, false) . '>
+' . checked($sheet_connected && 1 === (int) $status, true, false) . '>
 
 <label for="gselef-free_elementorform_status_' . esc_attr($value->meta_id) . '" class="button-toggle"></label>
+<span class="gselef-feed-status-spinner"></span>
 
 </div>
 </td>
@@ -582,6 +585,17 @@ value="1"
 </div>
 </div>
 <!--  Delete feed popup end -->
+<!-- Spreadsheet connection required popup -->
+<div id="gselef-free-feed-not-connected-popup" class="gselef-free-delete-feed-popup-overlay d-none">
+    <div class="gselef-free-delete-feed-popup text-center">
+        <div class="gsc-modal-title"><?php echo esc_html__('Google Sheet Connection Required', 'gsheetconnector-for-elementor-forms'); ?></div>
+        <p class="gsc-modal-text"><?php echo esc_html__('Connect this feed to a Google Sheet before changing its status to enabled.', 'gsheetconnector-for-elementor-forms'); ?></p>
+        <div class="popup-actions d-flex justify-center gap-10">
+            <button type="button" class="btn deactivate-btn gselef-free-feed-not-connected-close"><?php echo esc_html__('Close', 'gsheetconnector-for-elementor-forms'); ?></button>
+            <a id="gselef-free-connect-feed-link" class="btn btn-primary link-hover-white" href="#"><?php echo esc_html__('Connect Feed', 'gsheetconnector-for-elementor-forms'); ?></a>
+        </div>
+    </div>
+</div>
 <!-- pagination -->
 
 <?php if ($total_pages > 1) :
@@ -608,6 +622,7 @@ value="1"
     $base_url = add_query_arg(
         array(
             'page'  => $page,
+            'tab'   => 'form_feed_settings',
             'paged' => '%#%',
         ),
         admin_url( 'admin.php' )

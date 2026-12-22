@@ -3273,3 +3273,39 @@
   opacity: 0.4;
   cursor: not-allowed;
 }
+
+/* Feed edit page: Cron Settings / Conditional Logic PRO previews (display only) */
+.gselef-free .gselef-cron-settings #gselef-cron-recurrence select,
+.gselef-free .gselef-cron-settings #gselef-cron-weekly select {
+  width: 100%;
+  max-width: 30%;
+}
+.gselef-free .gselef-conditional-type,
+.gselef-free .gselef-conditional-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.gselef-free .gselef-conditional-row {
+  margin-bottom: 10px;
+}
+.gselef-free .gselef-conditional-row select,
+.gselef-free .gselef-conditional-row input[type="text"] {
+  flex: 1;
+  min-width: 180px;
+  max-width: 280px;
+  margin: 0;
+}
+.gselef-free .gselef-conditional-add,
+.gselef-free .gselef-conditional-remove {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid #d1d5db;
+  border-radius: 50%;
+  background: #fff;
+  color: #374151;
+  font-size: 18px;
+  line-height: 1;
+}

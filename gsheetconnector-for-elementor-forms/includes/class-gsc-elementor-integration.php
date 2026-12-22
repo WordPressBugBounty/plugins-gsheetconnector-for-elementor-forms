@@ -146,74 +146,8 @@ public function elefgs_free_load_feed_list()
         wp_send_json_error(array('message' => 'You do not have permission to perform this action.'), 403);
     }
 
-    // Cached table-wide feed discovery (see get_cached_feed_rows()).
-    $query = self::get_cached_feed_rows( true );
-
-    foreach ( $query as &$row ) {
-
-        $feed = maybe_unserialize( $row->meta_value );
-
-        if ( ! is_array( $feed ) ) {
-
-            if ( 'gscele_form_feeds' !== $feed ) {
-                // Not a feed record: keep the row, but with empty display
-                // values so the renderer never reads undefined properties.
-                $row->feed_name  = '';
-                $row->form_name  = '';
-                $row->sheet_name = '';
-                $row->sheet_id   = '';
-                $row->tab_id     = '0';
-                continue;
-            }
-
-            // Legacy feed: meta_value is the plain string 'gscele_form_feeds'
-            // and carries no element_id / feed-name. Resolve it the same way
-            // as a current feed that has neither (feed name = meta key,
-            // form = first form widget on the page).
-            $feed = array();
-        }
-
-        $row->feed_name = ! empty( $feed['feed-name'] )
-        ? $feed['feed-name']
-        : $row->meta_key;
-
-    /*
-     * Use the same gscele_form_feeds data source used by edit-sheet.php.
-     */
-    $feed_data = get_post_meta( $row->meta_id, 'gscele_form_feeds', true );
-
-    if ( ! is_array( $feed_data ) ) {
-        $feed_data = array();
-    }
-
-    if ( $row->post_type === 'metform-form' ) {
-
-        // Display MetForm feeds with the "MetForm :" prefix.
-        $row->form_name = 'MetForm : ' . $row->post_title;
-
-    } else {
-
-        $resolved = $this->elefgs_free_resolve_elementor_form_name(
-            $row->post_id,
-            $feed['element_id'] ?? ''
-        );
-
-        // Display-only: tag Elementor 4 atomic forms so they read the same
-        // way they already do on the Form Feeds list and Edit Feed page
-        // ("Atomic Form : {name}"). Classic Form widgets are unchanged.
-        $row->form_name = ! empty( $resolved['is_atomic'] )
-        ? 'Atomic Form : ' . $resolved['form_name']
-        : $resolved['form_name'];
-    }
-
-    $row->sheet_name = $feed_data['sheet-name'] ?? '';
-    $row->sheet_id   = $feed_data['sheet-id'] ?? '';
-    $row->tab_id     = ! empty( $feed_data['tab-id'] )
-    ? $feed_data['tab-id']
-    : '0';
-}
-
-unset( $row );
+    // Connected feeds only, from the same helper the WordPress Dashboard widget uses.
+    $query = $this->get_dashboard_widget_feeds();
 
 $result = $this->elefgs_free_render_feed_page( $query );
 
@@ -354,7 +288,7 @@ public function elefgs_free_render_feed_page($rows)
             <td colspan="3" class="gselef-feed-empty-cell">
                 <div class="gselef-feed-empty text-center">
                     <div class="heading">
-                        <?php esc_html_e('No Form Feeds Created Yet', 'gsheetconnector-for-elementor-forms'); ?>
+                        <?php esc_html_e('No Elementor Forms are connected with Google Sheets', 'gsheetconnector-for-elementor-forms'); ?>
                     </div>
                     <p>
                         <?php esc_html_e(
@@ -369,38 +303,38 @@ public function elefgs_free_render_feed_page($rows)
     } else {
         foreach ($rows as $row) {
             ?>
+            <?php
+            // $row comes from get_dashboard_widget_feeds(): connected feeds only.
+            $sheet_label = '' !== $row['sheet_name']
+                ? $row['sheet_name'] . ' — ' . $row['tab_name']
+                : __('Sheet URL', 'gsheetconnector-for-elementor-forms');
+            ?>
             <tr>
+                <td><?php echo esc_html($row['form_name']); ?></td>
                 <td>
-                 <a href="<?php echo esc_url(
-                    admin_url(
-                        'admin.php?page=gsheetconnector-elementor-config'
-                        . '&tab=form_feed_settings'
-                        . '&form_id=' . absint( $row->post_id )
-                        . '&feed_id=' . absint( $row->meta_id )
-                    )
+                    <a href="<?php echo esc_url(
+                        admin_url(
+                            'admin.php?page=gsheetconnector-elementor-config'
+                            . '&tab=form_feed_settings'
+                            . '&form_id=' . absint($row['form_id'])
+                            . '&feed_id=' . absint($row['feed_id'])
+                        )
+                    ); ?>" target="_blank">
+                        <?php echo esc_html($row['feed_name']); ?>
+                    </a>
+                </td>
+                <td>
+                    <a target="_blank" rel="noopener noreferrer"
+                    href="<?php echo esc_url(
+                        'https://docs.google.com/spreadsheets/d/' .
+                        rawurlencode($row['sheet_id']) .
+                        '/edit#gid=' .
+                        rawurlencode($row['tab_id'])
                     ); ?>">
-                    <?php echo esc_html( $row->form_name ); ?>
-                </a>
-            </td>
-            <td>
-                <?php echo esc_html($row->feed_name); ?>
-            </td>
-            <td>
-                <?php if (! empty($row->sheet_id)) : ?>
-                 <a target="_blank"
-                 href="<?php echo esc_url(
-                    'https://docs.google.com/spreadsheets/d/' .
-                    rawurlencode( $row->sheet_id ) .
-                    '/edit#gid=' .
-                    rawurlencode( $row->tab_id )
-                    ); ?>">
-                    <?php echo esc_html( $row->sheet_name ); ?>
-                </a>
-            <?php else : ?>
-                <span class="gselef-not-connected"><?php echo esc_html__('Not connected', 'gsheetconnector-for-elementor-forms'); ?></span>
-            <?php endif; ?>
-        </td>
-    </tr>
+                        <?php echo esc_html($sheet_label); ?>
+                    </a>
+                </td>
+            </tr>
     <?php
 }
 }
@@ -589,6 +523,15 @@ public function gselef_update_status()
     $status  = isset($_POST['status']) ? intval($_POST['status']) : 0;
 
     if ($feed_id) {
+
+        // A feed cannot be activated without a connected spreadsheet (same rule as the Form Feeds list).
+        if (1 === $status) {
+            $sheet = get_post_meta($feed_id, 'gscele_form_feeds', true);
+            $sheet = is_array($sheet) ? $sheet : array();
+            if ('' === (string) ($sheet['sheet-id'] ?? '') || empty($sheet['sheet-tab-name']) || '' === (string) ($sheet['tab-id'] ?? '')) {
+                wp_send_json_error(__('Connect a Google Spreadsheet to this feed before activating it.', 'gsheetconnector-for-elementor-forms'));
+            }
+        }
 
         update_post_meta($feed_id, 'gselef_status', $status);
 
@@ -2104,6 +2047,59 @@ public function get_forms_feeds_connected_to_sheet()
 
     return !empty($query) ? $query : [];
 
+}
+
+/**
+ * Feeds with a connected Google Sheet, for the WordPress Dashboard widget.
+ *
+ * One entry per feed. A feed counts as connected by the same rule as the
+ * Form Feeds list: sheet ID, tab name and tab ID are all saved.
+ *
+ * @return array[] Each: form_name, feed_name, sheet_name, tab_name, sheet_id, tab_id, form_id, feed_id.
+ */
+public function get_dashboard_widget_feeds()
+{
+    $items = array();
+
+    foreach (self::get_cached_feed_rows(false) as $row) {
+        $feed = maybe_unserialize($row->meta_value);
+        if (!is_array($feed)) {
+            if ('gscele_form_feeds' !== $feed) {
+                continue;
+            }
+            $feed = array();
+        }
+
+        $sheet = get_post_meta($row->meta_id, 'gscele_form_feeds', true);
+        $sheet = is_array($sheet) ? $sheet : array();
+
+        $sheet_id = (string) ($sheet['sheet-id'] ?? '');
+        $tab_id   = (string) ($sheet['tab-id'] ?? ''); // "0" is a valid tab ID
+        $tab_name = (string) ($sheet['sheet-tab-name'] ?? '');
+        if ('' === $sheet_id || '' === $tab_id || '' === $tab_name) {
+            continue;
+        }
+
+        if ('metform-form' === get_post_type($row->post_id)) {
+            $form_name = 'MetForm: ' . get_the_title($row->post_id);
+        } else {
+            $resolved  = $this->elefgs_free_resolve_elementor_form_name($row->post_id, $feed['element_id'] ?? '');
+            $form_name = !empty($resolved['is_atomic']) ? 'Atomic Form : ' . $resolved['form_name'] : $resolved['form_name'];
+        }
+
+        $items[] = array(
+            'form_name'  => $form_name,
+            'feed_name'  => $row->meta_key,
+            'sheet_name' => (string) ($sheet['sheet-name'] ?? ''),
+            'tab_name'   => $tab_name,
+            'sheet_id'   => $sheet_id,
+            'tab_id'     => $tab_id,
+            'form_id'    => (int) $row->post_id,
+            'feed_id'    => (int) $row->meta_id,
+        );
+    }
+
+    return $items;
 }
 
 /**

@@ -170,7 +170,7 @@ class GSC_Elementor_Privacy_Notices
         $all      = get_option(self::OPTION, array());
         $branding = wp_parse_args(
             isset($all['branding']) && is_array($all['branding']) ? $all['branding'] : array(),
-            array('enabled' => 1, 'display' => 'visible', 'nofollow' => 1)
+            array('enabled' => 0, 'display' => 'visible', 'nofollow' => 1)
         );
 
         if (empty($branding['enabled']) || 'visible' !== $branding['display']) {
@@ -271,14 +271,14 @@ class GSC_Elementor_Privacy_Notices
         if (!is_array($saved)) {
             $saved = array();
         }
-        $notice_defaults = array('enabled' => 1, 'text' => '', 'page_id' => 0);
+        $notice_defaults = array('enabled' => 0, 'text' => '', 'page_id' => 0);
 
         return array(
             'privacy'  => wp_parse_args(isset($saved['privacy']) && is_array($saved['privacy']) ? $saved['privacy'] : array(), $notice_defaults),
             'gdpr'     => wp_parse_args(isset($saved['gdpr']) && is_array($saved['gdpr']) ? $saved['gdpr'] : array(), $notice_defaults),
             'branding' => wp_parse_args(
                 isset($saved['branding']) && is_array($saved['branding']) ? $saved['branding'] : array(),
-                array('enabled' => 1, 'display' => 'visible', 'nofollow' => 1)
+                array('enabled' => 0, 'display' => 'visible', 'nofollow' => 1)
             ),
         );
     }

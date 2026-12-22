@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Elementor Forms GSheetConnector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 18:15+0530\n"
-"PO-Revision-Date: 2026-12-17 18:20+0530\n"
+"POT-Creation-Date: 2026-12-22 18:57+0530\n"
+"PO-Revision-Date: 2026-12-22 19:04+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: nl_NL <noreply@poforge.com>\n"
 "Language: nl_NL\n"
@@ -13,8 +13,14 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
 
-msgid "Invalid Spreadsheet ID"
-msgstr "Ongeldige spreadsheet-ID"
+msgid "No Elementor Forms are connected with Google Sheets"
+msgstr "Geen Elementor-formulieren verbonden met Google Sheets"
+
+msgid "Connect a Google Spreadsheet to this feed before activating it."
+msgstr "Verbind een Google Spreadsheet met deze feed voordat je deze activeert."
+
+msgid "Elementor Forms Connected with Google Sheets."
+msgstr "Elementor-formulieren verbonden met Google Sheets."
 
 msgid "View Documentation"
 msgstr "Bekijk documentatie"
@@ -35,8 +41,8 @@ msgstr ""
 "Google Sheet Connector Elementor Add-on vereist dat Elementor Pro of Pro Elements "
 "of de MetForm Plugin is geïnstalleerd en geactiveerd."
 
-msgid "GSheetConnector For Elementor Forms"
-msgstr "GSheetConnector Voor Elementor Formulieren"
+msgid "GSheetConnector for Elementor Forms"
+msgstr "GSheetConnector voor Elementor Formulieren"
 
 msgid "Get Elementor Google Sheet Pro"
 msgstr "Krijg Elementor Google Sheet Pro"
@@ -112,9 +118,6 @@ msgstr "Invoeren per Status"
 msgid "View All Entries"
 msgstr "Bekijk Alle Invoeren"
 
-msgid "No Form Feeds Created Yet"
-msgstr "Nog geen Form Feeds aangemaakt"
-
 msgid ""
 "Connect your form to Google Sheets to automatically sync submissions in real "
 "time. Create a feed to start sending data to your spreadsheet."
@@ -122,8 +125,8 @@ msgstr ""
 "Verbind je formulier met Google Sheets om inzendingen automatisch in real time te "
 "synchroniseren. Maak een feed aan om gegevens naar je spreadsheet te verzenden."
 
-msgid "Not connected"
-msgstr "Niet verbonden"
+msgid "Sheet URL"
+msgstr "Sheet URL"
 
 msgid "You do not have permission to perform this action."
 msgstr "Je hebt geen toestemming om deze actie uit te voeren."
@@ -460,6 +463,9 @@ msgstr "Ontdek tools die naadloos integreren en u helpen meer gedaan te krijgen.
 msgid "View Details"
 msgstr "Bekijk details"
 
+msgid "GSheetConnector For Elementor Forms"
+msgstr "GSheetConnector Voor Elementor Formulieren"
+
 msgid "v"
 msgstr "v"
 
@@ -539,9 +545,6 @@ msgstr "Er is iets mis met je code..."
 msgid "Please rate"
 msgstr "Beoordeel alstublieft"
 
-msgid "GSheetConnector for Elementor Forms"
-msgstr "GSheetConnector voor Elementor Formulieren"
-
 msgid "on"
 msgstr "aan"
 
@@ -618,6 +621,9 @@ msgstr "Je kunt de tabblad-ID verkrijgen uit de URL van je Google Sheet na gid=.
 
 msgid "Download Spreadsheet"
 msgstr "Download Spreadsheet"
+
+msgid "Invalid Spreadsheet ID"
+msgstr "Ongeldige spreadsheet-ID"
 
 msgid "Save Settings"
 msgstr "Instellingen Opslaan"
@@ -744,6 +750,62 @@ msgstr "Speciale Mail Tags"
 msgid "Select All"
 msgstr "Selecteer Alles"
 
+msgid "Conditional Logic"
+msgstr "Voorwaardelijke Logica"
+
+msgid ""
+"Create rules to decide which submissions this feed sends to Google Sheets. The "
+"rules apply to real-time sync and to Cron Settings."
+msgstr ""
+"Maak regels om te beslissen welke inzendingen deze feed naar Google Sheets "
+"verzendt. De regels zijn van toepassing op realtime synchronisatie en op Cron-"
+"instellingen."
+
+msgid "Process this feed if"
+msgstr "Verwerk deze feed als"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Any"
+msgstr "Elke"
+
+msgid "of the following match:"
+msgstr "van de volgende overeenkomsten:"
+
+msgid "Select a field"
+msgstr "Selecteer een veld"
+
+msgid "is"
+msgstr "is"
+
+msgid "is not"
+msgstr "is niet"
+
+msgid "greater than"
+msgstr "groter dan"
+
+msgid "less than"
+msgstr "kleiner dan"
+
+msgid "contains"
+msgstr "bevat"
+
+msgid "starts with"
+msgstr "begint met"
+
+msgid "ends with"
+msgstr "eindigt met"
+
+msgid "Enter a value"
+msgstr "Voer een waarde in"
+
+msgid "Add rule"
+msgstr "Regel toevoegen"
+
+msgid "Remove rule"
+msgstr "Regel verwijderen"
+
 msgid "Header Settings"
 msgstr "Kopinstellingen"
 
@@ -820,16 +882,65 @@ msgstr "Spreadsheet Download"
 msgid "Download"
 msgstr "Downloaden"
 
+msgid "Cron Settings"
+msgstr "Cron Instellingen"
+
+msgid ""
+"Enable automatic background sync to insert any entries that failed to reach your "
+"connected Google Sheet, without clicking Sync manually."
+msgstr ""
+"Schakel automatische achtergrondsync in om elke inzending in te voeren die niet "
+"naar je verbonden Google Sheet kon worden verzonden, zonder handmatig op Sync te "
+"klikken."
+
+msgid "Automatic Scheduling"
+msgstr "Automatische Planning"
+
+msgid "Not Scheduled"
+msgstr "Niet Gepland"
+
+msgid "Schedule Recurrence"
+msgstr "Herhalingsschema"
+
+msgid "Every week on…"
+msgstr "Elke week op…"
+
+msgid "One time run at…"
+msgstr "Eenmalige uitvoering om…"
+
+msgid "Every Ten Minutes"
+msgstr "Elke Tien Minuten"
+
+msgid "Every Thirty Minutes"
+msgstr "Elke Dertig Minuten"
+
+msgid "Once Daily"
+msgstr "Een keer per Dag"
+
+msgid "Twice Daily"
+msgstr "Twee keer per Dag"
+
+msgid "Every Fifteen Days"
+msgstr "Elke Vijftien Dagen"
+
+msgid "Monthly"
+msgstr "Maandelijks"
+
 msgid "Google Sheets Data Sync"
 msgstr "Google Sheets Gegevenssynchronisatie"
 
 msgid ""
-"Easily sync past form submissions to your connected Google Sheet. Choose a date "
-"range and ensure your spreadsheet stays complete and up to date."
+"Sync past form submissions to your connected Google Sheet. Sync all of them or "
+"choose a date range."
 msgstr ""
-"Synchroniseer eenvoudig eerdere formulierinzendingen met je verbonden Google "
-"Sheet. Kies een datumbereik en zorg ervoor dat je spreadsheet compleet en up-to-"
-"date blijft."
+"Synchroniseer eerdere formulierinzendingen naar je verbonden Google Sheet. "
+"Synchroniseer ze allemaal of kies een datumbereik."
+
+msgid "Sync All Submissions"
+msgstr "Synchroniseer Alle Indieningen"
+
+msgid "Sync by Date Range"
+msgstr "Synchroniseer per Datumbereik"
 
 msgid "From Date"
 msgstr "Van Datum"
@@ -1143,9 +1254,6 @@ msgstr ""
 "Ontdek de juiste connector voor je workflow en automatiseer "
 "gegevenssynchronisatie."
 
-msgid "All"
-msgstr "Alle"
-
 msgid "Forms"
 msgstr "Formulieren"
 
@@ -1308,14 +1416,8 @@ msgstr ""
 "Bèta-versies zijn bedoeld voor testdoeleinden. Schakel niet in op live productie-"
 "websites zonder juiste back-ups."
 
-msgid "Elementor Forms Connected Sheets using Pagebuilder"
-msgstr "Elementor Forms Verbonden Bladen met Pagebuilder"
-
-msgid "Sheet URL"
-msgstr "Sheet URL"
-
-msgid "No Elementor Forms are connected with Google Sheets."
-msgstr "Geen Elementor Forms zijn verbonden met Google Sheets."
+msgid "Sheet Name"
+msgstr "Sheet Naam"
 
 msgid "Welcome To GSheetConnector"
 msgstr "Welkom bij GSheetConnector"
@@ -1343,9 +1445,6 @@ msgstr "Verbonden E-mailaccount"
 
 msgid " Connected"
 msgstr " Verbonden"
-
-msgid "Sheet Name"
-msgstr "Sheet Naam"
 
 msgid "Loading..."
 msgstr "Laden..."
@@ -1686,6 +1785,17 @@ msgstr "Weet je zeker dat je de Feed wilt verwijderen."
 
 msgid "Delete"
 msgstr "Verwijderen"
+
+msgid "Google Sheet Connection Required"
+msgstr "Google Sheet Verbinding Vereist"
+
+msgid "Connect this feed to a Google Sheet before changing its status to enabled."
+msgstr ""
+"Verbind deze feed met een Google Sheet voordat u de status verandert in "
+"ingeschakeld."
+
+msgid "Connect Feed"
+msgstr "Verbind Feed"
 
 msgid "« Prev"
 msgstr "« Vorige"
